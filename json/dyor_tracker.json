@@ -12711,10 +12711,14 @@
       "fav": {
         "horse": "DALSTON LAD",
         "price": "9/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "2/1"
       },
       "recordedAt": "2026-11-29T13:40:41.773Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "2/1"
     },
     {
       "id": "2026-11-29|Fairyhouse|14:00",
@@ -12753,10 +12757,29 @@
       },
       "recordedAt": "2026-11-29T14:01:20.691Z",
       "stake": 1
+    },
+    {
+      "id": "2026-11-29|Ffos Las|14:20",
+      "date": "2026-11-29",
+      "course": "Ffos Las",
+      "time": "14:20",
+      "horse": "DESERTMORE NEWS",
+      "price": "5/2",
+      "runners": 8,
+      "liveHorse": "DESERTMORE NEWS",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "DESERTMORE NEWS",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-11-29T14:10:37.764Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 464,
+    "recorded": 465,
     "pick": {
       "settled": 459,
       "won": 100,
