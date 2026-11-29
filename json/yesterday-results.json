@@ -1,20 +1,48 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "strong": [
     {
-      "horse": "PROBING",
-      "course": "Southwell",
-      "time": "16:45",
-      "rating": "75.5",
-      "margin": "25.7",
-      "marginValue": 25.700000000000003,
-      "confidence": 58,
-      "meetingId": "122796",
+      "horse": "HANG OUT",
+      "course": "Bangor-on-Dee",
+      "time": "14:10",
+      "rating": "87.9",
+      "margin": "29.6",
+      "marginValue": 29.60000000000001,
+      "confidence": 61,
+      "meetingId": "122826",
       "raceIndex": 4,
-      "outcome": "won"
+      "outcome": "unknown"
+    },
+    {
+      "horse": "UNFURLED",
+      "course": "Southwell",
+      "time": "18:30",
+      "rating": "76.3",
+      "margin": "21.3",
+      "marginValue": 21.299999999999997,
+      "confidence": 72,
+      "meetingId": "122827",
+      "raceIndex": 4,
+      "outcome": "placed"
     }
   ],
   "moderate": [],
-  "dailyDouble": [],
-  "pickMode": "none"
+  "dailyDouble": [
+    {
+      "horse": "UNFURLED",
+      "course": "Southwell",
+      "time": "18:30",
+      "rating": "76.3",
+      "margin": "21.3",
+      "marginValue": 21.299999999999997,
+      "confidence": 72,
+      "meetingId": "122827",
+      "raceIndex": 4,
+      "tier": "Strong",
+      "outcome": "void",
+      "voidReason": "No bet - race was a VOID BET at the off",
+      "resultIfBacked": "placed"
+    }
+  ],
+  "pickMode": "single"
 }
