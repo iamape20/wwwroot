@@ -2,7 +2,7 @@
   "mode": "DRY RUN",
   "startedAt": "2026-10-29T08:35:35.463Z",
   "startPot": 100,
-  "pot": 94.52,
+  "pot": 100.31,
   "bets": [
     {
       "id": "2026-10-30|Uttoxeter|13:07",
@@ -2446,7 +2446,11 @@
       ],
       "status": "placed",
       "stake": 2.29,
-      "matched": 2.29
+      "matched": 2.29,
+      "result": "won",
+      "pl": 8.08,
+      "potAfter": 102.6,
+      "settledAt": "2026-11-29T14:01:16.974Z"
     },
     {
       "id": "2026-11-29|Carlisle|13:40|TRIP|LADYPHOEBE",
@@ -2480,9 +2484,13 @@
       ],
       "status": "placed",
       "stake": 2.29,
-      "matched": 2.29
+      "matched": 2.29,
+      "result": "lost",
+      "pl": -2.29,
+      "potAfter": 100.31,
+      "settledAt": "2026-11-29T14:01:16.979Z"
     }
   ],
-  "updatedAt": "2026-11-29T13:50:46.733Z",
+  "updatedAt": "2026-11-29T14:01:16.979Z",
   "bankPeak": 109.65222
 }
