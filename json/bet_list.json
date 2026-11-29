@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:40:38.859Z",
+  "generatedAt": "2026-11-29T13:50:45.197Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-11-29",
       "course": "Fairyhouse",
       "off": "13:30",
-      "horse": "SKERRY HILL"
-    }
-  ],
-  "recent": [
+      "horse": "SKERRY HILL",
+      "phase": "STOPPED",
+      "result": "won",
+      "bsp": null,
+      "pl": null,
+      "settledAt": null
+    },
     {
       "date": "2026-11-29",
       "course": "Carlisle",
@@ -174,21 +179,10 @@
       "bsp": null,
       "pl": 0,
       "settledAt": "lost"
-    },
-    {
-      "date": "2026-11-26",
-      "course": "Market Rasen",
-      "off": "11:54",
-      "horse": "COOLTOBECARELESS",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 1.67,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-11-29T13:40:38.759Z",
+    "updatedAt": "2026-11-29T13:50:45.097Z",
     "claude": {
       "races": 38,
       "won": 7,
