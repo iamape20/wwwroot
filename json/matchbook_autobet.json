@@ -2,7 +2,7 @@
   "mode": "DRY RUN",
   "startedAt": "2026-10-29T08:35:35.463Z",
   "startPot": 100,
-  "pot": 93.21,
+  "pot": 88.55,
   "bets": [
     {
       "id": "2026-10-30|Uttoxeter|13:07",
@@ -2289,7 +2289,11 @@
       ],
       "status": "placed",
       "stake": 2.33,
-      "matched": 2.33
+      "matched": 2.33,
+      "result": "lost",
+      "pl": -2.33,
+      "potAfter": 90.88,
+      "settledAt": "2026-11-29T12:20:56.887Z"
     },
     {
       "id": "2026-11-29|Fairyhouse|12:00|TRIP|MAJACKSHILL",
@@ -2323,9 +2327,13 @@
       ],
       "status": "placed",
       "stake": 2.33,
-      "matched": 2.33
+      "matched": 2.33,
+      "result": "lost",
+      "pl": -2.33,
+      "potAfter": 88.55,
+      "settledAt": "2026-11-29T12:20:56.889Z"
     }
   ],
-  "updatedAt": "2026-11-29T12:10:49.263Z",
+  "updatedAt": "2026-11-29T12:20:56.889Z",
   "bankPeak": 109.65222
 }

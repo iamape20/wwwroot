@@ -12420,10 +12420,18 @@
       "fav": {
         "horse": "KOBALT ST GEORGES",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-11-29T11:50:55.496Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "10/3",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-11-29|Carlisle|12:10",
@@ -12439,10 +12447,16 @@
       "fav": {
         "horse": "ACT OF INNOCENCE",
         "price": "4/5",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "10/11",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-11-29T12:01:14.192Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "5/4"
     },
     {
       "id": "2026-11-29|Ffos Las|12:20",
@@ -12462,21 +12476,40 @@
       },
       "recordedAt": "2026-11-29T12:10:50.808Z",
       "stake": 1
+    },
+    {
+      "id": "2026-11-29|Fairyhouse|12:30",
+      "date": "2026-11-29",
+      "course": "Fairyhouse",
+      "time": "12:30",
+      "horse": "BELL EX TOO",
+      "price": "11/1",
+      "runners": 8,
+      "liveHorse": "INTERSTELLAR",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "INTERSTELLAR",
+        "price": "4/5",
+        "stake": 1
+      },
+      "recordedAt": "2026-11-29T12:20:59.534Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 453,
+    "recorded": 454,
     "pick": {
-      "settled": 449,
+      "settled": 450,
       "won": 100,
-      "pl": -2.39,
-      "roi": -0.5
+      "pl": -3.39,
+      "roi": -0.8
     },
     "favourite": {
-      "settled": 449,
+      "settled": 451,
       "won": 155,
-      "pl": -13.95,
-      "roi": -3.1
+      "pl": -15.95,
+      "roi": -3.5
     },
     "agree": {
       "settled": 136,
@@ -12485,10 +12518,10 @@
       "roi": -0.5
     },
     "disagree": {
-      "settled": 313,
+      "settled": 314,
       "won": 48,
-      "pl": -1.67,
-      "roi": -0.5
+      "pl": -2.67,
+      "roi": -0.9
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
