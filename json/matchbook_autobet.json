@@ -2332,8 +2332,46 @@
       "pl": -2.33,
       "potAfter": 88.55,
       "settledAt": "2026-11-29T12:20:56.889Z"
+    },
+    {
+      "id": "2026-11-29|Ffos Las|12:50|TRIP|FERNGULLY",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-11-29",
+      "course": "Ffos Las",
+      "time": "12:50",
+      "horse": "FERN GULLY",
+      "decidedAt": "2026-11-29T12:40:48.961Z",
+      "minutesBeforeOff": 9,
+      "potBefore": 88.55,
+      "claude": {
+        "action": "half",
+        "reason": "Back from 259 days off at a fairly short price, so a long absence the ratings ignore justifies half stake."
+      },
+      "eventId": "34982284090201023",
+      "marketId": "34982284173404023",
+      "runnerId": "34982284174303023",
+      "price": 4,
+      "available": 42.31,
+      "depth": [
+        [
+          4,
+          42.31
+        ],
+        [
+          3.95,
+          98.09
+        ],
+        [
+          3.9,
+          277.58
+        ]
+      ],
+      "status": "placed",
+      "stake": 1.1,
+      "matched": 1.1
     }
   ],
-  "updatedAt": "2026-11-29T12:31:03.405Z",
+  "updatedAt": "2026-11-29T12:40:48.964Z",
   "bankPeak": 109.65222
 }
