@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:10:34.378Z",
+  "generatedAt": "2026-11-29T14:20:38.812Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-11-29",
       "course": "Fairyhouse",
       "off": "14:00",
-      "horse": "LOVE ME TENDER"
-    }
-  ],
-  "recent": [
+      "horse": "LOVE ME TENDER",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-11-29",
       "course": "Fairyhouse",
@@ -174,21 +179,10 @@
       "bsp": null,
       "pl": 0,
       "settledAt": "lost"
-    },
-    {
-      "date": "2026-11-26",
-      "course": "Market Rasen",
-      "off": "13:04",
-      "horse": "KALA CONTI",
-      "phase": "STOPPED",
-      "result": "lost",
-      "bsp": null,
-      "pl": 0,
-      "settledAt": "lost"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-11-29T14:10:34.200Z",
+    "updatedAt": "2026-11-29T14:20:38.722Z",
     "claude": {
       "races": 38,
       "won": 7,
