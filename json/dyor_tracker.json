@@ -12788,10 +12788,18 @@
       "fav": {
         "horse": "DESERTMORE NEWS",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/2",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-11-29T14:10:37.764Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-11-29|Fairyhouse|14:30",
@@ -12830,27 +12838,46 @@
       },
       "recordedAt": "2026-11-29T14:30:41.332Z",
       "stake": 1
+    },
+    {
+      "id": "2026-11-29|Ffos Las|14:55",
+      "date": "2026-11-29",
+      "course": "Ffos Las",
+      "time": "14:55",
+      "horse": "DIXIE MAFIA",
+      "price": "11/2",
+      "runners": 11,
+      "liveHorse": "DOCTOR KILDARE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "DOCTOR KILDARE",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-11-29T14:40:34.205Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 467,
+    "recorded": 468,
     "pick": {
-      "settled": 461,
+      "settled": 462,
       "won": 100,
-      "pl": -14.39,
-      "roi": -3.1
+      "pl": -15.39,
+      "roi": -3.3
     },
     "favourite": {
-      "settled": 460,
+      "settled": 461,
       "won": 155,
-      "pl": -24.95,
-      "roi": -5.4
+      "pl": -25.95,
+      "roi": -5.6
     },
     "agree": {
-      "settled": 139,
+      "settled": 140,
       "won": 52,
-      "pl": -3.72,
-      "roi": -2.7
+      "pl": -4.72,
+      "roi": -3.4
     },
     "disagree": {
       "settled": 322,
