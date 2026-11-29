@@ -12578,10 +12578,18 @@
       "fav": {
         "horse": "ICEBERG THEORY",
         "price": "4/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/2",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-11-29T12:50:54.670Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "12/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-11-29|Carlisle|13:10",
@@ -12597,10 +12605,18 @@
       "fav": {
         "horse": "KEOPS DES BORDES",
         "price": "8/11",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/5",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-11-29T13:00:49.035Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/5",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-11-29|Ffos Las|13:20",
@@ -12639,33 +12655,52 @@
       },
       "recordedAt": "2026-11-29T13:20:47.022Z",
       "stake": 1
+    },
+    {
+      "id": "2026-11-29|Carlisle|13:40",
+      "date": "2026-11-29",
+      "course": "Carlisle",
+      "time": "13:40",
+      "horse": "LADY PHOEBE",
+      "price": "9/2",
+      "runners": 9,
+      "liveHorse": "LIKE MINDED",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "LIKE MINDED",
+        "price": "7/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-11-29T13:30:52.219Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 460,
+    "recorded": 461,
     "pick": {
-      "settled": 454,
+      "settled": 456,
       "won": 100,
-      "pl": -7.39,
-      "roi": -1.6
+      "pl": -9.39,
+      "roi": -2.1
     },
     "favourite": {
-      "settled": 454,
+      "settled": 456,
       "won": 155,
-      "pl": -18.95,
-      "roi": -4.2
+      "pl": -20.95,
+      "roi": -4.6
     },
     "agree": {
-      "settled": 137,
+      "settled": 138,
       "won": 52,
-      "pl": -1.72,
-      "roi": -1.3
+      "pl": -2.72,
+      "roi": -2
     },
     "disagree": {
-      "settled": 317,
+      "settled": 318,
       "won": 48,
-      "pl": -5.67,
-      "roi": -1.8
+      "pl": -6.67,
+      "roi": -2.1
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
