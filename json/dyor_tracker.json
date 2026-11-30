@@ -13377,10 +13377,18 @@
       "fav": {
         "horse": "MANEUVER",
         "price": "5/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-11-30T17:00:44.497Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/8",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-11-30|Wolverhampton|17:30",
@@ -13400,27 +13408,46 @@
       },
       "recordedAt": "2026-11-30T17:20:40.396Z",
       "stake": 1
+    },
+    {
+      "id": "2026-11-30|Kempton|17:45",
+      "date": "2026-11-30",
+      "course": "Kempton",
+      "time": "17:45",
+      "horse": "SERENITY DREAM",
+      "price": "6/1",
+      "runners": 12,
+      "liveHorse": "KINIRO",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "KINIRO",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-11-30T17:30:41.858Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 488,
+    "recorded": 489,
     "pick": {
-      "settled": 481,
+      "settled": 482,
       "won": 103,
-      "pl": -19.82,
-      "roi": -4.1
+      "pl": -20.82,
+      "roi": -4.3
     },
     "favourite": {
-      "settled": 478,
+      "settled": 479,
       "won": 159,
-      "pl": -33.12,
-      "roi": -6.9
+      "pl": -34.12,
+      "roi": -7.1
     },
     "agree": {
-      "settled": 143,
+      "settled": 144,
       "won": 53,
-      "pl": -4.48,
-      "roi": -3.1
+      "pl": -5.48,
+      "roi": -3.8
     },
     "disagree": {
       "settled": 338,
