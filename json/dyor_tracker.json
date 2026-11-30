@@ -13071,10 +13071,18 @@
       "fav": {
         "horse": "BAILLY'S COMET",
         "price": "9/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-11-30T13:30:49.005Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-11-30|Kempton|14:12",
@@ -13094,27 +13102,46 @@
       },
       "recordedAt": "2026-11-30T14:01:14.752Z",
       "stake": 1
+    },
+    {
+      "id": "2026-11-30|Plumpton|14:20",
+      "date": "2026-11-30",
+      "course": "Plumpton",
+      "time": "14:20",
+      "horse": "TANKARDSTOWN DIVA",
+      "price": "33/1",
+      "runners": 9,
+      "liveHorse": "ZARAKERJACK",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "ZARAKERJACK",
+        "price": "11/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-11-30T14:10:47.504Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 476,
+    "recorded": 477,
     "pick": {
-      "settled": 473,
+      "settled": 474,
       "won": 103,
-      "pl": -11.82,
-      "roi": -2.5
+      "pl": -12.82,
+      "roi": -2.7
     },
     "favourite": {
-      "settled": 471,
+      "settled": 472,
       "won": 159,
-      "pl": -26.12,
-      "roi": -5.5
+      "pl": -27.12,
+      "roi": -5.7
     },
     "agree": {
-      "settled": 141,
+      "settled": 142,
       "won": 53,
-      "pl": -2.48,
-      "roi": -1.8
+      "pl": -3.48,
+      "roi": -2.5
     },
     "disagree": {
       "settled": 332,
