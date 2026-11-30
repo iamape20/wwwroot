@@ -12456,7 +12456,10 @@
       "recordedAt": "2026-11-29T12:01:14.192Z",
       "stake": 1,
       "result": "won",
-      "isp": "5/4"
+      "isp": "5/4",
+      "bsp": 2.32255299,
+      "pl": 1.256,
+      "settledAt": "betfair_sp"
     },
     {
       "id": "2026-11-29|Ffos Las|12:20",
@@ -12528,7 +12531,10 @@
         "price": "10/11",
         "stake": 1,
         "result": "won",
-        "isp": "11/10"
+        "isp": "11/10",
+        "bsp": 2.16,
+        "pl": 1.102,
+        "settledAt": "betfair_sp"
       },
       "recordedAt": "2026-11-29T12:31:05.252Z",
       "stake": 1,
@@ -12661,7 +12667,10 @@
         "price": "4/7",
         "stake": 1,
         "result": "won",
-        "isp": "4/7"
+        "isp": "4/7",
+        "bsp": 1.66,
+        "pl": 0.627,
+        "settledAt": "betfair_sp"
       },
       "recordedAt": "2026-11-29T13:20:47.022Z",
       "stake": 1,
@@ -12713,12 +12722,18 @@
         "price": "9/4",
         "stake": 1,
         "result": "won",
-        "isp": "2/1"
+        "isp": "2/1",
+        "bsp": 3.3549362,
+        "pl": 2.237,
+        "settledAt": "betfair_sp"
       },
       "recordedAt": "2026-11-29T13:40:41.773Z",
       "stake": 1,
       "result": "won",
-      "isp": "2/1"
+      "isp": "2/1",
+      "bsp": 3.3549362,
+      "pl": 2.237,
+      "settledAt": "betfair_sp"
     },
     {
       "id": "2026-11-29|Fairyhouse|14:00",
@@ -12817,7 +12832,10 @@
         "price": "6/4",
         "stake": 1,
         "result": "won",
-        "isp": "7/4"
+        "isp": "7/4",
+        "bsp": 2.95894688,
+        "pl": 1.861,
+        "settledAt": "betfair_sp"
       },
       "recordedAt": "2026-11-29T14:20:41.368Z",
       "stake": 1,
@@ -12903,7 +12921,10 @@
       "recordedAt": "2026-11-29T15:00:38.243Z",
       "stake": 1,
       "result": "won",
-      "isp": "5/1"
+      "isp": "5/1",
+      "bsp": 9.49590806,
+      "pl": 8.071,
+      "settledAt": "betfair_sp"
     },
     {
       "id": "2026-11-29|Carlisle|15:18",
@@ -12990,30 +13011,30 @@
   "stats": {
     "recorded": 472,
     "pick": {
-      "settled": 468,
-      "won": 100,
-      "pl": -21.39,
-      "roi": -4.6
+      "settled": 471,
+      "won": 103,
+      "pl": -9.82,
+      "roi": -2.1
     },
     "favourite": {
-      "settled": 467,
-      "won": 155,
-      "pl": -31.95,
-      "roi": -6.8
+      "settled": 471,
+      "won": 159,
+      "pl": -26.12,
+      "roi": -5.5
     },
     "agree": {
-      "settled": 140,
-      "won": 52,
-      "pl": -4.72,
-      "roi": -3.4
+      "settled": 141,
+      "won": 53,
+      "pl": -2.48,
+      "roi": -1.8
     },
     "disagree": {
-      "settled": 328,
-      "won": 48,
-      "pl": -16.67,
-      "roi": -5.1
+      "settled": 330,
+      "won": 50,
+      "pl": -7.34,
+      "roi": -2.2
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
-  "lastBackfill": 1795989029453
+  "lastBackfill": 1796022075646
 }
