@@ -13556,25 +13556,52 @@
       "fav": {
         "horse": "TEGGY LASSO",
         "price": "10/3",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-11-30T19:20:34.273Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/1",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2026-11-30|Wolverhampton|20:00",
+      "date": "2026-11-30",
+      "course": "Wolverhampton",
+      "time": "20:00",
+      "horse": "RAGAIRE",
+      "price": "4/1",
+      "runners": 11,
+      "liveHorse": "CLARISSA ECLIPSE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "CLARISSA ECLIPSE",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-11-30T19:50:30.156Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 494,
+    "recorded": 495,
     "pick": {
-      "settled": 486,
+      "settled": 487,
       "won": 103,
-      "pl": -24.82,
-      "roi": -5.1
+      "pl": -25.82,
+      "roi": -5.3
     },
     "favourite": {
-      "settled": 482,
+      "settled": 483,
       "won": 159,
-      "pl": -37.12,
-      "roi": -7.7
+      "pl": -38.12,
+      "roi": -7.9
     },
     "agree": {
       "settled": 144,
@@ -13583,10 +13610,10 @@
       "roi": -3.8
     },
     "disagree": {
-      "settled": 342,
+      "settled": 343,
       "won": 50,
-      "pl": -19.34,
-      "roi": -5.7
+      "pl": -20.34,
+      "roi": -5.9
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
