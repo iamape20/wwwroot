@@ -13200,10 +13200,14 @@
       "fav": {
         "horse": "IVORY SERAPH",
         "price": "1/2",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "1/2"
       },
       "recordedAt": "2026-11-30T15:00:50.064Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "1/2"
     },
     {
       "id": "2026-11-30|Plumpton|15:20",
@@ -13223,10 +13227,29 @@
       },
       "recordedAt": "2026-11-30T15:10:52.276Z",
       "stake": 1
+    },
+    {
+      "id": "2026-11-30|Kempton|15:42",
+      "date": "2026-11-30",
+      "course": "Kempton",
+      "time": "15:42",
+      "horse": "ZEUSTER",
+      "price": "8/13",
+      "runners": 8,
+      "liveHorse": "ZEUSTER",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "ZEUSTER",
+        "price": "8/13",
+        "stake": 1
+      },
+      "recordedAt": "2026-11-30T15:30:46.107Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 481,
+    "recorded": 482,
     "pick": {
       "settled": 477,
       "won": 103,
