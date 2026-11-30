@@ -13046,10 +13046,16 @@
       "fav": {
         "horse": "L'AURIGE",
         "price": "13/8",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "15/8"
       },
       "recordedAt": "2026-11-30T13:00:48.875Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-11-30|Plumpton|13:45",
@@ -13074,10 +13080,10 @@
   "stats": {
     "recorded": 475,
     "pick": {
-      "settled": 472,
+      "settled": 473,
       "won": 103,
-      "pl": -10.82,
-      "roi": -2.3
+      "pl": -11.82,
+      "roi": -2.5
     },
     "favourite": {
       "settled": 471,
@@ -13092,10 +13098,10 @@
       "roi": -1.8
     },
     "disagree": {
-      "settled": 331,
+      "settled": 332,
       "won": 50,
-      "pl": -8.34,
-      "roi": -2.5
+      "pl": -9.34,
+      "roi": -2.8
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
