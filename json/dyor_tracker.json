@@ -13125,10 +13125,16 @@
       "fav": {
         "horse": "ZARAKERJACK",
         "price": "11/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "3/1"
       },
       "recordedAt": "2026-11-30T14:10:47.504Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "33/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-11-30|Kempton|14:42",
@@ -13148,15 +13154,34 @@
       },
       "recordedAt": "2026-11-30T14:30:52.993Z",
       "stake": 1
+    },
+    {
+      "id": "2026-11-30|Plumpton|14:50",
+      "date": "2026-11-30",
+      "course": "Plumpton",
+      "time": "14:50",
+      "horse": "SUPERSTYLIN",
+      "price": "4/1",
+      "runners": 7,
+      "liveHorse": "WALK IN THE WEST",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "WALK IN THE WEST",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-11-30T14:40:45.920Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 478,
+    "recorded": 479,
     "pick": {
-      "settled": 475,
+      "settled": 476,
       "won": 103,
-      "pl": -13.82,
-      "roi": -2.9
+      "pl": -14.82,
+      "roi": -3.1
     },
     "favourite": {
       "settled": 473,
@@ -13171,10 +13196,10 @@
       "roi": -3.1
     },
     "disagree": {
-      "settled": 332,
+      "settled": 333,
       "won": 50,
-      "pl": -9.34,
-      "roi": -2.8
+      "pl": -10.34,
+      "roi": -3.1
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
