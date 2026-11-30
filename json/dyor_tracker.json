@@ -13098,10 +13098,18 @@
       "fav": {
         "horse": "BASED",
         "price": "9/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/2",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-11-30T14:01:14.752Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-11-30|Plumpton|14:20",
@@ -13121,27 +13129,46 @@
       },
       "recordedAt": "2026-11-30T14:10:47.504Z",
       "stake": 1
+    },
+    {
+      "id": "2026-11-30|Kempton|14:42",
+      "date": "2026-11-30",
+      "course": "Kempton",
+      "time": "14:42",
+      "horse": "USAYLAH",
+      "price": "1/1",
+      "runners": 14,
+      "liveHorse": "USAYLAH",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "USAYLAH",
+        "price": "1/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-11-30T14:30:52.993Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 477,
+    "recorded": 478,
     "pick": {
-      "settled": 474,
+      "settled": 475,
       "won": 103,
-      "pl": -12.82,
-      "roi": -2.7
+      "pl": -13.82,
+      "roi": -2.9
     },
     "favourite": {
-      "settled": 472,
+      "settled": 473,
       "won": 159,
-      "pl": -27.12,
-      "roi": -5.7
+      "pl": -28.12,
+      "roi": -5.9
     },
     "agree": {
-      "settled": 142,
+      "settled": 143,
       "won": 53,
-      "pl": -3.48,
-      "roi": -2.5
+      "pl": -4.48,
+      "roi": -3.1
     },
     "disagree": {
       "settled": 332,
