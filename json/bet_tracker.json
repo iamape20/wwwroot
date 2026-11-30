@@ -5300,10 +5300,11 @@
       "runners": 7,
       "phase": "STOPPED",
       "stake": 0,
-      "result": null,
-      "isp": null,
+      "result": "lost",
+      "isp": "11/8",
       "bsp": null,
-      "pl": null
+      "pl": 0,
+      "settledAt": "lost"
     },
     {
       "id": "2026-11-30|Kempton|15:12",
@@ -5330,5 +5331,5 @@
   },
   "pausedAt": null,
   "restartNote": "Restarted 2026-10-02 13:51 UTC after the odds fix: every price, favourite and the 1.5x price-gap rule had been using Sporting Life's morning betting forecast, not live bookmaker prices (4 of 13 bets were not the real favourite). Previous test archived: json/bet_tracker_archive/bet_tracker_until_+process.argv[1]+.json",
-  "lastBackfill": 1796022067582
+  "lastBackfill": 1796053244492
 }
