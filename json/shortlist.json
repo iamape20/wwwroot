@@ -1,8 +1,56 @@
 {
   "date": "2026-12-01",
-  "builtAt": "2026-12-01T02:35:44.554Z",
+  "builtAt": "2026-12-01T09:00:11.036Z",
   "strong": [],
-  "moderate": [],
-  "dailyDouble": [],
-  "pickMode": "none"
+  "moderate": [
+    {
+      "horse": "ABSURDE",
+      "course": "Clonmel",
+      "time": "12:50",
+      "rating": "74.8",
+      "margin": "12.9",
+      "marginValue": 12.899999999999999,
+      "confidence": 83,
+      "meetingId": "122891",
+      "raceIndex": 2
+    },
+    {
+      "horse": "JEBAYLI",
+      "course": "Kempton",
+      "time": "14:09",
+      "rating": "64.2",
+      "margin": "14.0",
+      "marginValue": 14,
+      "confidence": 68,
+      "meetingId": "122864",
+      "raceIndex": 0
+    },
+    {
+      "horse": "THE STORE BOY",
+      "course": "Clonmel",
+      "time": "15:35",
+      "rating": "78.1",
+      "margin": "21.1",
+      "marginValue": 21.099999999999994,
+      "confidence": 80,
+      "meetingId": "122891",
+      "raceIndex": 7
+    }
+  ],
+  "dailyDouble": [
+    {
+      "horse": "THE STORE BOY",
+      "course": "Clonmel",
+      "time": "15:35",
+      "rating": "78.1",
+      "margin": "21.1",
+      "marginValue": 21.1,
+      "confidence": 80,
+      "meetingId": "122891",
+      "raceIndex": 7,
+      "tier": "Moderate",
+      "nap": true
+    }
+  ],
+  "pickMode": "single"
 }
