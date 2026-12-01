@@ -14020,10 +14020,18 @@
       "fav": {
         "horse": "JEBAYLI",
         "price": "4/5",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/6",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-01T14:01:59.540Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/6",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-01|Southwell|14:15",
@@ -14039,10 +14047,14 @@
       "fav": {
         "horse": "QUAVISTE",
         "price": "10/11",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/6"
       },
       "recordedAt": "2026-12-01T14:01:59.858Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "5/6"
     },
     {
       "id": "2026-12-01|Clonmel|14:25",
@@ -14081,27 +14093,46 @@
       },
       "recordedAt": "2026-12-01T14:21:03.807Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-01|Kempton|14:44",
+      "date": "2026-12-01",
+      "course": "Kempton",
+      "time": "14:44",
+      "horse": "SAXON CREST",
+      "price": "11/4",
+      "runners": 8,
+      "liveHorse": "SAXON CREST",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "SAXON CREST",
+        "price": "11/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-01T14:31:04.516Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 513,
+    "recorded": 514,
     "pick": {
-      "settled": 506,
+      "settled": 507,
       "won": 109,
-      "pl": -24.39,
-      "roi": -4.8
+      "pl": -25.39,
+      "roi": -5
     },
     "favourite": {
-      "settled": 502,
+      "settled": 503,
       "won": 169,
-      "pl": -29.89,
-      "roi": -6
+      "pl": -30.89,
+      "roi": -6.1
     },
     "agree": {
-      "settled": 150,
+      "settled": 151,
       "won": 58,
-      "pl": -0.77,
-      "roi": -0.5
+      "pl": -1.77,
+      "roi": -1.2
     },
     "disagree": {
       "settled": 356,

@@ -9145,7 +9145,11 @@
       "rating": 64.2,
       "runners": 6,
       "recordedAt": "2026-12-01T14:01:57.715Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/6",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-01|Southwell|14:15",
@@ -9157,15 +9161,17 @@
       "rating": 67.3,
       "runners": 13,
       "recordedAt": "2026-12-01T14:01:57.775Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "5/6"
     }
   ],
   "stats": {
     "recorded": 557,
-    "settled": 548,
+    "settled": 549,
     "won": 263,
-    "pl": -39.9,
-    "roi": -7.3
+    "pl": -40.9,
+    "roi": -7.4
   },
   "lastBackfill": 1796128878009
 }
