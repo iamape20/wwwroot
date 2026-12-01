@@ -14176,10 +14176,14 @@
       "fav": {
         "horse": "POTTERS PAL",
         "price": "10/3",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "3/1"
       },
       "recordedAt": "2026-12-01T14:50:53.631Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "3/1"
     },
     {
       "id": "2026-12-01|Sedgefield|15:10",
@@ -14237,10 +14241,29 @@
       },
       "recordedAt": "2026-12-01T15:10:51.331Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-01|Clonmel|15:35",
+      "date": "2026-12-01",
+      "course": "Clonmel",
+      "time": "15:35",
+      "horse": "THE STORE BOY",
+      "price": "11/4",
+      "runners": 15,
+      "liveHorse": "THE STORE BOY",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "THE STORE BOY",
+        "price": "11/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-01T15:20:55.531Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 519,
+    "recorded": 520,
     "pick": {
       "settled": 511,
       "won": 109,
