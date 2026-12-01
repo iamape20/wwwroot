@@ -14124,10 +14124,18 @@
       "fav": {
         "horse": "SAXON CREST",
         "price": "11/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-01T14:31:04.516Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-01|Southwell|14:50",
@@ -14166,27 +14174,46 @@
       },
       "recordedAt": "2026-12-01T14:50:53.631Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-01|Sedgefield|15:10",
+      "date": "2026-12-01",
+      "course": "Sedgefield",
+      "time": "15:10",
+      "horse": "DAN DARED",
+      "price": "9/1",
+      "runners": 5,
+      "liveHorse": "MATTEO NONANTAIS",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MATTEO NONANTAIS",
+        "price": "6/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-01T15:00:59.425Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 516,
+    "recorded": 517,
     "pick": {
-      "settled": 509,
+      "settled": 510,
       "won": 109,
-      "pl": -27.39,
-      "roi": -5.4
+      "pl": -28.39,
+      "roi": -5.6
     },
     "favourite": {
-      "settled": 505,
+      "settled": 506,
       "won": 169,
-      "pl": -32.89,
-      "roi": -6.5
+      "pl": -33.89,
+      "roi": -6.7
     },
     "agree": {
-      "settled": 152,
+      "settled": 153,
       "won": 58,
-      "pl": -2.77,
-      "roi": -1.8
+      "pl": -3.77,
+      "roi": -2.5
     },
     "disagree": {
       "settled": 357,
