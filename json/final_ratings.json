@@ -34904,8 +34904,8 @@
               },
               "sample_size": 0
             },
-            "v2_score": 61.2,
-            "power_rating": 61.2,
+            "v2_score": 62.3,
+            "power_rating": 62.3,
             "confidence": 39,
             "confidence_grade": "CAUTIOUS",
             "rating_breakdown": {
@@ -34915,9 +34915,9 @@
                 "weighted": 16.2
               },
               "context": {
-                "score": 0,
+                "score": 7,
                 "weight": 0.15,
-                "weighted": 0
+                "weighted": 1.05
               },
               "market": {
                 "score": 100,
@@ -34958,15 +34958,17 @@
               },
               "context": {
                 "engine": "context",
-                "score": 0,
+                "score": 7,
                 "confidence": "Low",
-                "reasons": [],
+                "reasons": [
+                  "Trainer hot form: 59/121 placed last 14 days"
+                ],
                 "metrics": {
                   "averageOR": 0,
                   "wins": 0,
                   "places": 0,
                   "averageFinish": 0,
-                  "trainerFormPoints": 0,
+                  "trainerFormPoints": 7,
                   "jockeyOnDebutantPoints": 0,
                   "jockeyWonOutsiderPoints": 0
                 }
@@ -35001,7 +35003,7 @@
                 }
               }
             },
-            "checklist_rating": 33.3,
+            "checklist_rating": 42.9,
             "checklist_breakdown": {
               "class": {
                 "points": 0,
@@ -35074,11 +35076,10 @@
                 "evidence": "5 of 20 rides placed in the last 14 days"
               },
               "trainer": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "No trainer profile data available"
+                "points": 1,
+                "max": 1,
+                "answer": "Yes",
+                "evidence": "59 of 121 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -35090,7 +35091,8 @@
                 "points": 0,
                 "max": 0,
                 "answer": "N/A",
-                "evidence": null
+                "evidence": null,
+                "note": "Fewer than 10 runs at this course on record"
               },
               "jockeyCourse": {
                 "points": 0,
@@ -35103,7 +35105,8 @@
                 "points": 0,
                 "max": 0,
                 "answer": "N/A",
-                "evidence": null
+                "evidence": null,
+                "note": "Fewer than 10 runs recorded for this trainer-jockey pairing"
               },
               "jockeyOnDebutant": {
                 "points": 0,
@@ -35148,11 +35151,11 @@
               "weightAdvantage": 7,
               "combined": null
             },
-            "checklist_points": "2/6",
-            "checklist_earned_points": 2,
+            "checklist_points": "3/7",
+            "checklist_earned_points": 3,
             "stat_rating": 23.53,
             "meta_rating": 12.1,
-            "trainer_trend": null,
+            "trainer_trend": "flat",
             "form_chance": 0.167,
             "form_facts": {
               "runs": 0,
@@ -35254,8 +35257,8 @@
             },
             "v2_score": 63.5,
             "power_rating": 63.5,
-            "confidence": 50,
-            "confidence_grade": "MODERATE",
+            "confidence": 44,
+            "confidence_grade": "CAUTIOUS",
             "rating_breakdown": {
               "form": {
                 "score": 35,
