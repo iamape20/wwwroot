@@ -14199,10 +14199,18 @@
       "fav": {
         "horse": "MATTEO NONANTAIS",
         "price": "6/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-01T15:00:59.425Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "12/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-01|Kempton|15:19",
@@ -14218,10 +14226,18 @@
       "fav": {
         "horse": "CROWN OF IVY",
         "price": "1/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/9",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-01T15:10:51.179Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/9",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-01|Southwell|15:25",
@@ -14265,28 +14281,28 @@
   "stats": {
     "recorded": 520,
     "pick": {
-      "settled": 511,
+      "settled": 513,
       "won": 109,
-      "pl": -29.39,
-      "roi": -5.8
+      "pl": -31.39,
+      "roi": -6.1
     },
     "favourite": {
-      "settled": 506,
+      "settled": 508,
       "won": 169,
-      "pl": -33.89,
-      "roi": -6.7
+      "pl": -35.89,
+      "roi": -7.1
     },
     "agree": {
-      "settled": 153,
+      "settled": 154,
       "won": 58,
-      "pl": -3.77,
-      "roi": -2.5
+      "pl": -4.77,
+      "roi": -3.1
     },
     "disagree": {
-      "settled": 358,
+      "settled": 359,
       "won": 51,
-      "pl": -25.62,
-      "roi": -7.2
+      "pl": -26.62,
+      "roi": -7.4
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
