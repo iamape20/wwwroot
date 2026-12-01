@@ -14503,10 +14503,14 @@
       "fav": {
         "horse": "DARN HOT DAME",
         "price": "11/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "3/1"
       },
       "recordedAt": "2026-12-01T17:50:46.956Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "3/1"
     },
     {
       "id": "2026-12-01|Wolverhampton|18:15",
@@ -14526,10 +14530,29 @@
       },
       "recordedAt": "2026-12-01T18:00:48.355Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-01|Kempton|18:30",
+      "date": "2026-12-01",
+      "course": "Kempton",
+      "time": "18:30",
+      "horse": "CALSHOT SPIT",
+      "price": "10/3",
+      "runners": 12,
+      "liveHorse": "CHILLI KING",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "CHILLI KING",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-01T18:20:41.270Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 530,
+    "recorded": 531,
     "pick": {
       "settled": 518,
       "won": 109,
