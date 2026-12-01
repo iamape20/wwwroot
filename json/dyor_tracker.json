@@ -14630,14 +14630,39 @@
       "fav": {
         "horse": "SEA FOUNDER",
         "price": "10/3",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "10/3",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-01T19:30:40.660Z",
+      "stake": 1,
+      "result": "won",
+      "isp": "7/2"
+    },
+    {
+      "id": "2026-12-01|Wolverhampton|20:15",
+      "date": "2026-12-01",
+      "course": "Wolverhampton",
+      "time": "20:15",
+      "horse": "NOLTON CROSS",
+      "price": "7/4",
+      "runners": 7,
+      "liveHorse": "MOMENT OF LIGHT",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MOMENT OF LIGHT",
+        "price": "6/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-01T20:00:36.503Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 534,
+    "recorded": 535,
     "pick": {
       "settled": 522,
       "won": 109,
@@ -14645,10 +14670,10 @@
       "roi": -7.7
     },
     "favourite": {
-      "settled": 515,
+      "settled": 516,
       "won": 169,
-      "pl": -42.89,
-      "roi": -8.3
+      "pl": -43.89,
+      "roi": -8.5
     },
     "agree": {
       "settled": 156,
