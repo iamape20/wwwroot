@@ -13841,10 +13841,14 @@
       "fav": {
         "horse": "MIDDAY RENDEZVOUS",
         "price": "4/7",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "4/5"
       },
       "recordedAt": "2026-12-01T12:51:03.607Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "4/5"
     },
     {
       "id": "2026-12-01|Southwell|13:10",
@@ -13883,10 +13887,29 @@
       },
       "recordedAt": "2026-12-01T13:11:11.698Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-01|Sedgefield|13:30",
+      "date": "2026-12-01",
+      "course": "Sedgefield",
+      "time": "13:30",
+      "horse": "KNACKER TRAPPER",
+      "price": "9/2",
+      "runners": 7,
+      "liveHorse": "ALIDAM",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "ALIDAM",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-01T13:21:06.865Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 505,
+    "recorded": 506,
     "pick": {
       "settled": 500,
       "won": 109,
