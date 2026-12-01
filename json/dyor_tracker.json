@@ -14070,10 +14070,18 @@
       "fav": {
         "horse": "OPPOSITE ENDS",
         "price": "7/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-01T14:11:06.666Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-01|Sedgefield|14:35",
@@ -14112,27 +14120,46 @@
       },
       "recordedAt": "2026-12-01T14:31:04.516Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-01|Southwell|14:50",
+      "date": "2026-12-01",
+      "course": "Southwell",
+      "time": "14:50",
+      "horse": "CRYSTAL GLANCE",
+      "price": "9/1",
+      "runners": 8,
+      "liveHorse": "DELTA BLUES BELLE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "DELTA BLUES BELLE",
+        "price": "10/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-01T14:41:10.864Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 514,
+    "recorded": 515,
     "pick": {
-      "settled": 507,
+      "settled": 508,
       "won": 109,
-      "pl": -25.39,
-      "roi": -5
+      "pl": -26.39,
+      "roi": -5.2
     },
     "favourite": {
-      "settled": 503,
+      "settled": 504,
       "won": 169,
-      "pl": -30.89,
-      "roi": -6.1
+      "pl": -31.89,
+      "roi": -6.3
     },
     "agree": {
-      "settled": 151,
+      "settled": 152,
       "won": 58,
-      "pl": -1.77,
-      "roi": -1.2
+      "pl": -2.77,
+      "roi": -1.8
     },
     "disagree": {
       "settled": 356,
