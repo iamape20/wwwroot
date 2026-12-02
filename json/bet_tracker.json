@@ -5398,8 +5398,9 @@
       "stake": 0,
       "result": "won",
       "isp": "4/5",
-      "bsp": null,
-      "pl": null
+      "bsp": 2.04,
+      "pl": 0,
+      "settledAt": "betfair_sp"
     },
     {
       "id": "2026-12-01|Southwell|14:15",
@@ -5413,8 +5414,9 @@
       "stake": 0,
       "result": "won",
       "isp": "5/6",
-      "bsp": null,
-      "pl": null
+      "bsp": 2.08,
+      "pl": 0,
+      "settledAt": "betfair_sp"
     },
     {
       "id": "2026-12-01|Wolverhampton|17:15",
@@ -5428,8 +5430,9 @@
       "stake": 0,
       "result": "won",
       "isp": "2/5",
-      "bsp": null,
-      "pl": null
+      "bsp": 1.47,
+      "pl": 0,
+      "settledAt": "betfair_sp"
     },
     {
       "id": "2026-12-01|Wolverhampton|17:45",
@@ -5443,8 +5446,9 @@
       "stake": 0,
       "result": "won",
       "isp": "10/11",
-      "bsp": null,
-      "pl": null
+      "bsp": 1.95,
+      "pl": 0,
+      "settledAt": "betfair_sp"
     }
   ],
   "verdict": {
@@ -5456,5 +5460,5 @@
   },
   "pausedAt": null,
   "restartNote": "Restarted 2026-10-02 13:51 UTC after the odds fix: every price, favourite and the 1.5x price-gap rule had been using Sporting Life's morning betting forecast, not live bookmaker prices (4 of 13 bets were not the real favourite). Previous test archived: json/bet_tracker_archive/bet_tracker_until_+process.argv[1]+.json",
-  "lastBackfill": 1796154629389
+  "lastBackfill": 1796194885824
 }
