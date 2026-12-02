@@ -15363,10 +15363,16 @@
       "fav": {
         "horse": "GO ATHLETICO",
         "price": "5/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "11/10"
       },
       "recordedAt": "2026-12-02T16:01:19.548Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "15/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-02|Newcastle|16:20",
@@ -15382,10 +15388,18 @@
       "fav": {
         "horse": "KEBLE FOREVER",
         "price": "8/11",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "8/11",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-02T16:10:57.179Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "6/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-02|Southwell|16:30",
@@ -15405,21 +15419,40 @@
       },
       "recordedAt": "2026-12-02T16:20:53.507Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-02|Dundalk|16:40",
+      "date": "2026-12-02",
+      "course": "Dundalk",
+      "time": "16:40",
+      "horse": "THE PIPEMAN",
+      "price": "5/2",
+      "runners": 4,
+      "liveHorse": "AVALON QUEEN",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "AVALON QUEEN",
+        "price": "6/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-02T16:31:09.703Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 561,
+    "recorded": 562,
     "pick": {
-      "settled": 552,
+      "settled": 554,
       "won": 121,
-      "pl": -36.59,
-      "roi": -6.6
+      "pl": -38.59,
+      "roi": -7
     },
     "favourite": {
-      "settled": 549,
+      "settled": 550,
       "won": 186,
-      "pl": -31.42,
-      "roi": -5.7
+      "pl": -32.42,
+      "roi": -5.9
     },
     "agree": {
       "settled": 172,
@@ -15428,10 +15461,10 @@
       "roi": -0.7
     },
     "disagree": {
-      "settled": 380,
+      "settled": 382,
       "won": 54,
-      "pl": -35.35,
-      "roi": -9.3
+      "pl": -37.35,
+      "roi": -9.8
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",

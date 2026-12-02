@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:20:50.435Z",
+  "generatedAt": "2026-12-02T16:31:04.248Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-02",
       "course": "Newcastle",
       "off": "16:20",
-      "horse": "KEBLE FOREVER"
-    }
-  ],
-  "recent": [
+      "horse": "KEBLE FOREVER",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-12-02",
       "course": "Newcastle",
@@ -174,21 +179,10 @@
       "bsp": null,
       "pl": 0,
       "settledAt": "lost"
-    },
-    {
-      "date": "2026-11-29",
-      "course": "Fairyhouse",
-      "off": "12:30",
-      "horse": "INTERSTELLAR",
-      "phase": "STOPPED",
-      "result": "lost",
-      "bsp": null,
-      "pl": 0,
-      "settledAt": "lost"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-02T16:20:50.339Z",
+    "updatedAt": "2026-12-02T16:31:04.097Z",
     "claude": {
       "races": 38,
       "won": 7,
