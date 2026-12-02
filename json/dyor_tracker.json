@@ -14819,10 +14819,18 @@
       "fav": {
         "horse": "GATINEAU PARK",
         "price": "1/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-02T12:21:14.597Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-02|Catterick|12:50",
@@ -14842,27 +14850,46 @@
       },
       "recordedAt": "2026-12-02T12:41:10.580Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-02|Haydock|13:05",
+      "date": "2026-12-02",
+      "course": "Haydock",
+      "time": "13:05",
+      "horse": "LUDOIS",
+      "price": "10/3",
+      "runners": 4,
+      "liveHorse": "LE ROI REMI",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "LE ROI REMI",
+        "price": "10/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-02T12:51:17.053Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 539,
+    "recorded": 540,
     "pick": {
-      "settled": 536,
+      "settled": 537,
       "won": 121,
-      "pl": -20.59,
-      "roi": -3.8
+      "pl": -21.59,
+      "roi": -4
     },
     "favourite": {
-      "settled": 535,
+      "settled": 536,
       "won": 186,
-      "pl": -17.42,
-      "roi": -3.3
+      "pl": -18.42,
+      "roi": -3.4
     },
     "agree": {
-      "settled": 165,
+      "settled": 166,
       "won": 67,
-      "pl": 5.76,
-      "roi": 3.5
+      "pl": 4.76,
+      "roi": 2.9
     },
     "disagree": {
       "settled": 371,
