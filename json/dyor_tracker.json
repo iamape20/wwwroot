@@ -15311,10 +15311,18 @@
       "fav": {
         "horse": "LIQUID COOLED",
         "price": "7/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "2/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-02T15:41:01.431Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "2/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-02|Southwell|16:00",
@@ -15330,10 +15338,16 @@
       "fav": {
         "horse": "TOMORROW DAY",
         "price": "11/10",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-02T15:51:00.086Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "15/2"
     },
     {
       "id": "2026-12-02|Dundalk|16:10",
@@ -15353,27 +15367,46 @@
       },
       "recordedAt": "2026-12-02T16:01:19.548Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-02|Newcastle|16:20",
+      "date": "2026-12-02",
+      "course": "Newcastle",
+      "time": "16:20",
+      "horse": "BATTLEFIELD BOY",
+      "price": "11/2",
+      "runners": 7,
+      "liveHorse": "KEBLE FOREVER",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "KEBLE FOREVER",
+        "price": "8/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-02T16:10:57.179Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 559,
+    "recorded": 560,
     "pick": {
-      "settled": 551,
+      "settled": 552,
       "won": 121,
-      "pl": -35.59,
-      "roi": -6.5
+      "pl": -36.59,
+      "roi": -6.6
     },
     "favourite": {
-      "settled": 547,
+      "settled": 549,
       "won": 186,
-      "pl": -29.42,
-      "roi": -5.4
+      "pl": -31.42,
+      "roi": -5.7
     },
     "agree": {
-      "settled": 171,
+      "settled": 172,
       "won": 67,
-      "pl": -0.24,
-      "roi": -0.1
+      "pl": -1.24,
+      "roi": -0.7
     },
     "disagree": {
       "settled": 380,
