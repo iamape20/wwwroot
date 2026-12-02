@@ -14946,10 +14946,14 @@
       "fav": {
         "horse": "POETS WHISPER",
         "price": "1/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "4/9"
       },
       "recordedAt": "2026-12-02T13:21:05.124Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "4/9"
     },
     {
       "id": "2026-12-02|Catterick|13:50",
@@ -14988,10 +14992,29 @@
       },
       "recordedAt": "2026-12-02T13:41:03.803Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-02|Haydock|14:05",
+      "date": "2026-12-02",
+      "course": "Haydock",
+      "time": "14:05",
+      "horse": "TWIG",
+      "price": "8/1",
+      "runners": 8,
+      "liveHorse": "YOUR DARLING",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "YOUR DARLING",
+        "price": "3/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-02T13:51:18.931Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 545,
+    "recorded": 546,
     "pick": {
       "settled": 539,
       "won": 121,
