@@ -7,6 +7,12 @@ function escapeHtml(str) {
     return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;");
 }
 
+// Stored race times are UTC (as the cards); show UK time. Anything unparseable is shown as it is.
+function ukTime(date, time) {
+    const ms = Date.parse(`${date}T${time}:00Z`);
+    return Number.isFinite(ms) ? new Date(ms).toLocaleTimeString("en-GB", { timeZone: "Europe/London", hour: "2-digit", minute: "2-digit" }) : String(time ?? "");
+}
+
 // NAP rule test progress (user 2026-11-06 "show the NAP rule test progress"):
 // js/napRuleTest.js locks each rule's pick at 9am and settles it at Betfair SP
 // after 5%; a rule passes in profit after passAt picks and in both halves.
@@ -22,7 +28,7 @@ function renderRuleTest(rt, paused) {
         : p.outcome === "won" ? `<span class="record-plus">won</span> SP ${+Number(p.bsp).toFixed(2)}`
         : p.outcome === "lost" ? `<span class="record-minus">lost</span> SP ${+Number(p.bsp).toFixed(2)}`
         : p.outcome === "void" ? `<span class="record-since">void (non-runner)</span>` : `<span class="record-since">to run</span>`;
-    const pick = p => p ? `<b>${escapeHtml(p.horse)}</b> <span class="record-since">${escapeHtml(p.course)} ${escapeHtml(p.time)} &middot; ${escapeHtml(p.odds)}</span> ${res(p)}` : res(p);
+    const pick = (p, date) => p ? `<b>${escapeHtml(p.horse)}</b> <span class="record-since">${escapeHtml(p.course)} ${escapeHtml(ukTime(date, p.time))} &middot; ${escapeHtml(p.odds)}</span> ${res(p)}` : res(p);
     const cards = rules.map(([k, t]) => {
         const pct = Math.min(100, Math.round(100 * t.picks / (t.passAt || 100)));
         const halves = t.picks >= 2 ? t.halves.map((h, i) => `<span class="${h > 0 ? "record-plus" : "record-minus"}">${i ? "2nd" : "1st"} half ${h > 0 ? "+" : ""}${h}%</span>`).join(" ") : "";
@@ -40,11 +46,11 @@ function renderRuleTest(rt, paused) {
     const recent = rt.recent || [];
     const todayRow = recent.find(d => d.date === today);
     const todayHtml = todayRow
-        ? rules.map(([k]) => `<div class="record-row">${escapeHtml(k)}: ${pick(todayRow.picks[k])}</div>`).join("")
+        ? rules.map(([k]) => `<div class="record-row">${escapeHtml(k)}: ${pick(todayRow.picks[k], todayRow.date)}</div>`).join("")
         : `<div class="record-row record-since">Today's picks lock at 9am.</div>`;
     const past = recent.filter(d => d.date !== today);
     const pastHtml = past.length ? `<div class="rule-test-sub">Recent picks</div><table class="rule-test-table"><tbody>${past.map(d =>
-        `<tr><td class="record-since">${day(d.date)}</td>${rules.map(([k]) => `<td>${escapeHtml(k)}: ${pick(d.picks[k])}</td>`).join("")}</tr>`).join("")}</tbody></table>` : "";
+        `<tr><td class="record-since">${day(d.date)}</td>${rules.map(([k]) => `<td>${escapeHtml(k)}: ${pick(d.picks[k], d.date)}</td>`).join("")}</tr>`).join("")}</tbody></table>` : "";
     el.innerHTML = `<div class="results-strip-label">NAP rule test</div>
         <div class="record-since">Two ways of choosing the NAP, on trial since ${day(String(rt.startedAt).slice(0, 10))}. Each picks one horse at 9am, settled at Betfair SP after 5%, £1 a pick. To pass, a rule must be in profit after ${rules[0][1].passAt} picks and in both halves.${paused ? " Real-money bets stay paused until one passes." : ""}</div>
         <div class="rule-test-rules">${cards}</div>
@@ -71,7 +77,7 @@ function renderExtraPlaces(ep) {
         : b.outcome === "placed" ? `<span class="record-plus">${ord(b.pos)}</span>${b.pos > b.stdPlaces ? " (the extra place)" : ""} ${pts(b.pl)}`
         : b.outcome === "lost" ? `<span class="record-minus">${b.pos && b.pos < 99 ? ord(b.pos) : "unplaced"}</span> ${pts(b.pl)}`
         : b.outcome === "void" ? `<span class="record-since">void</span>` : `<span class="record-since">to run</span>`;
-    const bet = b => `<div class="record-row"><b>${escapeHtml(b.horse)}</b> <span class="record-since">${escapeHtml(b.course)} ${escapeHtml(b.time)} &middot; ${odds(b.price)} with ${escapeHtml(String(b.book).replace(/ v\d+$/, ""))}, ${b.places} places at ${fr(b.frac)} (usually ${b.stdPlaces})</span> ${res(b)}</div>`;
+    const bet = b => `<div class="record-row"><b>${escapeHtml(b.horse)}</b> <span class="record-since">${escapeHtml(b.course)} ${escapeHtml(ukTime(today, b.time))} &middot; ${odds(b.price)} with ${escapeHtml(String(b.book).replace(/ v\d+$/, ""))}, ${b.places} places at ${fr(b.frac)} (usually ${b.stdPlaces})</span> ${res(b)}</div>`;
     const pct = Math.min(100, Math.round(100 * ep.bets / (ep.passAt || 300)));
     const halves = ep.bets >= 2 ? ep.halves.map((h, i) => `<span class="${h > 0 ? "record-plus" : "record-minus"}">${i ? "2nd" : "1st"} half ${pc(h)}</span>`).join(" ") : "";
     const verdict = ep.verdict ? `<span class="rule-test-verdict rule-test-${ep.verdict.toLowerCase()}">${ep.verdict}</span>` : "";
@@ -129,7 +135,7 @@ function renderBogTest(bg) {
         const done = todayRow.bets.filter(b => b.pl != null);
         const head = `${todayRow.bets.length} bets &middot; ${done.filter(b => b.outcome === "won").length} won of ${done.length} run${done.length ? ` &middot; ${pts(done.reduce((s, b) => s + b.pl, 0))}` : ""}`;
         todayHtml = todayRow.bets.length ? `<details class="bog-today"><summary>${head}</summary><table class="rule-test-table"><tbody>${
-            [...todayRow.bets].sort((a, b) => a.time.localeCompare(b.time)).map(b => `<tr><td class="record-since">${escapeHtml(b.time)}</td><td><b>${escapeHtml(b.horse)}</b> <span class="record-since">${escapeHtml(b.course)} &middot; ${escapeHtml(b.odds)}</span> ${res(b)}</td></tr>`).join("")
+            [...todayRow.bets].sort((a, b) => a.time.localeCompare(b.time)).map(b => `<tr><td class="record-since">${escapeHtml(ukTime(todayRow.date, b.time))}</td><td><b>${escapeHtml(b.horse)}</b> <span class="record-since">${escapeHtml(b.course)} &middot; ${escapeHtml(b.odds)}</span> ${res(b)}</td></tr>`).join("")
         }</tbody></table></details>` : `<div class="record-row record-since">No bets today: no top-rated horse at evens to 4/1.</div>`;
     }
     const past = recent.filter(d => d.date !== today);
