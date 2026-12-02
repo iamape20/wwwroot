@@ -14969,10 +14969,18 @@
       "fav": {
         "horse": "YES DAY",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "15/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-02T13:41:03.777Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "15/8",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-02|Southwell|13:55",
@@ -14988,10 +14996,18 @@
       "fav": {
         "horse": "SYCAMORE GAP",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "3/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-02T13:41:03.803Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "3/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-02|Haydock|14:05",
@@ -15011,27 +15027,46 @@
       },
       "recordedAt": "2026-12-02T13:51:18.931Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-02|Catterick|14:20",
+      "date": "2026-12-02",
+      "course": "Catterick",
+      "time": "14:20",
+      "horse": "LITTLETOWN LAD",
+      "price": "13/8",
+      "runners": 8,
+      "liveHorse": "LITTLETOWN LAD",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "LITTLETOWN LAD",
+        "price": "13/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-02T14:11:06.440Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 546,
+    "recorded": 547,
     "pick": {
-      "settled": 539,
+      "settled": 541,
       "won": 121,
-      "pl": -23.59,
-      "roi": -4.4
+      "pl": -25.59,
+      "roi": -4.7
     },
     "favourite": {
-      "settled": 538,
+      "settled": 540,
       "won": 186,
-      "pl": -20.42,
-      "roi": -3.8
+      "pl": -22.42,
+      "roi": -4.2
     },
     "agree": {
-      "settled": 166,
+      "settled": 168,
       "won": 67,
-      "pl": 4.76,
-      "roi": 2.9
+      "pl": 2.76,
+      "roi": 1.6
     },
     "disagree": {
       "settled": 373,
