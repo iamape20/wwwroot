@@ -14792,10 +14792,18 @@
       "fav": {
         "horse": "MONSIEUR LE FUZZ",
         "price": "13/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-02T12:11:10.696Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-02|Haydock|12:35",
@@ -14815,21 +14823,40 @@
       },
       "recordedAt": "2026-12-02T12:21:14.597Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-02|Catterick|12:50",
+      "date": "2026-12-02",
+      "course": "Catterick",
+      "time": "12:50",
+      "horse": "ROSE WARRIOR",
+      "price": "6/4",
+      "runners": 8,
+      "liveHorse": "ROSE WARRIOR",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "ROSE WARRIOR",
+        "price": "6/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-02T12:41:10.580Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 538,
+    "recorded": 539,
     "pick": {
-      "settled": 535,
+      "settled": 536,
       "won": 121,
-      "pl": -19.59,
-      "roi": -3.7
+      "pl": -20.59,
+      "roi": -3.8
     },
     "favourite": {
-      "settled": 534,
+      "settled": 535,
       "won": 186,
-      "pl": -16.42,
-      "roi": -3.1
+      "pl": -17.42,
+      "roi": -3.3
     },
     "agree": {
       "settled": 165,
@@ -14838,10 +14865,10 @@
       "roi": 3.5
     },
     "disagree": {
-      "settled": 370,
+      "settled": 371,
       "won": 54,
-      "pl": -25.35,
-      "roi": -6.9
+      "pl": -26.35,
+      "roi": -7.1
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
