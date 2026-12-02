@@ -14896,10 +14896,16 @@
       "fav": {
         "horse": "OUR PEGGY",
         "price": "4/5",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/6"
       },
       "recordedAt": "2026-12-02T13:11:19.379Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-02|Southwell|13:25",
@@ -14915,10 +14921,16 @@
       "fav": {
         "horse": "OUR PLANET",
         "price": "5/6",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "10/11",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-02T13:11:19.407Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "10/3"
     },
     {
       "id": "2026-12-02|Haydock|13:35",
@@ -14938,21 +14950,59 @@
       },
       "recordedAt": "2026-12-02T13:21:05.124Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-02|Catterick|13:50",
+      "date": "2026-12-02",
+      "course": "Catterick",
+      "time": "13:50",
+      "horse": "YES DAY",
+      "price": "15/8",
+      "runners": 4,
+      "liveHorse": "YES DAY",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "YES DAY",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-02T13:41:03.777Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-02|Southwell|13:55",
+      "date": "2026-12-02",
+      "course": "Southwell",
+      "time": "13:55",
+      "horse": "SYCAMORE GAP",
+      "price": "5/2",
+      "runners": 9,
+      "liveHorse": "SYCAMORE GAP",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "SYCAMORE GAP",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-02T13:41:03.803Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 543,
+    "recorded": 545,
     "pick": {
-      "settled": 538,
+      "settled": 539,
       "won": 121,
-      "pl": -22.59,
-      "roi": -4.2
+      "pl": -23.59,
+      "roi": -4.4
     },
     "favourite": {
-      "settled": 537,
+      "settled": 538,
       "won": 186,
-      "pl": -19.42,
-      "roi": -3.6
+      "pl": -20.42,
+      "roi": -3.8
     },
     "agree": {
       "settled": 166,
@@ -14961,10 +15011,10 @@
       "roi": 2.9
     },
     "disagree": {
-      "settled": 372,
+      "settled": 373,
       "won": 54,
-      "pl": -27.35,
-      "roi": -7.4
+      "pl": -28.35,
+      "roi": -7.6
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
