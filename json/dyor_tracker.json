@@ -15207,10 +15207,16 @@
       "fav": {
         "horse": "MOORLAND BELLE",
         "price": "6/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "11/8"
       },
       "recordedAt": "2026-12-02T15:11:14.688Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-02|Newcastle|15:18",
@@ -15226,10 +15232,18 @@
       "fav": {
         "horse": "DON'T HURRY LOVE",
         "price": "8/13",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/6",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-02T15:11:14.885Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/6",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-02|Southwell|15:30",
@@ -15245,10 +15259,16 @@
       "fav": {
         "horse": "KAITO",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "2/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-02T15:20:58.847Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "7/2"
     },
     {
       "id": "2026-12-02|Dundalk|15:40",
@@ -15268,35 +15288,54 @@
       },
       "recordedAt": "2026-12-02T15:31:06.437Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-02|Newcastle|15:50",
+      "date": "2026-12-02",
+      "course": "Newcastle",
+      "time": "15:50",
+      "horse": "LIQUID COOLED",
+      "price": "7/4",
+      "runners": 8,
+      "liveHorse": "LIQUID COOLED",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "LIQUID COOLED",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-02T15:41:01.431Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 556,
+    "recorded": 557,
     "pick": {
-      "settled": 548,
+      "settled": 550,
       "won": 121,
-      "pl": -32.59,
-      "roi": -5.9
+      "pl": -34.59,
+      "roi": -6.3
     },
     "favourite": {
-      "settled": 544,
+      "settled": 546,
       "won": 186,
-      "pl": -26.42,
-      "roi": -4.9
+      "pl": -28.42,
+      "roi": -5.2
     },
     "agree": {
-      "settled": 170,
+      "settled": 171,
       "won": 67,
-      "pl": 0.76,
-      "roi": 0.4
+      "pl": -0.24,
+      "roi": -0.1
     },
     "disagree": {
-      "settled": 378,
+      "settled": 379,
       "won": 54,
-      "pl": -33.35,
-      "roi": -8.8
+      "pl": -34.35,
+      "roi": -9.1
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
-  "lastBackfill": 1796214679489
+  "lastBackfill": 1796226061448
 }
