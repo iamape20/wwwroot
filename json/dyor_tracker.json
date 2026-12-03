@@ -16884,10 +16884,16 @@
       "fav": {
         "horse": "HEAD FOR FREEDOM",
         "price": "6/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "11/8"
       },
       "recordedAt": "2026-12-03T19:50:45.367Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "13/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-03|Chelmsford City|20:15",
@@ -16912,10 +16918,10 @@
   "stats": {
     "recorded": 617,
     "pick": {
-      "settled": 602,
+      "settled": 603,
       "won": 127,
-      "pl": -55.43,
-      "roi": -9.2
+      "pl": -56.43,
+      "roi": -9.4
     },
     "favourite": {
       "settled": 595,
@@ -16930,10 +16936,10 @@
       "roi": -2.5
     },
     "disagree": {
-      "settled": 422,
+      "settled": 423,
       "won": 58,
-      "pl": -50.93,
-      "roi": -12.1
+      "pl": -51.93,
+      "roi": -12.3
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
