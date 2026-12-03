@@ -15864,10 +15864,18 @@
       "fav": {
         "horse": "FINAL SURPRISE",
         "price": "11/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-03T11:41:15.869Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "3/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-03|Thurles|12:05",
@@ -15906,21 +15914,40 @@
       },
       "recordedAt": "2026-12-03T12:01:43.871Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-03|Market Rasen|12:23",
+      "date": "2026-12-03",
+      "course": "Market Rasen",
+      "time": "12:23",
+      "horse": "ELECTRIC GAMBLER",
+      "price": "12/1",
+      "runners": 11,
+      "liveHorse": "MATURE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MATURE",
+        "price": "6/5",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-03T12:11:16.674Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 578,
+    "recorded": 579,
     "pick": {
-      "settled": 574,
+      "settled": 575,
       "won": 127,
-      "pl": -27.43,
-      "roi": -4.8
+      "pl": -28.43,
+      "roi": -4.9
     },
     "favourite": {
-      "settled": 573,
+      "settled": 574,
       "won": 198,
-      "pl": -23.46,
-      "roi": -4.1
+      "pl": -24.46,
+      "roi": -4.3
     },
     "agree": {
       "settled": 174,
@@ -15929,10 +15956,10 @@
       "roi": 0.9
     },
     "disagree": {
-      "settled": 400,
+      "settled": 401,
       "won": 58,
-      "pl": -28.93,
-      "roi": -7.2
+      "pl": -29.93,
+      "roi": -7.5
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
