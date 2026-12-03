@@ -16143,10 +16143,16 @@
       "fav": {
         "horse": "STUNG BY TARIFFS",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-03T13:21:17.141Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "5/2"
     },
     {
       "id": "2026-12-03|Wincanton|13:42",
@@ -16185,10 +16191,29 @@
       },
       "recordedAt": "2026-12-03T13:41:12.475Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-03|Leicester|13:59",
+      "date": "2026-12-03",
+      "course": "Leicester",
+      "time": "13:59",
+      "horse": "SPOT ON SOPH",
+      "price": "9/1",
+      "runners": 5,
+      "liveHorse": "WELSH CHARGER",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "WELSH CHARGER",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-03T13:51:17.392Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 589,
+    "recorded": 590,
     "pick": {
       "settled": 581,
       "won": 127,
@@ -16196,10 +16221,10 @@
       "roi": -5.9
     },
     "favourite": {
-      "settled": 579,
+      "settled": 580,
       "won": 198,
-      "pl": -29.46,
-      "roi": -5.1
+      "pl": -30.46,
+      "roi": -5.3
     },
     "agree": {
       "settled": 174,
