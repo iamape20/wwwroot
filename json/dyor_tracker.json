@@ -15941,10 +15941,18 @@
       "fav": {
         "horse": "MATURE",
         "price": "6/5",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-03T12:11:16.674Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-03|Wincanton|12:32",
@@ -15960,10 +15968,18 @@
       "fav": {
         "horse": "ANOTHER CLASSIC",
         "price": "7/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "6/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-03T12:21:16.445Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-03|Thurles|12:40",
@@ -16002,21 +16018,40 @@
       },
       "recordedAt": "2026-12-03T12:41:15.279Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-03|Market Rasen|12:58",
+      "date": "2026-12-03",
+      "course": "Market Rasen",
+      "time": "12:58",
+      "horse": "DIAMOND GRACE",
+      "price": "9/2",
+      "runners": 12,
+      "liveHorse": "MILD MAGIC",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MILD MAGIC",
+        "price": "4/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-03T12:51:16.000Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 582,
+    "recorded": 583,
     "pick": {
-      "settled": 576,
+      "settled": 578,
       "won": 127,
-      "pl": -29.43,
-      "roi": -5.1
+      "pl": -31.43,
+      "roi": -5.4
     },
     "favourite": {
-      "settled": 575,
+      "settled": 577,
       "won": 198,
-      "pl": -25.46,
-      "roi": -4.4
+      "pl": -27.46,
+      "roi": -4.8
     },
     "agree": {
       "settled": 174,
@@ -16025,10 +16060,10 @@
       "roi": 0.9
     },
     "disagree": {
-      "settled": 402,
+      "settled": 404,
       "won": 58,
-      "pl": -30.93,
-      "roi": -7.7
+      "pl": -32.93,
+      "roi": -8.2
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
