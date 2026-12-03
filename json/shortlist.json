@@ -1,8 +1,68 @@
 {
-  "date": "2026-12-02",
-  "builtAt": "2026-12-02T09:00:07.371Z",
+  "date": "2026-12-03",
+  "builtAt": "2026-12-03T02:33:31.782Z",
   "strong": [],
-  "moderate": [],
-  "dailyDouble": [],
-  "pickMode": "none"
+  "moderate": [
+    {
+      "horse": "MYTHICAL BIRD",
+      "course": "Leicester",
+      "time": "13:24",
+      "rating": "70.0",
+      "margin": "9.1",
+      "marginValue": 9.100000000000001,
+      "confidence": 60,
+      "meetingId": "122924",
+      "raceIndex": 2
+    },
+    {
+      "horse": "CAPRISON",
+      "course": "Thurles",
+      "time": "15:00",
+      "rating": "72.5",
+      "margin": "19.6",
+      "marginValue": 19.6,
+      "confidence": 71,
+      "meetingId": "122894",
+      "raceIndex": 6
+    },
+    {
+      "horse": "NOBLE LIGHT",
+      "course": "Chelmsford City",
+      "time": "18:15",
+      "rating": "69.6",
+      "margin": "11.8",
+      "marginValue": 11.799999999999997,
+      "confidence": 57,
+      "meetingId": "122920",
+      "raceIndex": 3
+    }
+  ],
+  "dailyDouble": [
+    {
+      "horse": "CAPRISON",
+      "course": "Thurles",
+      "time": "15:00",
+      "rating": "72.5",
+      "margin": "19.6",
+      "marginValue": 19.6,
+      "confidence": 71,
+      "meetingId": "122894",
+      "raceIndex": 6,
+      "tier": "Moderate",
+      "nap": true
+    },
+    {
+      "horse": "NOBLE LIGHT",
+      "course": "Chelmsford City",
+      "time": "18:15",
+      "rating": "69.6",
+      "margin": "11.8",
+      "marginValue": 11.799999999999997,
+      "confidence": 57,
+      "meetingId": "122920",
+      "raceIndex": 3,
+      "tier": "Moderate"
+    }
+  ],
+  "pickMode": "double"
 }
