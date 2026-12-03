@@ -16647,10 +16647,16 @@
       "fav": {
         "horse": "ZAMBEZI SHARK",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "9/4"
       },
       "recordedAt": "2026-12-03T17:30:46.637Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-03|Southwell|18:00",
@@ -16670,15 +16676,34 @@
       },
       "recordedAt": "2026-12-03T17:50:49.168Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-03|Chelmsford City|18:15",
+      "date": "2026-12-03",
+      "course": "Chelmsford City",
+      "time": "18:15",
+      "horse": "NOBLE LIGHT",
+      "price": "2/1",
+      "runners": 9,
+      "liveHorse": "LA CONQUISTA",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "LA CONQUISTA",
+        "price": "13/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-03T18:00:53.143Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 608,
+    "recorded": 609,
     "pick": {
-      "settled": 593,
+      "settled": 594,
       "won": 127,
-      "pl": -46.43,
-      "roi": -7.8
+      "pl": -47.43,
+      "roi": -8
     },
     "favourite": {
       "settled": 589,
@@ -16693,10 +16718,10 @@
       "roi": -1.4
     },
     "disagree": {
-      "settled": 415,
+      "settled": 416,
       "won": 58,
-      "pl": -43.93,
-      "roi": -10.6
+      "pl": -44.93,
+      "roi": -10.8
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
