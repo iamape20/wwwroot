@@ -16420,10 +16420,14 @@
       "fav": {
         "horse": "LOU PRINCE",
         "price": "8/15",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "8/13"
       },
       "recordedAt": "2026-12-03T15:01:39.032Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "8/13"
     },
     {
       "id": "2026-12-03|Leicester|15:08",
@@ -16462,10 +16466,18 @@
       "fav": {
         "horse": "OF CORSE I CAN",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-03T15:11:16.425Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-03|Thurles|15:33",
@@ -16490,22 +16502,22 @@
   "stats": {
     "recorded": 601,
     "pick": {
-      "settled": 588,
+      "settled": 589,
       "won": 127,
-      "pl": -41.43,
-      "roi": -7
+      "pl": -42.43,
+      "roi": -7.2
     },
     "favourite": {
-      "settled": 584,
+      "settled": 585,
       "won": 198,
-      "pl": -34.46,
-      "roi": -5.9
+      "pl": -35.46,
+      "roi": -6.1
     },
     "agree": {
-      "settled": 176,
+      "settled": 177,
       "won": 69,
-      "pl": -0.5,
-      "roi": -0.3
+      "pl": -1.5,
+      "roi": -0.8
     },
     "disagree": {
       "settled": 412,
@@ -16515,5 +16527,5 @@
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
-  "lastBackfill": 1796301079039
+  "lastBackfill": 1796312456456
 }
