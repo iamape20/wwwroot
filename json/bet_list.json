@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:11:09.479Z",
+  "generatedAt": "2026-12-03T15:21:09.465Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -15,12 +15,23 @@
   "today": [],
   "awaitingResult": [
     {
-      "course": "Thurles",
-      "off": "15:00",
-      "horse": "CAPRISON"
+      "course": "Market Rasen",
+      "off": "15:16",
+      "horse": "LOU PRINCE"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-03",
+      "course": "Thurles",
+      "off": "15:00",
+      "horse": "CAPRISON",
+      "phase": "STOPPED",
+      "result": "won",
+      "bsp": null,
+      "pl": null,
+      "settledAt": null
+    },
     {
       "date": "2026-12-03",
       "course": "Thurles",
@@ -174,21 +185,10 @@
       "bsp": 1.72,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-11-30",
-      "course": "Kempton",
-      "off": "15:12",
-      "horse": "IVORY SERAPH",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 1.61,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-03T15:11:09.317Z",
+    "updatedAt": "2026-12-03T15:21:09.362Z",
     "claude": {
       "races": 38,
       "won": 7,

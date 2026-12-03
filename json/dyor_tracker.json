@@ -16397,10 +16397,14 @@
       "fav": {
         "horse": "CAPRISON",
         "price": "6/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "13/8"
       },
       "recordedAt": "2026-12-03T14:51:01.348Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "13/8"
     },
     {
       "id": "2026-12-03|Market Rasen|15:16",
@@ -16435,10 +16439,14 @@
       "fav": {
         "horse": "NOBODY TOLD ME",
         "price": "1/3",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "2/5"
       },
       "recordedAt": "2026-12-03T15:01:39.520Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "2/5"
     },
     {
       "id": "2026-12-03|Wincanton|15:23",
@@ -16458,10 +16466,29 @@
       },
       "recordedAt": "2026-12-03T15:11:16.425Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-03|Thurles|15:33",
+      "date": "2026-12-03",
+      "course": "Thurles",
+      "time": "15:33",
+      "horse": "LARKINS LANE",
+      "price": "12/1",
+      "runners": 16,
+      "liveHorse": "MOUNT SHENSHAN",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MOUNT SHENSHAN",
+        "price": "10/3",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-03T15:21:14.127Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 600,
+    "recorded": 601,
     "pick": {
       "settled": 588,
       "won": 127,
