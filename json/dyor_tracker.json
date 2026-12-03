@@ -16191,10 +16191,18 @@
       "fav": {
         "horse": "ROKANAKO",
         "price": "7/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-03T13:41:12.475Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-03|Leicester|13:59",
@@ -16233,21 +16241,59 @@
       },
       "recordedAt": "2026-12-03T14:01:47.617Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-03|Thurles|14:25",
+      "date": "2026-12-03",
+      "course": "Thurles",
+      "time": "14:25",
+      "horse": "FIGERO",
+      "price": "15/2",
+      "runners": 15,
+      "liveHorse": "FOOTSTEPSTOGLORY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "FOOTSTEPSTOGLORY",
+        "price": "9/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-03T14:11:07.665Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-03|Wincanton|14:17",
+      "date": "2026-12-03",
+      "course": "Wincanton",
+      "time": "14:17",
+      "horse": "WOODSTOCK CITY",
+      "price": "10/11",
+      "runners": 4,
+      "liveHorse": "WOODSTOCK CITY",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "WOODSTOCK CITY",
+        "price": "10/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-03T14:11:07.684Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 591,
+    "recorded": 593,
     "pick": {
-      "settled": 581,
+      "settled": 582,
       "won": 127,
-      "pl": -34.43,
-      "roi": -5.9
+      "pl": -35.43,
+      "roi": -6.1
     },
     "favourite": {
-      "settled": 580,
+      "settled": 581,
       "won": 198,
-      "pl": -30.46,
-      "roi": -5.3
+      "pl": -31.46,
+      "roi": -5.4
     },
     "agree": {
       "settled": 174,
@@ -16256,10 +16302,10 @@
       "roi": 0.9
     },
     "disagree": {
-      "settled": 407,
+      "settled": 408,
       "won": 58,
-      "pl": -35.93,
-      "roi": -8.8
+      "pl": -36.93,
+      "roi": -9.1
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
