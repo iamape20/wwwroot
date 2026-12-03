@@ -16751,10 +16751,18 @@
       "fav": {
         "horse": "BALDOMERO",
         "price": "11/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-03T18:30:52.318Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-03|Southwell|19:00",
@@ -16774,27 +16782,46 @@
       },
       "recordedAt": "2026-12-03T18:50:43.885Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-03|Chelmsford City|19:15",
+      "date": "2026-12-03",
+      "course": "Chelmsford City",
+      "time": "19:15",
+      "horse": "STELLAR VISION",
+      "price": "7/2",
+      "runners": 10,
+      "liveHorse": "DAPPER GUEST",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "DAPPER GUEST",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-03T19:01:05.945Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 612,
+    "recorded": 613,
     "pick": {
-      "settled": 597,
+      "settled": 598,
       "won": 127,
-      "pl": -50.43,
-      "roi": -8.4
+      "pl": -51.43,
+      "roi": -8.6
     },
     "favourite": {
-      "settled": 591,
+      "settled": 592,
       "won": 198,
-      "pl": -41.46,
-      "roi": -7
+      "pl": -42.46,
+      "roi": -7.2
     },
     "agree": {
-      "settled": 178,
+      "settled": 179,
       "won": 69,
-      "pl": -2.5,
-      "roi": -1.4
+      "pl": -3.5,
+      "roi": -2
     },
     "disagree": {
       "settled": 419,
