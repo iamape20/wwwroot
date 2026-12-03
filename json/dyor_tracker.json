@@ -16168,10 +16168,14 @@
       "fav": {
         "horse": "OUR WEE HORSE",
         "price": "13/8",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "11/10"
       },
       "recordedAt": "2026-12-03T13:31:25.939Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "11/10"
     },
     {
       "id": "2026-12-03|Thurles|13:50",
@@ -16210,10 +16214,29 @@
       },
       "recordedAt": "2026-12-03T13:51:17.392Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-03|Market Rasen|14:08",
+      "date": "2026-12-03",
+      "course": "Market Rasen",
+      "time": "14:08",
+      "horse": "MOOR END",
+      "price": "10/3",
+      "runners": 11,
+      "liveHorse": "MOOR END",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "MOOR END",
+        "price": "10/3",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-03T14:01:47.617Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 590,
+    "recorded": 591,
     "pick": {
       "settled": 581,
       "won": 127,
