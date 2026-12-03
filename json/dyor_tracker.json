@@ -16243,10 +16243,14 @@
       "fav": {
         "horse": "MOOR END",
         "price": "10/3",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "7/2"
       },
       "recordedAt": "2026-12-03T14:01:47.617Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "7/2"
     },
     {
       "id": "2026-12-03|Thurles|14:25",
@@ -16281,10 +16285,18 @@
       "fav": {
         "horse": "WOODSTOCK CITY",
         "price": "10/11",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/10",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-03T14:11:07.684Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/10",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-03|Leicester|14:34",
@@ -16304,27 +16316,46 @@
       },
       "recordedAt": "2026-12-03T14:21:09.336Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-03|Market Rasen|14:43",
+      "date": "2026-12-03",
+      "course": "Market Rasen",
+      "time": "14:43",
+      "horse": "NOBLE RECALL",
+      "price": "5/1",
+      "runners": 10,
+      "liveHorse": "A GREAT EXCUSE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "A GREAT EXCUSE",
+        "price": "9/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-03T14:31:02.418Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 594,
+    "recorded": 595,
     "pick": {
-      "settled": 583,
+      "settled": 584,
       "won": 127,
-      "pl": -36.43,
-      "roi": -6.2
+      "pl": -37.43,
+      "roi": -6.4
     },
     "favourite": {
-      "settled": 581,
+      "settled": 582,
       "won": 198,
-      "pl": -31.46,
-      "roi": -5.4
+      "pl": -32.46,
+      "roi": -5.6
     },
     "agree": {
-      "settled": 174,
+      "settled": 175,
       "won": 69,
-      "pl": 1.5,
-      "roi": 0.9
+      "pl": 0.5,
+      "roi": 0.3
     },
     "disagree": {
       "settled": 409,
