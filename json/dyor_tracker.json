@@ -16547,10 +16547,14 @@
       "fav": {
         "horse": "INTERVENTION",
         "price": "1/1",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "1/1"
       },
       "recordedAt": "2026-12-03T16:31:06.312Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "1/1"
     },
     {
       "id": "2026-12-03|Southwell|17:00",
@@ -16570,10 +16574,29 @@
       },
       "recordedAt": "2026-12-03T16:50:54.652Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-03|Chelmsford City|17:15",
+      "date": "2026-12-03",
+      "course": "Chelmsford City",
+      "time": "17:15",
+      "horse": "CELESTIAL FIRE",
+      "price": "9/4",
+      "runners": 9,
+      "liveHorse": "HELL OF AN ANGEL",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "HELL OF AN ANGEL",
+        "price": "5/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-03T17:00:57.936Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 604,
+    "recorded": 605,
     "pick": {
       "settled": 591,
       "won": 127,
