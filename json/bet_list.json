@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:21:13.205Z",
+  "generatedAt": "2026-12-03T13:31:21.554Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-03",
       "course": "Thurles",
       "off": "13:15",
-      "horse": "WHISKY LADS"
-    }
-  ],
-  "recent": [
+      "horse": "WHISKY LADS",
+      "phase": "STOPPED",
+      "result": "won",
+      "bsp": null,
+      "pl": null,
+      "settledAt": null
+    },
     {
       "date": "2026-12-03",
       "course": "Leicester",
@@ -174,21 +179,10 @@
       "bsp": 1.61,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-11-30",
-      "course": "Plumpton",
-      "off": "15:20",
-      "horse": "BIELLE BIARREY",
-      "phase": "STOPPED",
-      "result": "lost",
-      "bsp": null,
-      "pl": 0,
-      "settledAt": "lost"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-03T13:21:13.095Z",
+    "updatedAt": "2026-12-03T13:31:21.416Z",
     "claude": {
       "races": 38,
       "won": 7,

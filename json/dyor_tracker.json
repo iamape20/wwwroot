@@ -16068,10 +16068,16 @@
       "fav": {
         "horse": "WHISKY LADS",
         "price": "1/5",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "2/9"
       },
       "recordedAt": "2026-12-03T13:01:22.838Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "15/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-03|Wincanton|13:07",
@@ -16087,10 +16093,16 @@
       "fav": {
         "horse": "ELLERTON",
         "price": "6/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "13/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-03T13:01:22.861Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "10/3"
     },
     {
       "id": "2026-12-03|Leicester|13:24",
@@ -16129,21 +16141,40 @@
       },
       "recordedAt": "2026-12-03T13:21:17.141Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-03|Wincanton|13:42",
+      "date": "2026-12-03",
+      "course": "Wincanton",
+      "time": "13:42",
+      "horse": "OUR WEE HORSE",
+      "price": "13/8",
+      "runners": 6,
+      "liveHorse": "OUR WEE HORSE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "OUR WEE HORSE",
+        "price": "13/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-03T13:31:25.939Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 587,
+    "recorded": 588,
     "pick": {
-      "settled": 580,
+      "settled": 581,
       "won": 127,
-      "pl": -33.43,
-      "roi": -5.8
+      "pl": -34.43,
+      "roi": -5.9
     },
     "favourite": {
-      "settled": 577,
+      "settled": 578,
       "won": 198,
-      "pl": -27.46,
-      "roi": -4.8
+      "pl": -28.46,
+      "roi": -4.9
     },
     "agree": {
       "settled": 174,
@@ -16152,10 +16183,10 @@
       "roi": 0.9
     },
     "disagree": {
-      "settled": 406,
+      "settled": 407,
       "won": 58,
-      "pl": -34.93,
-      "roi": -8.6
+      "pl": -35.93,
+      "roi": -8.8
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
