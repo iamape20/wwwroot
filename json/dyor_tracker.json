@@ -17524,10 +17524,18 @@
       "fav": {
         "horse": "TITANIUM RING",
         "price": "13/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-04T15:01:00.677Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-04|Newcastle|15:15",
@@ -17543,10 +17551,18 @@
       "fav": {
         "horse": "TITIAN",
         "price": "10/3",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "10/3",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-04T15:01:00.717Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "14/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-04|Sandown|15:25",
@@ -17566,21 +17582,59 @@
       },
       "recordedAt": "2026-12-04T15:11:05.040Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-04|Exeter|15:36",
+      "date": "2026-12-04",
+      "course": "Exeter",
+      "time": "15:36",
+      "horse": "NOBLE VIKING",
+      "price": "4/6",
+      "runners": 9,
+      "liveHorse": "NOBLE VIKING",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "NOBLE VIKING",
+        "price": "4/6",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-04T15:31:05.272Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-04|Newcastle|15:45",
+      "date": "2026-12-04",
+      "course": "Newcastle",
+      "time": "15:45",
+      "horse": "CYBERSPACE",
+      "price": "13/8",
+      "runners": 5,
+      "liveHorse": "RANTING DUKE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "RANTING DUKE",
+        "price": "10/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-04T15:31:05.291Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 639,
+    "recorded": 641,
     "pick": {
-      "settled": 631,
+      "settled": 633,
       "won": 139,
-      "pl": -42.66,
-      "roi": -6.8
+      "pl": -44.66,
+      "roi": -7.1
     },
     "favourite": {
-      "settled": 629,
+      "settled": 631,
       "won": 217,
-      "pl": -24.58,
-      "roi": -3.9
+      "pl": -26.58,
+      "roi": -4.2
     },
     "agree": {
       "settled": 191,
@@ -17589,10 +17643,10 @@
       "roi": 0.8
     },
     "disagree": {
-      "settled": 440,
+      "settled": 442,
       "won": 63,
-      "pl": -44.12,
-      "roi": -10
+      "pl": -46.12,
+      "roi": -10.4
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
