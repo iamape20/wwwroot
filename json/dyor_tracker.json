@@ -17917,31 +17917,58 @@
       "fav": {
         "horse": "POLANCO",
         "price": "9/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/2",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-04T18:50:49.694Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/2",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2026-12-04|Dundalk|19:30",
+      "date": "2026-12-04",
+      "course": "Dundalk",
+      "time": "19:30",
+      "horse": "LET'S SMASH IT",
+      "price": "11/8",
+      "runners": 14,
+      "liveHorse": "SUNATIA",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SUNATIA",
+        "price": "10/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-04T19:20:47.084Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 652,
+    "recorded": 653,
     "pick": {
-      "settled": 645,
+      "settled": 646,
       "won": 139,
-      "pl": -56.66,
-      "roi": -8.8
+      "pl": -57.66,
+      "roi": -8.9
     },
     "favourite": {
-      "settled": 639,
+      "settled": 640,
       "won": 217,
-      "pl": -34.58,
-      "roi": -5.4
+      "pl": -35.58,
+      "roi": -5.6
     },
     "agree": {
-      "settled": 192,
+      "settled": 193,
       "won": 76,
-      "pl": 0.46,
-      "roi": 0.2
+      "pl": -0.54,
+      "roi": -0.3
     },
     "disagree": {
       "settled": 453,
