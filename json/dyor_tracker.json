@@ -17624,19 +17624,44 @@
       "fav": {
         "horse": "RANTING DUKE",
         "price": "10/11",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/6"
       },
       "recordedAt": "2026-12-04T15:31:05.291Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "15/8",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2026-12-04|Newcastle|16:15",
+      "date": "2026-12-04",
+      "course": "Newcastle",
+      "time": "16:15",
+      "horse": "EPHRON",
+      "price": "5/1",
+      "runners": 6,
+      "liveHorse": "YIMMNA",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "YIMMNA",
+        "price": "8/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-04T16:01:11.813Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 641,
+    "recorded": 642,
     "pick": {
-      "settled": 634,
+      "settled": 635,
       "won": 139,
-      "pl": -45.66,
-      "roi": -7.2
+      "pl": -46.66,
+      "roi": -7.3
     },
     "favourite": {
       "settled": 632,
@@ -17651,10 +17676,10 @@
       "roi": 0.8
     },
     "disagree": {
-      "settled": 443,
+      "settled": 444,
       "won": 63,
-      "pl": -47.12,
-      "roi": -10.6
+      "pl": -48.12,
+      "roi": -10.8
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
