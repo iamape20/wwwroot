@@ -17657,19 +17657,44 @@
       "fav": {
         "horse": "YIMMNA",
         "price": "8/11",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "8/11"
       },
       "recordedAt": "2026-12-04T16:01:11.813Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/1",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2026-12-04|Newcastle|16:45",
+      "date": "2026-12-04",
+      "course": "Newcastle",
+      "time": "16:45",
+      "horse": "PADDY'S DAY",
+      "price": "3/1",
+      "runners": 10,
+      "liveHorse": "BIG FUN",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "BIG FUN",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-04T16:31:03.352Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 642,
+    "recorded": 643,
     "pick": {
-      "settled": 636,
+      "settled": 637,
       "won": 139,
-      "pl": -47.66,
-      "roi": -7.5
+      "pl": -48.66,
+      "roi": -7.6
     },
     "favourite": {
       "settled": 633,
@@ -17684,12 +17709,12 @@
       "roi": 0.2
     },
     "disagree": {
-      "settled": 444,
+      "settled": 445,
       "won": 63,
-      "pl": -48.12,
-      "roi": -10.8
+      "pl": -49.12,
+      "roi": -11
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
-  "lastBackfill": 1796390471392
+  "lastBackfill": 1796401863369
 }
