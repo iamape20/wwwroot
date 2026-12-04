@@ -17239,10 +17239,16 @@
       "fav": {
         "horse": "TOP JIMMY",
         "price": "11/10",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "10/11",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-04T13:11:04.037Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "9/4"
     },
     {
       "id": "2026-12-04|Uttoxeter|13:30",
@@ -17281,10 +17287,29 @@
       },
       "recordedAt": "2026-12-04T13:31:13.428Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-04|Exeter|13:50",
+      "date": "2026-12-04",
+      "course": "Exeter",
+      "time": "13:50",
+      "horse": "TIME TO BITE",
+      "price": "10/3",
+      "runners": 3,
+      "liveHorse": "AGUELLID",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "AGUELLID",
+        "price": "8/13",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-04T13:41:06.464Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 628,
+    "recorded": 629,
     "pick": {
       "settled": 622,
       "won": 139,
@@ -17292,10 +17317,10 @@
       "roi": -5.4
     },
     "favourite": {
-      "settled": 622,
+      "settled": 623,
       "won": 217,
-      "pl": -17.58,
-      "roi": -2.8
+      "pl": -18.58,
+      "roi": -3
     },
     "agree": {
       "settled": 191,
