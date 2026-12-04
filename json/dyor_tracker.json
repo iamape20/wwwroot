@@ -17110,10 +17110,18 @@
       "fav": {
         "horse": "OCTO GANE",
         "price": "5/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/10",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-04T12:21:14.382Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/10",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-04|Sandown|12:40",
@@ -17152,27 +17160,46 @@
       },
       "recordedAt": "2026-12-04T12:41:11.576Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-04|Uttoxeter|13:00",
+      "date": "2026-12-04",
+      "course": "Uttoxeter",
+      "time": "13:00",
+      "horse": "A PAI DE NOM",
+      "price": "11/1",
+      "runners": 8,
+      "liveHorse": "KALKBRENNER",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "KALKBRENNER",
+        "price": "4/5",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-04T12:51:06.169Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 623,
+    "recorded": 624,
     "pick": {
-      "settled": 619,
+      "settled": 620,
       "won": 139,
-      "pl": -30.66,
-      "roi": -5
+      "pl": -31.66,
+      "roi": -5.1
     },
     "favourite": {
-      "settled": 618,
+      "settled": 619,
       "won": 217,
-      "pl": -13.58,
-      "roi": -2.2
+      "pl": -14.58,
+      "roi": -2.4
     },
     "agree": {
-      "settled": 189,
+      "settled": 190,
       "won": 76,
-      "pl": 3.46,
-      "roi": 1.8
+      "pl": 2.46,
+      "roi": 1.3
     },
     "disagree": {
       "settled": 430,
