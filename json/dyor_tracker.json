@@ -17056,10 +17056,18 @@
       "fav": {
         "horse": "BLUE MARVEL",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-04T11:51:17.244Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-04|Exeter|12:20",
@@ -17079,27 +17087,46 @@
       },
       "recordedAt": "2026-12-04T12:11:08.230Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-04|Uttoxeter|12:30",
+      "date": "2026-12-04",
+      "course": "Uttoxeter",
+      "time": "12:30",
+      "horse": "OCTO GANE",
+      "price": "5/4",
+      "runners": 14,
+      "liveHorse": "OCTO GANE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "OCTO GANE",
+        "price": "5/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-04T12:21:14.382Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 620,
+    "recorded": 621,
     "pick": {
-      "settled": 617,
+      "settled": 618,
       "won": 139,
-      "pl": -28.66,
-      "roi": -4.6
+      "pl": -29.66,
+      "roi": -4.8
     },
     "favourite": {
-      "settled": 616,
+      "settled": 617,
       "won": 217,
-      "pl": -11.58,
-      "roi": -1.9
+      "pl": -12.58,
+      "roi": -2
     },
     "agree": {
-      "settled": 188,
+      "settled": 189,
       "won": 76,
-      "pl": 4.46,
-      "roi": 2.4
+      "pl": 3.46,
+      "roi": 1.8
     },
     "disagree": {
       "settled": 429,
