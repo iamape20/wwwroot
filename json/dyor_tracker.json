@@ -17944,19 +17944,44 @@
       "fav": {
         "horse": "SUNATIA",
         "price": "10/11",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "11/10"
       },
       "recordedAt": "2026-12-04T19:20:47.084Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "13/8",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2026-12-04|Dundalk|20:00",
+      "date": "2026-12-04",
+      "course": "Dundalk",
+      "time": "20:00",
+      "horse": "DOCTOR GRACE",
+      "price": "10/1",
+      "runners": 14,
+      "liveHorse": "IN THE MINUS",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "IN THE MINUS",
+        "price": "13/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-04T19:50:45.756Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 653,
+    "recorded": 654,
     "pick": {
-      "settled": 646,
+      "settled": 647,
       "won": 139,
-      "pl": -57.66,
-      "roi": -8.9
+      "pl": -58.66,
+      "roi": -9.1
     },
     "favourite": {
       "settled": 640,
@@ -17971,10 +17996,10 @@
       "roi": -0.3
     },
     "disagree": {
-      "settled": 453,
+      "settled": 454,
       "won": 63,
-      "pl": -57.12,
-      "roi": -12.6
+      "pl": -58.12,
+      "roi": -12.8
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
