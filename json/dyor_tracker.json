@@ -17137,10 +17137,18 @@
       "fav": {
         "horse": "MIX MATCH",
         "price": "10/11",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-04T12:31:04.176Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-04|Exeter|12:50",
@@ -17179,27 +17187,46 @@
       },
       "recordedAt": "2026-12-04T12:51:06.169Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-04|Sandown|13:10",
+      "date": "2026-12-04",
+      "course": "Sandown",
+      "time": "13:10",
+      "horse": "HAAS BOY",
+      "price": "7/1",
+      "runners": 9,
+      "liveHorse": "SMOKE TRAIL",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SMOKE TRAIL",
+        "price": "11/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-04T13:01:23.314Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 624,
+    "recorded": 625,
     "pick": {
-      "settled": 620,
+      "settled": 621,
       "won": 139,
-      "pl": -31.66,
-      "roi": -5.1
+      "pl": -32.66,
+      "roi": -5.3
     },
     "favourite": {
-      "settled": 619,
+      "settled": 620,
       "won": 217,
-      "pl": -14.58,
-      "roi": -2.4
+      "pl": -15.58,
+      "roi": -2.5
     },
     "agree": {
-      "settled": 190,
+      "settled": 191,
       "won": 76,
-      "pl": 2.46,
-      "roi": 1.3
+      "pl": 1.46,
+      "roi": 0.8
     },
     "disagree": {
       "settled": 430,
