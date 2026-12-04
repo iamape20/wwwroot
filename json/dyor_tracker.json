@@ -17214,10 +17214,16 @@
       "fav": {
         "horse": "SMOKE TRAIL",
         "price": "11/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "3/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-04T13:01:23.314Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "9/1"
     },
     {
       "id": "2026-12-04|Exeter|13:20",
@@ -17256,10 +17262,29 @@
       },
       "recordedAt": "2026-12-04T13:21:11.373Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-04|Sandown|13:40",
+      "date": "2026-12-04",
+      "course": "Sandown",
+      "time": "13:40",
+      "horse": "WEST HILL VERDE",
+      "price": "11/4",
+      "runners": 7,
+      "liveHorse": "VANGO CAN GO",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "VANGO CAN GO",
+        "price": "13/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-04T13:31:13.428Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 627,
+    "recorded": 628,
     "pick": {
       "settled": 622,
       "won": 139,
@@ -17267,10 +17292,10 @@
       "roi": -5.4
     },
     "favourite": {
-      "settled": 621,
+      "settled": 622,
       "won": 217,
-      "pl": -16.58,
-      "roi": -2.7
+      "pl": -17.58,
+      "roi": -2.8
     },
     "agree": {
       "settled": 191,
