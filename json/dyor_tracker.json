@@ -17164,10 +17164,14 @@
       "fav": {
         "horse": "RUNNING HAPPY",
         "price": "1/1",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/6"
       },
       "recordedAt": "2026-12-04T12:41:11.576Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "5/6"
     },
     {
       "id": "2026-12-04|Uttoxeter|13:00",
@@ -17206,10 +17210,29 @@
       },
       "recordedAt": "2026-12-04T13:01:23.314Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-04|Exeter|13:20",
+      "date": "2026-12-04",
+      "course": "Exeter",
+      "time": "13:20",
+      "horse": "FOUNTAINS BLENHEIN",
+      "price": "2/1",
+      "runners": 3,
+      "liveHorse": "TOP JIMMY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "TOP JIMMY",
+        "price": "11/10",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-04T13:11:04.037Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 625,
+    "recorded": 626,
     "pick": {
       "settled": 621,
       "won": 139,
