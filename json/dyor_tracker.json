@@ -18278,10 +18278,18 @@
       "fav": {
         "horse": "BALLYMOREEN",
         "price": "9/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-05T12:21:27.988Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "6/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-05|Navan|12:45",
@@ -18316,10 +18324,18 @@
       "fav": {
         "horse": "MAGNIFAIK",
         "price": "6/5",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "13/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-05T12:31:23.861Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "10/3",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-05|Aintree|12:55",
@@ -18358,21 +18374,59 @@
       },
       "recordedAt": "2026-12-05T12:41:10.038Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-05|Sandown|13:10",
+      "date": "2026-12-05",
+      "course": "Sandown",
+      "time": "13:10",
+      "horse": "DOUGHMORE BAY",
+      "price": "11/1",
+      "runners": 10,
+      "liveHorse": "PORT STATION",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "PORT STATION",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-05T13:01:23.934Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-05|Chepstow|13:15",
+      "date": "2026-12-05",
+      "course": "Chepstow",
+      "time": "13:15",
+      "horse": "CRYSTAL CONNEMARA",
+      "price": "4/1",
+      "runners": 8,
+      "liveHorse": "MY BOY AARON",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MY BOY AARON",
+        "price": "11/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-05T13:01:23.952Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 668,
+    "recorded": 670,
     "pick": {
-      "settled": 660,
+      "settled": 662,
       "won": 145,
-      "pl": -44.21,
-      "roi": -6.7
+      "pl": -46.21,
+      "roi": -7
     },
     "favourite": {
-      "settled": 658,
+      "settled": 660,
       "won": 228,
-      "pl": -22.09,
-      "roi": -3.4
+      "pl": -24.09,
+      "roi": -3.7
     },
     "agree": {
       "settled": 196,
@@ -18381,10 +18435,10 @@
       "roi": 0.9
     },
     "disagree": {
-      "settled": 464,
+      "settled": 466,
       "won": 67,
-      "pl": -45.9,
-      "roi": -9.9
+      "pl": -47.9,
+      "roi": -10.3
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
