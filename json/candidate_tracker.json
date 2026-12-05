@@ -10129,7 +10129,11 @@
       "rating": 74.7,
       "runners": 11,
       "recordedAt": "2026-12-05T15:10:57.667Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "13/8",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-05|Chepstow|15:27",
@@ -10141,7 +10145,11 @@
       "rating": 85.8,
       "runners": 9,
       "recordedAt": "2026-12-05T15:21:08.399Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/10",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-05|Navan|15:38",
@@ -10158,10 +10166,10 @@
   ],
   "stats": {
     "recorded": 618,
-    "settled": 606,
+    "settled": 608,
     "won": 291,
-    "pl": -44.15,
-    "roi": -7.3
+    "pl": -46.15,
+    "roi": -7.6
   },
   "lastBackfill": 1796484068440
 }

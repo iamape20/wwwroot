@@ -18915,10 +18915,18 @@
       "fav": {
         "horse": "BRAGBOR",
         "price": "11/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "13/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-05T15:10:58.767Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "13/8",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-05|Sandown|15:33",
@@ -18953,10 +18961,18 @@
       "fav": {
         "horse": "UNCLE CC",
         "price": "11/10",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/10",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-05T15:21:11.449Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/10",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-05|Navan|15:38",
@@ -18976,27 +18992,46 @@
       },
       "recordedAt": "2026-12-05T15:30:52.497Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-05|Newcastle|15:50",
+      "date": "2026-12-05",
+      "course": "Newcastle",
+      "time": "15:50",
+      "horse": "EZENLI",
+      "price": "11/4",
+      "runners": 5,
+      "liveHorse": "EL RA'ADY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "EL RA'ADY",
+        "price": "13/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-05T15:40:52.508Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 692,
+    "recorded": 693,
     "pick": {
-      "settled": 679,
+      "settled": 681,
       "won": 145,
-      "pl": -63.21,
-      "roi": -9.3
+      "pl": -65.21,
+      "roi": -9.6
     },
     "favourite": {
-      "settled": 670,
+      "settled": 672,
       "won": 228,
-      "pl": -34.09,
-      "roi": -5.1
+      "pl": -36.09,
+      "roi": -5.4
     },
     "agree": {
-      "settled": 198,
+      "settled": 200,
       "won": 78,
-      "pl": -0.31,
-      "roi": -0.2
+      "pl": -2.31,
+      "roi": -1.2
     },
     "disagree": {
       "settled": 481,
