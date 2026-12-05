@@ -18359,10 +18359,14 @@
       "fav": {
         "horse": "MONTREGARD",
         "price": "11/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/2"
       },
       "recordedAt": "2026-12-05T12:41:10.021Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "5/2"
     },
     {
       "id": "2026-12-05|Wetherby|12:50",
@@ -18464,10 +18468,29 @@
       },
       "recordedAt": "2026-12-05T13:11:10.237Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-05|Aintree|13:30",
+      "date": "2026-12-05",
+      "course": "Aintree",
+      "time": "13:30",
+      "horse": "ONEWAYWEST",
+      "price": "5/1",
+      "runners": 6,
+      "liveHorse": "WANDERING EGO",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "WANDERING EGO",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-05T13:21:13.025Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 672,
+    "recorded": 673,
     "pick": {
       "settled": 663,
       "won": 145,
