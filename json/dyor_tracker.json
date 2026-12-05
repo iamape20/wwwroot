@@ -18667,10 +18667,14 @@
       "fav": {
         "horse": "IL ETAIT TEMPS",
         "price": "4/9",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "1/3"
       },
       "recordedAt": "2026-12-05T14:11:43.032Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "1/3"
     },
     {
       "id": "2026-12-05|Chepstow|14:25",
@@ -18686,10 +18690,14 @@
       "fav": {
         "horse": "LOVE OF NEYMORE",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "3/1"
       },
       "recordedAt": "2026-12-05T14:11:43.067Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "3/1"
     },
     {
       "id": "2026-12-05|Navan|14:30",
@@ -18747,10 +18755,29 @@
       },
       "recordedAt": "2026-12-05T14:31:22.712Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-05|Chepstow|14:55",
+      "date": "2026-12-05",
+      "course": "Chepstow",
+      "time": "14:55",
+      "horse": "JUST OVER LAND",
+      "price": "9/4",
+      "runners": 9,
+      "liveHorse": "REINADO",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "REINADO",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-05T14:41:30.277Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 683,
+    "recorded": 684,
     "pick": {
       "settled": 672,
       "won": 145,
