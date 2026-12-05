@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:10:53.969Z",
+  "generatedAt": "2026-12-05T15:21:02.735Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-05",
       "course": "Navan",
       "off": "15:05",
-      "horse": "PROACTIF"
-    }
-  ],
-  "recent": [
+      "horse": "PROACTIF",
+      "phase": "STOPPED",
+      "result": "won",
+      "bsp": null,
+      "pl": null,
+      "settledAt": null
+    },
     {
       "date": "2026-12-05",
       "course": "Sandown",
@@ -174,21 +179,10 @@
       "bsp": 1.20770541,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-03",
-      "course": "Leicester",
-      "off": "12:14",
-      "horse": "FORTIS ET LIBER",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 1.12,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-05T15:10:53.857Z",
+    "updatedAt": "2026-12-05T15:21:02.602Z",
     "claude": {
       "races": 38,
       "won": 7,
