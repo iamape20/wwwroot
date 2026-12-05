@@ -18305,10 +18305,18 @@
       "fav": {
         "horse": "GLENS ANTHEM",
         "price": "5/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-05T12:31:23.844Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/8",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-05|Chepstow|12:40",
@@ -18370,10 +18378,16 @@
       "fav": {
         "horse": "ATHAIR MOR",
         "price": "13/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "13/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-05T12:41:10.038Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "5/2"
     },
     {
       "id": "2026-12-05|Sandown|13:10",
@@ -18412,27 +18426,65 @@
       },
       "recordedAt": "2026-12-05T13:01:23.952Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-05|Navan|13:20",
+      "date": "2026-12-05",
+      "course": "Navan",
+      "time": "13:20",
+      "horse": "WITH NOLIMIT",
+      "price": "4/6",
+      "runners": 5,
+      "liveHorse": "WITH NOLIMIT",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "WITH NOLIMIT",
+        "price": "4/6",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-05T13:11:10.209Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-05|Wetherby|13:25",
+      "date": "2026-12-05",
+      "course": "Wetherby",
+      "time": "13:25",
+      "horse": "IF NOT FOR DYLAN",
+      "price": "6/1",
+      "runners": 5,
+      "liveHorse": "UNCLE BERT",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "UNCLE BERT",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-05T13:11:10.237Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 670,
+    "recorded": 672,
     "pick": {
-      "settled": 662,
+      "settled": 663,
       "won": 145,
-      "pl": -46.21,
-      "roi": -7
+      "pl": -47.21,
+      "roi": -7.1
     },
     "favourite": {
-      "settled": 660,
+      "settled": 662,
       "won": 228,
-      "pl": -24.09,
-      "roi": -3.7
+      "pl": -26.09,
+      "roi": -3.9
     },
     "agree": {
-      "settled": 196,
+      "settled": 197,
       "won": 78,
-      "pl": 1.69,
-      "roi": 0.9
+      "pl": 0.69,
+      "roi": 0.4
     },
     "disagree": {
       "settled": 466,
