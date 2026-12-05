@@ -18122,10 +18122,14 @@
       "fav": {
         "horse": "IRISH GOODBYE",
         "price": "8/11",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "1/1"
       },
       "recordedAt": "2026-12-05T11:41:22.313Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "1/1"
     },
     {
       "id": "2026-12-05|Sandown|12:00",
@@ -18183,10 +18187,48 @@
       },
       "recordedAt": "2026-12-05T12:01:49.654Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-05|Aintree|12:25",
+      "date": "2026-12-05",
+      "course": "Aintree",
+      "time": "12:25",
+      "horse": "PIGEON FORGE",
+      "price": "7/2",
+      "runners": 9,
+      "liveHorse": "MOOSERWIRT",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MOOSERWIRT",
+        "price": "11/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-05T12:12:41.363Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-05|Wetherby|12:18",
+      "date": "2026-12-05",
+      "course": "Wetherby",
+      "time": "12:18",
+      "horse": "JESSMARVEL",
+      "price": "3/1",
+      "runners": 8,
+      "liveHorse": "NORTHERN OLYMPIAN",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "NORTHERN OLYMPIAN",
+        "price": "2/5",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-05T12:12:41.391Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 661,
+    "recorded": 663,
     "pick": {
       "settled": 655,
       "won": 145,
@@ -18213,5 +18255,5 @@
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
-  "lastBackfill": 1796454114116
+  "lastBackfill": 1796472761395
 }
