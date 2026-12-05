@@ -10039,7 +10039,11 @@
       "rating": 73.5,
       "runners": 8,
       "recordedAt": "2026-12-05T13:01:22.550Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-05|Navan|13:20",
@@ -10052,14 +10056,26 @@
       "runners": 5,
       "recordedAt": "2026-12-05T13:11:09.252Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-05|Sandown|13:45",
+      "date": "2026-12-05",
+      "course": "Sandown",
+      "time": "13:45",
+      "horse": "KABRAL DU MATHAN",
+      "price": "4/5",
+      "rating": 96.3,
+      "runners": 4,
+      "recordedAt": "2026-12-05T13:31:20.598Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 611,
-    "settled": 603,
+    "recorded": 612,
+    "settled": 604,
     "won": 291,
-    "pl": -41.15,
-    "roi": -6.8
+    "pl": -42.15,
+    "roi": -7
   },
   "lastBackfill": 1796472752507
 }
