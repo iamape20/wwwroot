@@ -18099,10 +18099,14 @@
       "fav": {
         "horse": "WHICH FLANNERYS",
         "price": "4/6",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "8/13"
       },
       "recordedAt": "2026-12-05T11:31:49.857Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "8/13"
     },
     {
       "id": "2026-12-05|Aintree|11:50",
@@ -18160,10 +18164,29 @@
       },
       "recordedAt": "2026-12-05T11:51:28.740Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-05|Navan|12:12",
+      "date": "2026-12-05",
+      "course": "Navan",
+      "time": "12:12",
+      "horse": "IGNITE THE MOMENT",
+      "price": "8/11",
+      "runners": 17,
+      "liveHorse": "IGNITE THE MOMENT",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "IGNITE THE MOMENT",
+        "price": "8/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-05T12:01:49.654Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 660,
+    "recorded": 661,
     "pick": {
       "settled": 655,
       "won": 145,
