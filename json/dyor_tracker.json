@@ -18224,10 +18224,18 @@
       "fav": {
         "horse": "MOOSERWIRT",
         "price": "11/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "3/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-05T12:12:41.363Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-05|Wetherby|12:18",
@@ -18243,10 +18251,18 @@
       "fav": {
         "horse": "NORTHERN OLYMPIAN",
         "price": "2/5",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/11",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-05T12:12:41.391Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-05|Sandown|12:35",
@@ -18304,21 +18320,59 @@
       },
       "recordedAt": "2026-12-05T12:31:23.861Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-05|Aintree|12:55",
+      "date": "2026-12-05",
+      "course": "Aintree",
+      "time": "12:55",
+      "horse": "MONTREGARD",
+      "price": "11/4",
+      "runners": 11,
+      "liveHorse": "MONTREGARD",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "MONTREGARD",
+        "price": "11/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-05T12:41:10.021Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-05|Wetherby|12:50",
+      "date": "2026-12-05",
+      "course": "Wetherby",
+      "time": "12:50",
+      "horse": "EMPTY NEST",
+      "price": "15/8",
+      "runners": 6,
+      "liveHorse": "ATHAIR MOR",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "ATHAIR MOR",
+        "price": "13/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-05T12:41:10.038Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 666,
+    "recorded": 668,
     "pick": {
-      "settled": 658,
+      "settled": 660,
       "won": 145,
-      "pl": -42.21,
-      "roi": -6.4
+      "pl": -44.21,
+      "roi": -6.7
     },
     "favourite": {
-      "settled": 656,
+      "settled": 658,
       "won": 228,
-      "pl": -20.09,
-      "roi": -3.1
+      "pl": -22.09,
+      "roi": -3.4
     },
     "agree": {
       "settled": 196,
@@ -18327,10 +18381,10 @@
       "roi": 0.9
     },
     "disagree": {
-      "settled": 462,
+      "settled": 464,
       "won": 67,
-      "pl": -43.9,
-      "roi": -9.5
+      "pl": -45.9,
+      "roi": -9.9
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
