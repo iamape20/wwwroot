@@ -18761,10 +18761,18 @@
       "fav": {
         "horse": "QUEENSBURY BOY",
         "price": "7/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-05T14:31:22.712Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-05|Chepstow|14:55",
@@ -18822,21 +18830,59 @@
       },
       "recordedAt": "2026-12-05T14:51:03.363Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-05|Aintree|15:15",
+      "date": "2026-12-05",
+      "course": "Aintree",
+      "time": "15:15",
+      "horse": "BUCEPHALUS",
+      "price": "9/1",
+      "runners": 8,
+      "liveHorse": "LIRION",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "LIRION",
+        "price": "11/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-05T15:00:51.887Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-05|Wetherby|15:10",
+      "date": "2026-12-05",
+      "course": "Wetherby",
+      "time": "15:10",
+      "horse": "HUBRIS",
+      "price": "17/2",
+      "runners": 15,
+      "liveHorse": "WALTZING ALONG",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "WALTZING ALONG",
+        "price": "9/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-05T15:00:51.901Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 686,
+    "recorded": 688,
     "pick": {
-      "settled": 673,
+      "settled": 674,
       "won": 145,
-      "pl": -57.21,
-      "roi": -8.5
+      "pl": -58.21,
+      "roi": -8.6
     },
     "favourite": {
-      "settled": 668,
+      "settled": 669,
       "won": 228,
-      "pl": -32.09,
-      "roi": -4.8
+      "pl": -33.09,
+      "roi": -4.9
     },
     "agree": {
       "settled": 198,
@@ -18845,10 +18891,10 @@
       "roi": -0.2
     },
     "disagree": {
-      "settled": 475,
+      "settled": 476,
       "won": 67,
-      "pl": -56.9,
-      "roi": -12
+      "pl": -57.9,
+      "roi": -12.2
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
