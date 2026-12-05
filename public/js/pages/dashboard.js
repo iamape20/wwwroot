@@ -324,12 +324,12 @@ async function renderPlaceValue() {
     const res = b => b.outcome === "placed" ? ` <span class="record-plus">${b.pos ? ord(b.pos) : "placed"} ${pts(b.pl)}</span>`
         : b.outcome === "lost" ? ` <span class="record-minus">${b.pos && b.pos < 99 ? ord(b.pos) : "unplaced"} ${pts(b.pl)}</span>`
         : b.outcome === "void" ? " void" : "";
-    const line = b => `<div class="nap-meta"><b>${escapeHtml(String(b.horse || "").toUpperCase())}</b> to place (${b.places} places) at ${b.price} • ${escapeHtml(b.course || "")} ${escapeHtml(b.time || "")} • worth ${Number(b.value).toFixed(2)}x${res(b)}</div>`;
+    const line = b => `<div class="nap-meta"><b>${escapeHtml(String(b.horse || "").toUpperCase())}</b> to place (${b.places} places) at ${b.price} • ${escapeHtml(b.course || "")} ${escapeHtml(b.time || "")} • worth ${Number(b.value).toFixed(2)}x${b.paper ? " • paper" : ""}${res(b)}</div>`;
     const today = v.today || [];
     let html = `<div class="nap-label">Place-value bets${today.length ? ` • ${today.length} today` : ""}</div>`;
     html += today.length ? today.map(line).join("")
-        : `<div class="daily-double-empty-text">None yet today. Every race is checked through the day; about one or two qualify a week.</div>`;
-    html += `<div class="nap-meta nap-why"><strong>Why:</strong> the win market's prices give the horse a better chance of finishing in the places than the place price allows. Bets like this made +${v.backtest.roiPct}% over ${v.backtest.bets} bets at Betfair's place SP in ${v.backtest.years}, in profit every year. About half place, so expect losing runs.</div>`;
+        : `<div class="daily-double-empty-text">None yet today. Every race is checked through the day; a few qualify on most days.</div>`;
+    html += `<div class="nap-meta nap-why"><strong>Why:</strong> the win market's prices give the horse a better chance of finishing in the places than the place price allows. Bets like this made +${v.backtest.roiPct}% over ${v.backtest.bets} bets at Betfair's place SP in ${v.backtest.years}, in profit every year. About half place, so expect losing runs.${v.backtest.live ? ` From ${new Date(v.backtest.live.from + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short" })} real bets are only placed when ${escapeHtml(v.backtest.live.rule)} (those made +${v.backtest.live.roiPct}% over ${v.backtest.live.bets} bets, with a smaller worst losing run); the others are recorded on paper.` : ""}</div>`;
     if (v.last?.bets?.length) {
         const y = new Date(Date.now() - 86400000).toLocaleDateString("en-CA", { timeZone: "Europe/London" });
         const lab = v.last.date === y ? "Yesterday" : new Date(v.last.date + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
