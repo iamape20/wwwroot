@@ -18145,10 +18145,18 @@
       "fav": {
         "horse": "ST JAMES'S FINEST",
         "price": "5/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-05T11:51:28.523Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-05|Chepstow|12:06",
@@ -18164,10 +18172,16 @@
       "fav": {
         "horse": "DIAMOND RI",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/2"
       },
       "recordedAt": "2026-12-05T11:51:28.740Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "13/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-05|Navan|12:12",
@@ -18225,21 +18239,40 @@
       },
       "recordedAt": "2026-12-05T12:12:41.391Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-05|Sandown|12:35",
+      "date": "2026-12-05",
+      "course": "Sandown",
+      "time": "12:35",
+      "horse": "KINGSTON QUEEN",
+      "price": "9/2",
+      "runners": 12,
+      "liveHorse": "BALLYMOREEN",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "BALLYMOREEN",
+        "price": "9/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-05T12:21:27.988Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 663,
+    "recorded": 664,
     "pick": {
-      "settled": 655,
+      "settled": 657,
       "won": 145,
-      "pl": -39.21,
-      "roi": -6
+      "pl": -41.21,
+      "roi": -6.3
     },
     "favourite": {
-      "settled": 654,
+      "settled": 655,
       "won": 228,
-      "pl": -18.09,
-      "roi": -2.8
+      "pl": -19.09,
+      "roi": -2.9
     },
     "agree": {
       "settled": 195,
@@ -18248,10 +18281,10 @@
       "roi": 1.4
     },
     "disagree": {
-      "settled": 460,
+      "settled": 462,
       "won": 67,
-      "pl": -41.9,
-      "roi": -9.1
+      "pl": -43.9,
+      "roi": -9.5
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
