@@ -18459,10 +18459,18 @@
       "fav": {
         "horse": "WITH NOLIMIT",
         "price": "4/6",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "8/11",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-05T13:11:10.209Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "8/11",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-05|Wetherby|13:25",
@@ -18520,27 +18528,65 @@
       },
       "recordedAt": "2026-12-05T13:31:21.778Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-05|Navan|13:55",
+      "date": "2026-12-05",
+      "course": "Navan",
+      "time": "13:55",
+      "horse": "THE LOVELY MAN",
+      "price": "25/1",
+      "runners": 19,
+      "liveHorse": "PADDY'S MILESTONE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "PADDY'S MILESTONE",
+        "price": "4/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-05T13:41:08.434Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-05|Chepstow|13:50",
+      "date": "2026-12-05",
+      "course": "Chepstow",
+      "time": "13:50",
+      "horse": "JUBILEE EXPRESS",
+      "price": "14/1",
+      "runners": 8,
+      "liveHorse": "NEWTON TORNADO",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "NEWTON TORNADO",
+        "price": "11/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-05T13:41:08.454Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 674,
+    "recorded": 676,
     "pick": {
-      "settled": 665,
+      "settled": 666,
       "won": 145,
-      "pl": -49.21,
-      "roi": -7.4
+      "pl": -50.21,
+      "roi": -7.5
     },
     "favourite": {
-      "settled": 663,
+      "settled": 664,
       "won": 228,
-      "pl": -27.09,
-      "roi": -4.1
+      "pl": -28.09,
+      "roi": -4.2
     },
     "agree": {
-      "settled": 197,
+      "settled": 198,
       "won": 78,
-      "pl": 0.69,
-      "roi": 0.4
+      "pl": -0.31,
+      "roi": -0.2
     },
     "disagree": {
       "settled": 468,
