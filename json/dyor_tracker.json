@@ -18942,10 +18942,18 @@
       "fav": {
         "horse": "BROOMFIELDS CAVE",
         "price": "7/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-05T15:21:11.434Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-05|Chepstow|15:27",
@@ -18988,10 +18996,18 @@
       "fav": {
         "horse": "HERNANDO DE SOTO",
         "price": "6/5",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "1/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-05T15:30:52.497Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "12/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-05|Newcastle|15:50",
@@ -19016,28 +19032,28 @@
   "stats": {
     "recorded": 693,
     "pick": {
-      "settled": 681,
+      "settled": 683,
       "won": 145,
-      "pl": -65.21,
-      "roi": -9.6
+      "pl": -67.21,
+      "roi": -9.8
     },
     "favourite": {
-      "settled": 672,
+      "settled": 674,
       "won": 228,
-      "pl": -36.09,
-      "roi": -5.4
+      "pl": -38.09,
+      "roi": -5.7
     },
     "agree": {
-      "settled": 200,
+      "settled": 201,
       "won": 78,
-      "pl": -2.31,
-      "roi": -1.2
+      "pl": -3.31,
+      "roi": -1.6
     },
     "disagree": {
-      "settled": 481,
+      "settled": 482,
       "won": 67,
-      "pl": -62.9,
-      "roi": -13.1
+      "pl": -63.9,
+      "roi": -13.3
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
