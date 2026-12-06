@@ -19530,10 +19530,14 @@
       "fav": {
         "horse": "FORTHFACTOR",
         "price": "8/11",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "4/6"
       },
       "recordedAt": "2026-12-06T13:10:45.190Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "4/6"
     },
     {
       "id": "2026-12-06|Cork|13:25",
@@ -19572,10 +19576,48 @@
       },
       "recordedAt": "2026-12-06T13:30:43.220Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-06|Huntingdon|13:48",
+      "date": "2026-12-06",
+      "course": "Huntingdon",
+      "time": "13:48",
+      "horse": "MAHLER MOON",
+      "price": "11/2",
+      "runners": 10,
+      "liveHorse": "MR MCWHINNY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MR MCWHINNY",
+        "price": "7/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-06T13:40:51.205Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-06|Cork|13:55",
+      "date": "2026-12-06",
+      "course": "Cork",
+      "time": "13:55",
+      "horse": "ZANOOSH",
+      "price": "4/5",
+      "runners": 5,
+      "liveHorse": "ZANOOSH",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "ZANOOSH",
+        "price": "4/5",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-06T13:40:51.232Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 711,
+    "recorded": 713,
     "pick": {
       "settled": 707,
       "won": 156,
