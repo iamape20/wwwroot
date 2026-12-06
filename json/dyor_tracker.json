@@ -19790,10 +19790,18 @@
       "fav": {
         "horse": "HOLD THE SERVE",
         "price": "13/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-06T15:00:38.503Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-06|Cork|15:08",
@@ -19809,10 +19817,16 @@
       "fav": {
         "horse": "HARTY CUP",
         "price": "9/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "15/8"
       },
       "recordedAt": "2026-12-06T15:00:38.540Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "17/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-06|Huntingdon|15:30",
@@ -19832,21 +19846,40 @@
       },
       "recordedAt": "2026-12-06T15:20:34.810Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-06|Cork|15:38",
+      "date": "2026-12-06",
+      "course": "Cork",
+      "time": "15:38",
+      "horse": "AGENT TEQUILA",
+      "price": "11/1",
+      "runners": 24,
+      "liveHorse": "WAKEY WAKEY MAN",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "WAKEY WAKEY MAN",
+        "price": "11/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-06T15:30:36.083Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 721,
+    "recorded": 722,
     "pick": {
-      "settled": 716,
+      "settled": 718,
       "won": 156,
-      "pl": -68.07,
-      "roi": -9.5
+      "pl": -70.07,
+      "roi": -9.8
     },
     "favourite": {
-      "settled": 710,
+      "settled": 711,
       "won": 248,
-      "pl": -14.64,
-      "roi": -2.1
+      "pl": -15.64,
+      "roi": -2.2
     },
     "agree": {
       "settled": 215,
@@ -19855,10 +19888,10 @@
       "roi": 5.1
     },
     "disagree": {
-      "settled": 501,
+      "settled": 503,
       "won": 68,
-      "pl": -78.96,
-      "roi": -15.8
+      "pl": -80.96,
+      "roi": -16.1
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
