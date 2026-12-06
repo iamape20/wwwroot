@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:10:40.149Z",
+  "generatedAt": "2026-12-06T14:20:38.450Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-06",
       "course": "Cork",
       "off": "13:55",
-      "horse": "ZANOOSH"
-    }
-  ],
-  "recent": [
+      "horse": "ZANOOSH",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-12-06",
       "course": "Cork",
@@ -174,21 +179,10 @@
       "bsp": null,
       "pl": 0,
       "settledAt": "lost"
-    },
-    {
-      "date": "2026-12-03",
-      "course": "Southwell",
-      "off": "19:30",
-      "horse": "NOOZHAA",
-      "phase": "STOPPED",
-      "result": "lost",
-      "bsp": null,
-      "pl": 0,
-      "settledAt": "lost"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-06T14:10:40.032Z",
+    "updatedAt": "2026-12-06T14:20:38.362Z",
     "claude": {
       "races": 38,
       "won": 7,

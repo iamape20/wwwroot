@@ -19632,10 +19632,18 @@
       "fav": {
         "horse": "ZANOOSH",
         "price": "4/5",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/6",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-06T13:40:51.232Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/6",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-06|Kelso|14:10",
@@ -19674,27 +19682,46 @@
       },
       "recordedAt": "2026-12-06T14:10:43.243Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-06|Cork|14:30",
+      "date": "2026-12-06",
+      "course": "Cork",
+      "time": "14:30",
+      "horse": "FOUND A FIFTY",
+      "price": "10/3",
+      "runners": 6,
+      "liveHorse": "KARGESE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "KARGESE",
+        "price": "13/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-06T14:20:41.157Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 715,
+    "recorded": 716,
     "pick": {
-      "settled": 710,
+      "settled": 711,
       "won": 156,
-      "pl": -62.07,
-      "roi": -8.7
+      "pl": -63.07,
+      "roi": -8.9
     },
     "favourite": {
-      "settled": 706,
+      "settled": 707,
       "won": 248,
-      "pl": -10.64,
-      "roi": -1.5
+      "pl": -11.64,
+      "roi": -1.6
     },
     "agree": {
-      "settled": 214,
+      "settled": 215,
       "won": 88,
-      "pl": 11.89,
-      "roi": 5.6
+      "pl": 10.89,
+      "roi": 5.1
     },
     "disagree": {
       "settled": 496,

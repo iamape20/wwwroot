@@ -2,7 +2,7 @@
   "mode": "DRY RUN",
   "startedAt": "2026-10-29T08:35:35.463Z",
   "startPot": 100,
-  "pot": 91.48,
+  "pot": 88.94,
   "bets": [
     {
       "id": "2026-10-30|Uttoxeter|13:07",
@@ -3061,7 +3061,11 @@
       ],
       "status": "placed",
       "stake": 2.54,
-      "matched": 2.54
+      "matched": 2.54,
+      "result": "lost",
+      "pl": -2.54,
+      "potAfter": 88.94,
+      "settledAt": "2026-12-06T14:20:39.762Z"
     },
     {
       "id": "2026-12-06|Kelso|14:10|TRIP|THEGWIZARD",
@@ -3099,6 +3103,6 @@
       "matched": 2.28
     }
   ],
-  "updatedAt": "2026-12-06T14:10:41.955Z",
+  "updatedAt": "2026-12-06T14:20:39.892Z",
   "bankPeak": 109.65222
 }
