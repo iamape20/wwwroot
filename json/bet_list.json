@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:30:54.251Z",
+  "generatedAt": "2026-12-06T12:40:41.830Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-06",
       "course": "Cork",
       "off": "12:25",
-      "horse": "BON BON FIZZ"
-    }
-  ],
-  "recent": [
+      "horse": "BON BON FIZZ",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-12-06",
       "course": "Kelso",
@@ -174,21 +179,10 @@
       "bsp": 3.05,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-03",
-      "course": "Thurles",
-      "off": "13:15",
-      "horse": "WHISKY LADS",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 1.29,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-06T12:30:54.147Z",
+    "updatedAt": "2026-12-06T12:40:41.722Z",
     "claude": {
       "races": 38,
       "won": 7,
