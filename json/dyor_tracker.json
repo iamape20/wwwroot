@@ -19424,10 +19424,18 @@
       "fav": {
         "horse": "DIVINE DIVA",
         "price": "7/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "13/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-06T12:20:52.395Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-06|Huntingdon|12:45",
@@ -19443,10 +19451,18 @@
       "fav": {
         "horse": "RED ACRES MAX",
         "price": "8/13",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/6",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-06T12:30:57.820Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "3/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-06|Cork|12:55",
@@ -19466,21 +19482,40 @@
       },
       "recordedAt": "2026-12-06T12:40:47.642Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-06|Kelso|13:10",
+      "date": "2026-12-06",
+      "course": "Kelso",
+      "time": "13:10",
+      "horse": "LETS MINGLE",
+      "price": "12/1",
+      "runners": 16,
+      "liveHorse": "HOURMAN",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "HOURMAN",
+        "price": "7/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-06T13:00:54.362Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 707,
+    "recorded": 708,
     "pick": {
-      "settled": 703,
+      "settled": 705,
       "won": 156,
-      "pl": -55.07,
-      "roi": -7.8
+      "pl": -57.07,
+      "roi": -8.1
     },
     "favourite": {
-      "settled": 701,
+      "settled": 703,
       "won": 248,
-      "pl": -5.64,
-      "roi": -0.8
+      "pl": -7.64,
+      "roi": -1.1
     },
     "agree": {
       "settled": 214,
@@ -19489,10 +19524,10 @@
       "roi": 5.6
     },
     "disagree": {
-      "settled": 489,
+      "settled": 491,
       "won": 68,
-      "pl": -66.96,
-      "roi": -13.7
+      "pl": -68.96,
+      "roi": -14
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",

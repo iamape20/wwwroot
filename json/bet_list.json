@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:50:49.976Z",
+  "generatedAt": "2026-12-06T13:00:50.389Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-06",
       "course": "Huntingdon",
       "off": "12:45",
-      "horse": "RED ACRES MAX"
-    }
-  ],
-  "recent": [
+      "horse": "RED ACRES MAX",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-12-06",
       "course": "Cork",
@@ -174,21 +179,10 @@
       "bsp": 1.67032108,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-03",
-      "course": "Thurles",
-      "off": "15:00",
-      "horse": "CAPRISON",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 3.05,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-06T12:50:49.870Z",
+    "updatedAt": "2026-12-06T13:00:50.285Z",
     "claude": {
       "races": 38,
       "won": 7,
