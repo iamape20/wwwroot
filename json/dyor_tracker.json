@@ -19318,10 +19318,18 @@
       "fav": {
         "horse": "GLENAGEARY",
         "price": "11/10",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-06T11:40:55.494Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-06|Kelso|12:05",
@@ -19360,27 +19368,46 @@
       },
       "recordedAt": "2026-12-06T12:01:18.819Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-06|Cork|12:25",
+      "date": "2026-12-06",
+      "course": "Cork",
+      "time": "12:25",
+      "horse": "BON BON FIZZ",
+      "price": "4/7",
+      "runners": 20,
+      "liveHorse": "BON BON FIZZ",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "BON BON FIZZ",
+        "price": "4/7",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-06T12:10:51.789Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 703,
+    "recorded": 704,
     "pick": {
-      "settled": 699,
+      "settled": 700,
       "won": 156,
-      "pl": -51.07,
-      "roi": -7.3
+      "pl": -52.07,
+      "roi": -7.4
     },
     "favourite": {
-      "settled": 698,
+      "settled": 699,
       "won": 248,
-      "pl": -2.64,
-      "roi": -0.4
+      "pl": -3.64,
+      "roi": -0.5
     },
     "agree": {
-      "settled": 211,
+      "settled": 212,
       "won": 88,
-      "pl": 14.89,
-      "roi": 7.1
+      "pl": 13.89,
+      "roi": 6.6
     },
     "disagree": {
       "settled": 488,
