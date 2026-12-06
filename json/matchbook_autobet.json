@@ -2,7 +2,7 @@
   "mode": "DRY RUN",
   "startedAt": "2026-10-29T08:35:35.463Z",
   "startPot": 100,
-  "pot": 101.64,
+  "pot": 91.48,
   "bets": [
     {
       "id": "2026-10-30|Uttoxeter|13:07",
@@ -3022,9 +3022,48 @@
       ],
       "status": "placed",
       "stake": 10.16,
-      "matched": 10.16
+      "matched": 10.16,
+      "result": "lost",
+      "pl": -10.16,
+      "potAfter": 91.48,
+      "settledAt": "2026-12-06T13:50:49.670Z"
+    },
+    {
+      "id": "2026-12-06|Cork|13:55|TRIP|AMENKATE",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-12-06",
+      "course": "Cork",
+      "time": "13:55",
+      "horse": "AMEN KATE",
+      "decidedAt": "2026-12-06T13:50:49.668Z",
+      "minutesBeforeOff": 4,
+      "potBefore": 101.64,
+      "eventId": "35042828991801002",
+      "marketId": "35042829154200023",
+      "runnerId": "35042829156301023",
+      "price": 11,
+      "available": 80.18,
+      "lay": 11.5,
+      "depth": [
+        [
+          11,
+          80.18
+        ],
+        [
+          10.5,
+          126.91
+        ],
+        [
+          10,
+          264.72
+        ]
+      ],
+      "status": "placed",
+      "stake": 2.54,
+      "matched": 2.54
     }
   ],
-  "updatedAt": "2026-12-06T13:40:49.683Z",
+  "updatedAt": "2026-12-06T13:50:49.671Z",
   "bankPeak": 109.65222
 }

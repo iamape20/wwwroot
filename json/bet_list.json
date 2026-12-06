@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:40:47.650Z",
+  "generatedAt": "2026-12-06T13:50:47.669Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-06",
       "course": "Cork",
       "off": "13:25",
-      "horse": "THEFLYINGKING"
-    }
-  ],
-  "recent": [
+      "horse": "THEFLYINGKING",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-12-06",
       "course": "Huntingdon",
@@ -174,21 +179,10 @@
       "bsp": null,
       "pl": 0,
       "settledAt": "lost"
-    },
-    {
-      "date": "2026-12-03",
-      "course": "Market Rasen",
-      "off": "15:16",
-      "horse": "LOU PRINCE",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 1.67032108,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-06T13:40:47.547Z",
+    "updatedAt": "2026-12-06T13:50:47.566Z",
     "claude": {
       "races": 38,
       "won": 7,
