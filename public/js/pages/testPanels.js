@@ -296,7 +296,6 @@ export async function loadTests() {
         const d = await r.json();
         renderGlance(d.testsStatus, d.liveRules);
         renderRuleTest(d.ruleTest, d.realBetsPaused);
-        renderExtraPlaces(d.extraPlacesTest);
         renderBogTest(d.bogTest);
         renderFavTest(d.favTest);
         renderFavTest(d.tripTest, TRIP_TEXT);
@@ -305,7 +304,6 @@ export async function loadTests() {
         renderFavTest(d.similarTest, SIMILAR_TEXT);
         renderFavTest(d.raisedTest, RAISED_TEXT);
         renderFavTest(d.newTrainerTest, NEW_TRAINER_TEXT);
-        renderFavTest(d.blendTest, BLEND_TEXT);
         const el = document.getElementById("testsUpdated");
         if (el && d.builtAt) el.textContent = `Updated ${new Date(d.builtAt).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })}`;
     } catch { /* keep what is shown */ }
