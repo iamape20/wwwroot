@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:53:21.387Z",
+  "generatedAt": "2026-12-07T13:01:22.766Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -15,12 +15,23 @@
   "today": [],
   "awaitingResult": [
     {
-      "course": "Musselburgh",
-      "off": "12:45",
-      "horse": "BALLYDINE BOY"
+      "course": "Ffos Las",
+      "off": "12:55",
+      "horse": "PRESLEY"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-07",
+      "course": "Musselburgh",
+      "off": "12:45",
+      "horse": "BALLYDINE BOY",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-12-07",
       "course": "Lingfield",
@@ -174,21 +185,10 @@
       "bsp": 1.75822603,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-04",
-      "course": "Dundalk",
-      "off": "17:30",
-      "horse": "ON JUST TERMS",
-      "phase": "STOPPED",
-      "result": "lost",
-      "bsp": null,
-      "pl": 0,
-      "settledAt": "lost"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-07T12:53:21.157Z",
+    "updatedAt": "2026-12-07T13:01:22.425Z",
     "claude": {
       "races": 38,
       "won": 7,
