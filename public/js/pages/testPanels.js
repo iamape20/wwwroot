@@ -271,7 +271,7 @@ function renderLayTest(lt) {
 
 // "At a glance" (2026-11-16): every paper test in one table, from json/paper_tests_status.json
 // (js/paperTestsReport.js) - progress to the pass mark, return so far, both halves, expected finish.
-function renderGlance(st) {
+function renderGlance(st, liveRules) {
     const el = document.getElementById("glanceBlock");
     if (!el) return;
     if (!st?.tests?.length) { el.style.display = "none"; return; }
@@ -284,7 +284,7 @@ function renderGlance(st) {
         <td>${t.halves ? t.halves.map(pc).join(" / ") : "-"}${t.halvesAreGain ? `<br><span class="record-since">gain over Betfair SP</span>` : ""}</td>
         <td>${t.verdict ? `<span class="rule-test-verdict rule-test-${String(t.verdict).toLowerCase()}">${escapeHtml(t.verdict)}</span>` : (t.eta ? `due ${day(t.eta)}` : "-")}</td></tr>`).join("");
     el.innerHTML = `<div class="results-strip-label">At a glance</div>
-        <div class="record-since">Every test on one page. A test passes when it is in profit at its pass mark and in both halves. Real-money bets are ${st.realBetsPaused ? "paused until one passes" : "on"}. "Due" is a guess from the rate so far.</div>
+        <div class="record-since">Every test on one page. A test passes when it is in profit at its pass mark and in both halves. ${liveRules ? (liveRules.length ? `Real money (small flat stakes) is on: ${liveRules.map(escapeHtml).join(", ")}; everything else here is paper.` : "No rule is betting real money; every test here is paper.") : `Real-money bets are ${st.realBetsPaused ? "paused until one passes" : "on"}.`} "Due" is a guess from the rate so far.</div>
         <table class="rule-test-table"><thead><tr><th>Test</th><th>Settled</th><th>Return</th><th>Halves</th><th>Verdict</th></tr></thead><tbody>${rows}</tbody></table>`;
     el.style.display = "";
 }
@@ -294,7 +294,7 @@ export async function loadTests() {
         const r = await fetch(`data/record.json?t=${Date.now()}`, { cache: "no-store" });
         if (!r.ok) throw new Error(r.status);
         const d = await r.json();
-        renderGlance(d.testsStatus);
+        renderGlance(d.testsStatus, d.liveRules);
         renderRuleTest(d.ruleTest, d.realBetsPaused);
         renderExtraPlaces(d.extraPlacesTest);
         renderBogTest(d.bogTest);
