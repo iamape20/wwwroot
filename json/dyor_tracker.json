@@ -20022,10 +20022,14 @@
       "fav": {
         "horse": "JAHAMI",
         "price": "5/6",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "4/5"
       },
       "recordedAt": "2026-12-07T12:23:15.410Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "4/5"
     },
     {
       "id": "2026-12-07|Musselburgh|12:45",
@@ -20064,10 +20068,29 @@
       },
       "recordedAt": "2026-12-07T12:41:38.790Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-07|Lingfield|13:07",
+      "date": "2026-12-07",
+      "course": "Lingfield",
+      "time": "13:07",
+      "horse": "BIRKACRE BROW",
+      "price": "11/2",
+      "runners": 7,
+      "liveHorse": "URUMITA",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "URUMITA",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-07T12:53:33.933Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 729,
+    "recorded": 730,
     "pick": {
       "settled": 725,
       "won": 157,

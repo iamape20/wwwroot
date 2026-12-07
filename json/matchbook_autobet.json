@@ -2,7 +2,7 @@
   "mode": "DRY RUN",
   "startedAt": "2026-10-29T08:35:35.463Z",
   "startPot": 100,
-  "pot": 90.79,
+  "pot": 95.19,
   "bets": [
     {
       "id": "2026-10-30|Uttoxeter|13:07",
@@ -3183,9 +3183,48 @@
       ],
       "status": "placed",
       "stake": 4.53,
-      "matched": 4.53
+      "matched": 4.53,
+      "result": "won",
+      "pl": 4.4,
+      "potAfter": 95.19,
+      "settledAt": "2026-12-07T12:53:28.648Z"
+    },
+    {
+      "id": "2026-12-07|Lingfield|13:07|TRIP|GOGOGIRL",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-12-07",
+      "course": "Lingfield",
+      "time": "13:07",
+      "horse": "GO GO GIRL",
+      "decidedAt": "2026-12-07T12:53:30.237Z",
+      "minutesBeforeOff": 14,
+      "potBefore": 95.19,
+      "eventId": "35051346335202023",
+      "marketId": "35051346399807023",
+      "runnerId": "35051346400513023",
+      "price": 6.2,
+      "available": 105.61,
+      "lay": 6.4,
+      "depth": [
+        [
+          6.2,
+          105.61
+        ],
+        [
+          6,
+          230.17
+        ],
+        [
+          5.9,
+          88.72
+        ]
+      ],
+      "status": "placed",
+      "stake": 2.37,
+      "matched": 2.37
     }
   ],
-  "updatedAt": "2026-12-07T12:41:35.583Z",
+  "updatedAt": "2026-12-07T12:53:30.238Z",
   "bankPeak": 109.65222
 }
