@@ -19930,10 +19930,29 @@
       "isp": "2/1",
       "pl": -1,
       "settledAt": "lost"
+    },
+    {
+      "id": "2026-12-07|Lingfield|11:37",
+      "date": "2026-12-07",
+      "course": "Lingfield",
+      "time": "11:37",
+      "horse": "CHARLIE'S CHOICE",
+      "price": "7/1",
+      "runners": 7,
+      "liveHorse": "FAHIDI",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "FAHIDI",
+        "price": "1/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-07T11:32:16.524Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 723,
+    "recorded": 724,
     "pick": {
       "settled": 722,
       "won": 157,
@@ -19960,5 +19979,5 @@
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
-  "lastBackfill": 1796626888246
+  "lastBackfill": 1796643136562
 }
