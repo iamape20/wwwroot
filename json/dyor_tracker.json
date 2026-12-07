@@ -20465,25 +20465,33 @@
       "fav": {
         "horse": "ROAD TO DESTINY",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-07T15:11:18.584Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/1",
+      "pl": -1,
+      "settledAt": "lost"
     }
   ],
   "stats": {
     "recorded": 744,
     "pick": {
-      "settled": 739,
+      "settled": 740,
       "won": 157,
-      "pl": -89.33,
-      "roi": -12.1
+      "pl": -90.33,
+      "roi": -12.2
     },
     "favourite": {
-      "settled": 733,
+      "settled": 734,
       "won": 255,
-      "pl": -16.65,
-      "roi": -2.3
+      "pl": -17.65,
+      "roi": -2.4
     },
     "agree": {
       "settled": 219,
@@ -20492,10 +20500,10 @@
       "roi": 3.9
     },
     "disagree": {
-      "settled": 520,
+      "settled": 521,
       "won": 68,
-      "pl": -97.96,
-      "roi": -18.8
+      "pl": -98.96,
+      "roi": -19
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
