@@ -20349,10 +20349,18 @@
       "fav": {
         "horse": "TWILIGHT MADNESS",
         "price": "3/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "10/3",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-07T14:31:23.828Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "10/3",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-07|Ffos Las|14:55",
@@ -20377,16 +20385,16 @@
   "stats": {
     "recorded": 741,
     "pick": {
-      "settled": 734,
+      "settled": 735,
       "won": 157,
-      "pl": -84.33,
-      "roi": -11.5
+      "pl": -85.33,
+      "roi": -11.6
     },
     "favourite": {
-      "settled": 728,
+      "settled": 729,
       "won": 255,
-      "pl": -11.65,
-      "roi": -1.6
+      "pl": -12.65,
+      "roi": -1.7
     },
     "agree": {
       "settled": 218,
@@ -20395,10 +20403,10 @@
       "roi": 4.4
     },
     "disagree": {
-      "settled": 516,
+      "settled": 517,
       "won": 68,
-      "pl": -93.96,
-      "roi": -18.2
+      "pl": -94.96,
+      "roi": -18.4
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
