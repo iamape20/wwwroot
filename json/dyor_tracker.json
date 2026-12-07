@@ -20172,10 +20172,18 @@
       "fav": {
         "horse": "KIENTZHEIM",
         "price": "9/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "15/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-07T13:31:58.948Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "15/8",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-07|Lingfield|13:37",
@@ -20220,27 +20228,65 @@
       },
       "recordedAt": "2026-12-07T13:41:22.807Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-07|Musselburgh|14:15",
+      "date": "2026-12-07",
+      "course": "Musselburgh",
+      "time": "14:15",
+      "horse": "REFLECTION OF YOU",
+      "price": "16/1",
+      "runners": 14,
+      "liveHorse": "LOCAL DERBY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "LOCAL DERBY",
+        "price": "10/3",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-07T14:01:57.750Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-07|Lingfield|14:07",
+      "date": "2026-12-07",
+      "course": "Lingfield",
+      "time": "14:07",
+      "horse": "AURORA MAJESTY",
+      "price": "13/8",
+      "runners": 5,
+      "liveHorse": "THE WATCHER",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "THE WATCHER",
+        "price": "1/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-07T14:01:57.794Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 735,
+    "recorded": 737,
     "pick": {
-      "settled": 730,
+      "settled": 731,
       "won": 157,
-      "pl": -80.33,
-      "roi": -11
+      "pl": -81.33,
+      "roi": -11.1
     },
     "favourite": {
-      "settled": 723,
+      "settled": 724,
       "won": 255,
-      "pl": -6.65,
-      "roi": -0.9
+      "pl": -7.65,
+      "roi": -1.1
     },
     "agree": {
-      "settled": 217,
+      "settled": 218,
       "won": 89,
-      "pl": 10.62,
-      "roi": 4.9
+      "pl": 9.62,
+      "roi": 4.4
     },
     "disagree": {
       "settled": 513,
