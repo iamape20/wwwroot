@@ -32,7 +32,11 @@ function guideEntry(ratings, meetingName, time, horse, label, tier, tierReason) 
     const active = (race.runners || []).filter(r => r && r.non_runner !== true);
     const u = active.find(r => String(r.name).toUpperCase() === String(horse).toUpperCase());
     if (!u) return null;
-    const second = active.filter(x => x !== u)[0] || null;
+    // The best-rated OTHER runner, not the next one in card order: after the market
+    // override the pick can be a lower-rated favourite listed first, and 6 Dec the
+    // guide said DIVINE DIVA was "Rated -21.9 points above the next best (DOUBLE ANNIE)".
+    const second = active.filter(x => x !== u && Number.isFinite(x.power_rating))
+        .sort((a, b) => b.power_rating - a.power_rating)[0] || null;
     const f = u.form || {};
     const reasons = [], risks = [];
 
@@ -43,7 +47,9 @@ function guideEntry(ratings, meetingName, time, horse, label, tier, tierReason) 
         else if (pts === 0 && v.evidence && k === "jockeyForm") risks.push("Jockey form: " + String(v.evidence));
     }
     if (second && Number.isFinite(u.power_rating) && Number.isFinite(second.power_rating)) {
-        reasons.unshift("Rated " + (u.power_rating - second.power_rating).toFixed(1) + " points above the next best (" + second.name + ", " + second.power_rating + ").");
+        const lead = u.power_rating - second.power_rating;
+        if (lead > 0) reasons.unshift("Rated " + lead.toFixed(1) + " points above the next best (" + second.name + ", " + second.power_rating + ").");
+        else risks.unshift("Not our top-rated horse: " + second.name + " is rated " + second.power_rating + (lead < 0 ? ", " + (-lead).toFixed(1) + " points higher." : ", the same."));
     }
     // No "small field - easier to upset" risk (removed 2026-10-26): in the
     // results archive the favourite of a UK/IRE field of 5 or fewer won 48.4%
