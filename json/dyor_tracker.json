@@ -20492,31 +20492,58 @@
       "fav": {
         "horse": "EAGLE STORM",
         "price": "1/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "6/5",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-07T16:50:45.001Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "6/5",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2026-12-07|Wolverhampton|17:30",
+      "date": "2026-12-07",
+      "course": "Wolverhampton",
+      "time": "17:30",
+      "horse": "RAJIBA",
+      "price": "6/5",
+      "runners": 7,
+      "liveHorse": "RAJIBA",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "RAJIBA",
+        "price": "6/5",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-07T17:20:47.438Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 745,
+    "recorded": 746,
     "pick": {
-      "settled": 740,
+      "settled": 741,
       "won": 157,
-      "pl": -90.33,
-      "roi": -12.2
+      "pl": -91.33,
+      "roi": -12.3
     },
     "favourite": {
-      "settled": 734,
+      "settled": 735,
       "won": 255,
-      "pl": -17.65,
-      "roi": -2.4
+      "pl": -18.65,
+      "roi": -2.5
     },
     "agree": {
-      "settled": 219,
+      "settled": 220,
       "won": 89,
-      "pl": 8.62,
-      "roi": 3.9
+      "pl": 7.62,
+      "roi": 3.5
     },
     "disagree": {
       "settled": 521,
