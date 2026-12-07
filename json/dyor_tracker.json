@@ -19374,7 +19374,10 @@
         "price": "11/8",
         "stake": 1,
         "result": "won",
-        "isp": "7/4"
+        "isp": "7/4",
+        "bsp": 2.96,
+        "pl": 1.862,
+        "settledAt": "betfair_sp"
       },
       "recordedAt": "2026-12-06T12:01:18.819Z",
       "stake": 1,
@@ -19480,7 +19483,10 @@
         "price": "5/6",
         "stake": 1,
         "result": "won",
-        "isp": "5/6"
+        "isp": "5/6",
+        "bsp": 2.04,
+        "pl": 0.988,
+        "settledAt": "betfair_sp"
       },
       "recordedAt": "2026-12-06T12:40:47.642Z",
       "stake": 1,
@@ -19532,12 +19538,18 @@
         "price": "8/11",
         "stake": 1,
         "result": "won",
-        "isp": "4/6"
+        "isp": "4/6",
+        "bsp": 1.77429862,
+        "pl": 0.736,
+        "settledAt": "betfair_sp"
       },
       "recordedAt": "2026-12-06T13:10:45.190Z",
       "stake": 1,
       "result": "won",
-      "isp": "4/6"
+      "isp": "4/6",
+      "bsp": 1.77429862,
+      "pl": 0.736,
+      "settledAt": "betfair_sp"
     },
     {
       "id": "2026-12-06|Cork|13:25",
@@ -19582,7 +19594,10 @@
         "price": "7/2",
         "stake": 1,
         "result": "won",
-        "isp": "9/2"
+        "isp": "9/2",
+        "bsp": 7.19043773,
+        "pl": 5.881,
+        "settledAt": "betfair_sp"
       },
       "recordedAt": "2026-12-06T13:30:43.220Z",
       "stake": 1,
@@ -19715,7 +19730,10 @@
         "price": "13/8",
         "stake": 1,
         "result": "won",
-        "isp": "7/4"
+        "isp": "7/4",
+        "bsp": 2.92,
+        "pl": 1.824,
+        "settledAt": "betfair_sp"
       },
       "recordedAt": "2026-12-06T14:20:41.157Z",
       "stake": 1,
@@ -19767,7 +19785,10 @@
         "price": "8/13",
         "stake": 1,
         "result": "won",
-        "isp": "4/7"
+        "isp": "4/7",
+        "bsp": 1.63982332,
+        "pl": 0.608,
+        "settledAt": "betfair_sp"
       },
       "recordedAt": "2026-12-06T14:50:37.199Z",
       "stake": 1,
@@ -19819,7 +19840,10 @@
         "price": "9/4",
         "stake": 1,
         "result": "won",
-        "isp": "15/8"
+        "isp": "15/8",
+        "bsp": 3.2,
+        "pl": 2.09,
+        "settledAt": "betfair_sp"
       },
       "recordedAt": "2026-12-06T15:00:38.540Z",
       "stake": 1,
@@ -19886,22 +19910,22 @@
   "stats": {
     "recorded": 722,
     "pick": {
-      "settled": 720,
-      "won": 156,
-      "pl": -72.07,
-      "roi": -10
+      "settled": 721,
+      "won": 157,
+      "pl": -71.33,
+      "roi": -9.9
     },
     "favourite": {
-      "settled": 713,
-      "won": 248,
-      "pl": -17.64,
-      "roi": -2.5
+      "settled": 720,
+      "won": 255,
+      "pl": -3.65,
+      "roi": -0.5
     },
     "agree": {
-      "settled": 215,
-      "won": 88,
-      "pl": 10.89,
-      "roi": 5.1
+      "settled": 216,
+      "won": 89,
+      "pl": 11.62,
+      "roi": 5.4
     },
     "disagree": {
       "settled": 505,
@@ -19911,5 +19935,5 @@
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
-  "lastBackfill": 1796594436472
+  "lastBackfill": 1796626888246
 }

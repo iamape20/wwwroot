@@ -10226,7 +10226,10 @@
       "recordedAt": "2026-12-06T12:01:17.391Z",
       "stake": 1,
       "result": "won",
-      "isp": "7/4"
+      "isp": "7/4",
+      "bsp": 2.96,
+      "pl": 1.862,
+      "settledAt": "betfair_sp"
     },
     {
       "id": "2026-12-06|Cork|12:25",
@@ -10272,7 +10275,10 @@
       "recordedAt": "2026-12-06T13:10:44.259Z",
       "stake": 1,
       "result": "won",
-      "isp": "4/6"
+      "isp": "4/6",
+      "bsp": 1.77429862,
+      "pl": 0.736,
+      "settledAt": "betfair_sp"
     },
     {
       "id": "2026-12-06|Huntingdon|15:00",
@@ -10286,15 +10292,18 @@
       "recordedAt": "2026-12-06T14:50:36.295Z",
       "stake": 1,
       "result": "won",
-      "isp": "4/7"
+      "isp": "4/7",
+      "bsp": 1.63982332,
+      "pl": 0.608,
+      "settledAt": "betfair_sp"
     }
   ],
   "stats": {
     "recorded": 625,
-    "settled": 618,
-    "won": 296,
-    "pl": -47.31,
-    "roi": -7.7
+    "settled": 621,
+    "won": 299,
+    "pl": -44.11,
+    "roi": -7.1
   },
-  "lastBackfill": 1796594433765
+  "lastBackfill": 1796626883818
 }
