@@ -21341,10 +21341,16 @@
       "fav": {
         "horse": "BACHA",
         "price": "5/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/4"
       },
       "recordedAt": "2026-12-08T17:00:55.238Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "3/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-08|Wolverhampton|17:30",
@@ -21364,15 +21370,34 @@
       },
       "recordedAt": "2026-12-08T17:20:45.107Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-08|Southwell|17:45",
+      "date": "2026-12-08",
+      "course": "Southwell",
+      "time": "17:45",
+      "horse": "BLACKJACK",
+      "price": "10/1",
+      "runners": 13,
+      "liveHorse": "RYE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "RYE",
+        "price": "7/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-08T17:30:54.546Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 777,
+    "recorded": 778,
     "pick": {
-      "settled": 770,
+      "settled": 771,
       "won": 162,
-      "pl": -103.92,
-      "roi": -13.5
+      "pl": -104.92,
+      "roi": -13.6
     },
     "favourite": {
       "settled": 765,
@@ -21387,10 +21412,10 @@
       "roi": 3.2
     },
     "disagree": {
-      "settled": 544,
+      "settled": 545,
       "won": 70,
-      "pl": -111.2,
-      "roi": -20.4
+      "pl": -112.2,
+      "roi": -20.6
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
