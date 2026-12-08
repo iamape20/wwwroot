@@ -2917,5 +2917,8 @@ button {
 .runner-form-line .form-chance b { font-size: 12px; }
 .runner-form-line .form-fact { border: 1px solid var(--epr-border); border-radius: 4px; padding: 0 4px; }
 .runner-form-line .form-hit { color: #1e9e57; border-color: rgba(30,158,87,.5); font-weight: 600; }
+.runner-rule-badge { display: inline-block; margin-left: 6px; padding: 1px 6px; border-radius: 4px; font-size: 10px; font-weight: 600;
+    color: var(--epr-muted, #888); border: 1px dashed currentColor; vertical-align: middle; }
+.runner-rule-badge.is-live { color: #1e9e57; border-style: solid; font-weight: 700; }
 .runner-value-badge { display: inline-block; margin-left: 6px; padding: 1px 6px; border-radius: 4px; font-size: 10px; font-weight: 700;
     color: rgb(var(--epr-meet-rgb)); border: 1px solid rgba(var(--epr-meet-rgb), .6); vertical-align: middle; }
