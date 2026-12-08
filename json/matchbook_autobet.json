@@ -2,7 +2,7 @@
   "mode": "DRY RUN",
   "startedAt": "2026-10-29T08:35:35.463Z",
   "startPot": 100,
-  "pot": 90.9,
+  "pot": 86.36,
   "bets": [
     {
       "id": "2026-10-30|Uttoxeter|13:07",
@@ -3425,7 +3425,11 @@
       ],
       "status": "placed",
       "stake": 2.27,
-      "matched": 2.27
+      "matched": 2.27,
+      "result": "lost",
+      "pl": -2.27,
+      "potAfter": 88.63,
+      "settledAt": "2026-12-08T15:10:58.843Z"
     },
     {
       "id": "2026-12-08|Fontwell|14:52|TRIP|GOODFORYOU",
@@ -3460,9 +3464,13 @@
       ],
       "status": "placed",
       "stake": 2.27,
-      "matched": 2.27
+      "matched": 2.27,
+      "result": "lost",
+      "pl": -2.27,
+      "potAfter": 86.36,
+      "settledAt": "2026-12-08T15:10:58.848Z"
     }
   ],
-  "updatedAt": "2026-12-08T15:01:05.862Z",
+  "updatedAt": "2026-12-08T15:10:59.051Z",
   "bankPeak": 109.65222
 }
