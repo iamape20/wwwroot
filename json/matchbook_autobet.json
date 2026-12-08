@@ -2,7 +2,7 @@
   "mode": "DRY RUN",
   "startedAt": "2026-10-29T08:35:35.463Z",
   "startPot": 100,
-  "pot": 91.66,
+  "pot": 93.23,
   "bets": [
     {
       "id": "2026-10-30|Uttoxeter|13:07",
@@ -3309,9 +3309,51 @@
       ],
       "status": "placed",
       "stake": 2.29,
-      "matched": 2.29
+      "matched": 2.29,
+      "result": "won",
+      "pl": 1.57,
+      "potAfter": 93.23,
+      "settledAt": "2026-12-08T11:58:03.216Z"
+    },
+    {
+      "id": "2026-12-08|Fontwell|12:45|TRIP|JUSTCALLMEBUZZ",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-12-08",
+      "course": "Fontwell",
+      "time": "12:45",
+      "horse": "JUST CALL ME BUZZ",
+      "decidedAt": "2026-12-08T12:38:23.836Z",
+      "minutesBeforeOff": 7,
+      "potBefore": 93.23,
+      "claude": {
+        "action": "skip",
+        "reason": "The race-page comment calls the drop back in trip a concern, so it only matched the trip rule by wording and is not a genuine trip-drop selection."
+      },
+      "eventId": "35059964542100023",
+      "marketId": "35059964600200023",
+      "runnerId": "35059964601103023",
+      "price": 3.9,
+      "available": 149.36,
+      "lay": 3.95,
+      "depth": [
+        [
+          3.9,
+          149.36
+        ],
+        [
+          3.85,
+          264.18
+        ],
+        [
+          3.8,
+          262.11
+        ]
+      ],
+      "status": "skipped",
+      "reason": "Claude decided not to bet: The race-page comment calls the drop back in trip a concern, so it only matched the trip rule by wording and is not a genuine trip-drop selection."
     }
   ],
-  "updatedAt": "2026-12-08T11:42:09.278Z",
+  "updatedAt": "2026-12-08T12:55:21.607Z",
   "bankPeak": 109.65222
 }
