@@ -21129,10 +21129,18 @@
       "fav": {
         "horse": "TALIS EVOLVERE",
         "price": "10/3",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-08T14:50:56.293Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "15/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-08|Punchestown|15:15",
@@ -21152,21 +21160,40 @@
       },
       "recordedAt": "2026-12-08T15:01:07.942Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-08|Fontwell|15:27",
+      "date": "2026-12-08",
+      "course": "Fontwell",
+      "time": "15:27",
+      "horse": "TOMMY DILLION",
+      "price": "16/1",
+      "runners": 12,
+      "liveHorse": "CHOSEN HERO",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "CHOSEN HERO",
+        "price": "10/3",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-08T15:21:00.701Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 769,
+    "recorded": 770,
     "pick": {
-      "settled": 763,
+      "settled": 764,
       "won": 162,
-      "pl": -96.92,
-      "roi": -12.7
+      "pl": -97.92,
+      "roi": -12.8
     },
     "favourite": {
-      "settled": 758,
+      "settled": 759,
       "won": 264,
-      "pl": -23.27,
-      "roi": -3.1
+      "pl": -24.27,
+      "roi": -3.2
     },
     "agree": {
       "settled": 225,
@@ -21175,10 +21202,10 @@
       "roi": 3.7
     },
     "disagree": {
-      "settled": 538,
+      "settled": 539,
       "won": 70,
-      "pl": -105.2,
-      "roi": -19.6
+      "pl": -106.2,
+      "roi": -19.7
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
