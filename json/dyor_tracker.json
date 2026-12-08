@@ -20925,10 +20925,16 @@
       "fav": {
         "horse": "MAJOLIQUE",
         "price": "4/5",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "10/11"
       },
       "recordedAt": "2026-12-08T13:21:02.147Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "13/8",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-08|Fontwell|13:45",
@@ -20967,15 +20973,34 @@
       },
       "recordedAt": "2026-12-08T13:41:00.534Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-08|Punchestown|14:05",
+      "date": "2026-12-08",
+      "course": "Punchestown",
+      "time": "14:05",
+      "horse": "SHE WAS THE ONE",
+      "price": "15/8",
+      "runners": 7,
+      "liveHorse": "DAWN CASSIDY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "DAWN CASSIDY",
+        "price": "1/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-08T13:51:07.126Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 762,
+    "recorded": 763,
     "pick": {
-      "settled": 758,
+      "settled": 759,
       "won": 162,
-      "pl": -91.92,
-      "roi": -12.1
+      "pl": -92.92,
+      "roi": -12.2
     },
     "favourite": {
       "settled": 753,
@@ -20990,10 +21015,10 @@
       "roi": 3.7
     },
     "disagree": {
-      "settled": 533,
+      "settled": 534,
       "won": 70,
-      "pl": -100.2,
-      "roi": -18.8
+      "pl": -101.2,
+      "roi": -19
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
