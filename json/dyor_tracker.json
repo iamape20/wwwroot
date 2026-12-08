@@ -20846,10 +20846,18 @@
       "fav": {
         "horse": "LULTIMATOM",
         "price": "4/5",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/10",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-08T12:48:07.673Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/10",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-08|Fontwell|13:15",
@@ -20888,27 +20896,46 @@
       },
       "recordedAt": "2026-12-08T13:11:11.122Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-08|Punchestown|13:30",
+      "date": "2026-12-08",
+      "course": "Punchestown",
+      "time": "13:30",
+      "horse": "BLAKE",
+      "price": "6/4",
+      "runners": 6,
+      "liveHorse": "MAJOLIQUE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MAJOLIQUE",
+        "price": "4/5",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-08T13:21:02.147Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 759,
+    "recorded": 760,
     "pick": {
-      "settled": 755,
+      "settled": 756,
       "won": 162,
-      "pl": -88.92,
-      "roi": -11.8
+      "pl": -89.92,
+      "roi": -11.9
     },
     "favourite": {
-      "settled": 751,
+      "settled": 752,
       "won": 264,
-      "pl": -16.27,
-      "roi": -2.2
+      "pl": -17.27,
+      "roi": -2.3
     },
     "agree": {
-      "settled": 224,
+      "settled": 225,
       "won": 92,
-      "pl": 9.28,
-      "roi": 4.1
+      "pl": 8.28,
+      "roi": 3.7
     },
     "disagree": {
       "settled": 531,
