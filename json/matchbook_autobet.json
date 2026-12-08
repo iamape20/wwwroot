@@ -3270,8 +3270,48 @@
       "pl": -1.16,
       "potAfter": 91.66,
       "settledAt": "2026-12-07T17:40:47.443Z"
+    },
+    {
+      "id": "2026-12-08|Punchestown|11:30",
+      "kind": "NAP",
+      "mode": "DRY RUN",
+      "date": "2026-12-08",
+      "course": "Punchestown",
+      "time": "11:30",
+      "horse": "GENEROUS RISK",
+      "decidedAt": "2026-12-08T11:21:23.261Z",
+      "minutesBeforeOff": 9,
+      "potBefore": 91.66,
+      "note": "half stake: price 1.7 is in the 1.5-2 band",
+      "claude": {
+        "action": "half",
+        "reason": "Odds-on in a four-runner jumps race where one mistake loses it, picked only as a loose fallback, and it was fourth last time, so half stakes."
+      },
+      "eventId": "35059968090600002",
+      "marketId": "35059968184404023",
+      "runnerId": "35059968185207023",
+      "price": 1.7,
+      "available": 19.93,
+      "lay": 1.71,
+      "depth": [
+        [
+          1.7,
+          19.93
+        ],
+        [
+          1.69,
+          39.51
+        ],
+        [
+          1.68,
+          82.57
+        ]
+      ],
+      "status": "placed",
+      "stake": 2.29,
+      "matched": 2.29
     }
   ],
-  "updatedAt": "2026-12-08T11:11:06.384Z",
+  "updatedAt": "2026-12-08T11:21:23.264Z",
   "bankPeak": 109.65222
 }
