@@ -21021,10 +21021,18 @@
       "fav": {
         "horse": "HILLWALK",
         "price": "5/6",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "10/11",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-08T14:11:10.436Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-08|Southwell|14:30",
@@ -21040,10 +21048,18 @@
       "fav": {
         "horse": "MASEGO",
         "price": "3/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "10/3",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-08T14:21:10.270Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-08|Punchestown|14:40",
@@ -21063,21 +21079,40 @@
       },
       "recordedAt": "2026-12-08T14:30:59.371Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-08|Fontwell|14:52",
+      "date": "2026-12-08",
+      "course": "Fontwell",
+      "time": "14:52",
+      "horse": "ATLANTIC POWER",
+      "price": "11/1",
+      "runners": 7,
+      "liveHorse": "MY OWN LOVELY LEE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MY OWN LOVELY LEE",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-08T14:41:05.915Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 766,
+    "recorded": 767,
     "pick": {
-      "settled": 759,
+      "settled": 761,
       "won": 162,
-      "pl": -92.92,
-      "roi": -12.2
+      "pl": -94.92,
+      "roi": -12.5
     },
     "favourite": {
-      "settled": 754,
+      "settled": 756,
       "won": 264,
-      "pl": -19.27,
-      "roi": -2.6
+      "pl": -21.27,
+      "roi": -2.8
     },
     "agree": {
       "settled": 225,
@@ -21086,10 +21121,10 @@
       "roi": 3.7
     },
     "disagree": {
-      "settled": 534,
+      "settled": 536,
       "won": 70,
-      "pl": -101.2,
-      "roi": -19
+      "pl": -103.2,
+      "roi": -19.3
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
