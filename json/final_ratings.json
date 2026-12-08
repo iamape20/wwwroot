@@ -4400,7 +4400,7 @@
                   "3 wins",
                   "18 places",
                   "Ran 10 days ago",
-                  "Trainer hot form: 6/22 placed last 14 days"
+                  "Trainer hot form: 6/28 placed last 14 days"
                 ],
                 "metrics": {
                   "averageOR": 107,
@@ -4513,7 +4513,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "6 of 22 runners placed in the last 14 days"
+                "evidence": "6 of 28 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -6879,7 +6879,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "22 of 42 rides placed in the last 14 days"
+                "evidence": "27 of 48 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 1,
@@ -10131,7 +10131,7 @@
                 "confidence": "Low",
                 "reasons": [
                   "Trainer hot form: 22/33 placed last 14 days",
-                  "Debutant with 12% strike-rate jockey"
+                  "Debutant with 14% strike-rate jockey"
                 ],
                 "metrics": {
                   "averageOR": 0,
@@ -10243,7 +10243,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "22 of 42 rides placed in the last 14 days"
+                "evidence": "27 of 48 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 1,
@@ -10281,7 +10281,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "12% overall strike rate (at or above the 10% threshold)"
+                "evidence": "14% overall strike rate (at or above the 10% threshold)"
               },
               "marketMove": {
                 "points": 0,
@@ -10323,9 +10323,9 @@
             "checklist_points": "4/7",
             "checklist_earned_points": 4,
             "stat_rating": 20.76,
-            "meta_rating": 24.02,
+            "meta_rating": 23.29,
             "trainer_trend": "flat",
-            "form_chance": 0.073,
+            "form_chance": 0.055,
             "form_facts": {
               "runs": 0,
               "wins": 0,
@@ -10377,6 +10377,42 @@
             "insights": [],
             "past_results": [
               {
+                "date": "2026-10-29",
+                "pos": 2,
+                "win": false,
+                "place": true,
+                "runners": 9,
+                "course": "Stratford",
+                "course_code": "STR",
+                "dist": "2m 6f 7y",
+                "distance_furlongs": 22.03,
+                "class": 4,
+                "weight": 158,
+                "weight_st": "11-4",
+                "going": "Good to Soft (Soft in places)",
+                "odds": "15/2",
+                "draw": null,
+                "official_rating": "null",
+                "bha": "null",
+                "trainer": "Harry Derham",
+                "trainer_id": 33672,
+                "jockey": "Paul O'Brien",
+                "jockey_id": 927,
+                "ride_description": "Held up in mid-division on inside, took keen hold, closed 2nd, steadied next, headway after 2 out, went third before last, kept on flat, went second towards finish, no impression on winner",
+                "beaten_lengths": "5 1/2l",
+                "beaten_to_winner": 5.5,
+                "race_id": 946520,
+                "race_name": "4 x 4 Tyres Mares' Maiden Hurdle (GBB Race)",
+                "position_in_market": 3,
+                "favourite": false,
+                "race_type": "Hurdle",
+                "handicap": false,
+                "novice": false,
+                "mares": true,
+                "prize": 5446,
+                "days_since_previous_run": 348
+              },
+              {
                 "date": "2025-11-15",
                 "pos": 2,
                 "win": false,
@@ -10400,6 +10436,8 @@
                 "jockey_id": 1422,
                 "ride_description": "Midfield, ridden before 2 out, headway to chase winner approaching last where hampered, no match for winner near finish",
                 "beaten_lengths": "2l",
+                "beaten_to_winner": 2,
+                "race_id": 889586,
                 "race_name": "Carlsberg Britvic Mares' 'National Hunt' Maiden Hurdle (GBB Race)",
                 "position_in_market": 3,
                 "favourite": false,
@@ -10422,15 +10460,15 @@
             "race_id": 952166,
             "non_runner": false,
             "timeform_stars": 5,
-            "historical_runs": 1,
-            "days_since_run": 388,
-            "last_run_date_used": "2025-11-15",
+            "historical_runs": 2,
+            "days_since_run": 40,
+            "last_run_date_used": "2026-10-29",
             "history": {
               "averageOR": null,
               "wins": 0,
-              "places": 1,
+              "places": 2,
               "averageFinish": 2,
-              "daysSinceRun": 388
+              "daysSinceRun": 40
             },
             "form": {
               "raw": "2-2",
@@ -10451,25 +10489,25 @@
             },
             "speed_figure": 122,
             "horse_profile": {
-              "running_style": "MIDFIELD",
-              "running_style_confidence": 50,
+              "running_style": "HELD_UP",
+              "running_style_confidence": 65,
               "style_scores": {
                 "LEADER": 0,
                 "PROMINENT": 0,
-                "MIDFIELD": 3,
-                "HELD_UP": 3,
+                "MIDFIELD": 6,
+                "HELD_UP": 11,
                 "UNKNOWN": 0
               },
               "style_distribution": {
                 "LEADER": 0,
                 "PROMINENT": 0,
-                "MIDFIELD": 50,
-                "HELD_UP": 50
+                "MIDFIELD": 35,
+                "HELD_UP": 65
               },
-              "sample_size": 1
+              "sample_size": 2
             },
-            "v2_score": 79,
-            "power_rating": 79,
+            "v2_score": 80.1,
+            "power_rating": 80.1,
             "confidence": 57,
             "confidence_grade": "MODERATE",
             "rating_breakdown": {
@@ -10479,9 +10517,9 @@
                 "weighted": 21.3
               },
               "context": {
-                "score": 34,
+                "score": 41,
                 "weight": 0.15,
-                "weighted": 5.1
+                "weighted": 6.15
               },
               "market": {
                 "score": 92,
@@ -10522,20 +10560,20 @@
               },
               "context": {
                 "engine": "context",
-                "score": 34,
+                "score": 41,
                 "confidence": "Low",
                 "reasons": [
-                  "1 place",
+                  "2 places",
                   "Average finish 2",
-                  "Ran 388 days ago",
+                  "Ran 40 days ago",
                   "Trainer hot form: 13/26 placed last 14 days"
                 ],
                 "metrics": {
                   "averageOR": 0,
                   "wins": 0,
-                  "places": 1,
+                  "places": 2,
                   "averageFinish": 2,
-                  "daysSinceRun": 388,
+                  "daysSinceRun": 40,
                   "trainerFormPoints": 7,
                   "jockeyOnDebutantPoints": 0,
                   "jockeyWonOutsiderPoints": 0
@@ -10572,32 +10610,31 @@
                 }
               }
             },
-            "checklist_rating": 52.8,
+            "checklist_rating": 80.3,
             "checklist_breakdown": {
               "class": {
-                "points": 0,
+                "points": 2,
                 "max": 3,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "No qualifying class history recorded"
+                "answer": "Placed",
+                "evidence": "2nd, 29/10/2026, Class 4"
               },
               "classChange": {
                 "points": 0,
                 "max": 0.25,
                 "answer": "Same",
-                "evidence": "2nd, 15/11/2025, Class 4 both times"
+                "evidence": "2nd, 29/10/2026, Class 4 both times"
               },
               "tripChange": {
                 "points": 0,
                 "max": 0,
                 "answer": "Down",
-                "evidence": "-0.8f vs last run (19.9f → 19.1f)"
+                "evidence": "-2.9f vs last run (22.0f → 19.1f)"
               },
               "recentForm": {
                 "points": 2.4,
                 "max": 3,
                 "answer": "Placed",
-                "evidence": "2nd, 15/11/2025, finished 2nd last time"
+                "evidence": "2nd, 29/10/2026, finished 2nd last time"
               },
               "speed": {
                 "points": 2,
@@ -10619,10 +10656,10 @@
                 "evidence": null
               },
               "fitness": {
-                "points": 0,
+                "points": 1,
                 "max": 1,
-                "answer": "No",
-                "evidence": "388 days since last run (15/11/2025)"
+                "answer": "Yes",
+                "evidence": "40 days since last run (29/10/2026)"
               },
               "firstTimeAids": {
                 "points": 1,
@@ -10631,10 +10668,10 @@
                 "evidence": null
               },
               "jockey": {
-                "points": 0,
+                "points": 1,
                 "max": 1,
-                "answer": "No",
-                "evidence": null
+                "answer": "Yes",
+                "evidence": "2nd, 29/10/2026, Paul O'Brien"
               },
               "jockeyForm": {
                 "points": 1,
@@ -10652,7 +10689,7 @@
                 "points": 0.25,
                 "max": 0.25,
                 "answer": "Down",
-                "evidence": "2nd, 15/11/2025, 4lb less than last time"
+                "evidence": "2nd, 29/10/2026, 4lb less than last time"
               },
               "trainerCourse": {
                 "points": 0,
@@ -10718,18 +10755,18 @@
               "weightAdvantage": 0,
               "combined": null
             },
-            "checklist_points": "7.65/14.5",
-            "checklist_earned_points": 7.65,
-            "stat_rating": 19.78,
-            "meta_rating": 22.76,
+            "checklist_points": "11.65/14.5",
+            "checklist_earned_points": 11.65,
+            "stat_rating": 22.23,
+            "meta_rating": 23.48,
             "trainer_trend": "flat",
-            "form_chance": 0.229,
+            "form_chance": 0.272,
             "form_facts": {
-              "runs": 1,
+              "runs": 2,
               "wins": 0,
               "lastPos": 2,
-              "lastRunners": 7,
-              "daysOff": 388,
+              "lastRunners": 9,
+              "daysOff": 40,
               "course": [
                 0,
                 0
@@ -10740,7 +10777,7 @@
               ],
               "going": [
                 0,
-                0
+                1
               ],
               "cd": false,
               "type": "Hurdle",
@@ -11120,7 +11157,7 @@
             "stat_rating": 8.68,
             "meta_rating": 12.37,
             "trainer_trend": "flat",
-            "form_chance": 0.074,
+            "form_chance": 0.052,
             "form_facts": {
               "runs": 1,
               "wins": 0,
@@ -11469,7 +11506,7 @@
             "stat_rating": 24.81,
             "meta_rating": 12.16,
             "trainer_trend": null,
-            "form_chance": 0.073,
+            "form_chance": 0.055,
             "form_facts": {
               "runs": 0,
               "wins": 0,
@@ -12113,7 +12150,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "8 of 20 rides placed in the last 14 days"
+                "evidence": "8 of 21 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 1,
@@ -12194,9 +12231,9 @@
             "checklist_points": "7.25/16.5",
             "checklist_earned_points": 7.25,
             "stat_rating": 11.52,
-            "meta_rating": 14.58,
+            "meta_rating": 14.69,
             "trainer_trend": "flat",
-            "form_chance": 0.113,
+            "form_chance": 0.085,
             "form_facts": {
               "runs": 10,
               "wins": 0,
@@ -12248,6 +12285,42 @@
             "insights": [],
             "past_results": [
               {
+                "date": "2026-10-28",
+                "pos": 3,
+                "win": false,
+                "place": true,
+                "runners": 7,
+                "course": "Newton Abbot",
+                "course_code": "NEW",
+                "dist": "2m",
+                "distance_furlongs": 16,
+                "class": 4,
+                "weight": 150,
+                "weight_st": "10-10",
+                "going": "Good to Soft (Soft in places)",
+                "odds": "18/1",
+                "draw": null,
+                "official_rating": "null",
+                "bha": "null",
+                "trainer": "Ben Clarke",
+                "trainer_id": 24662,
+                "jockey": "Rex Dingle",
+                "jockey_id": 951,
+                "ride_description": "Led, pushed along over 2f out, headed over 1f out, no impression on winner final furlong, lost second post",
+                "beaten_lengths": "Nose",
+                "beaten_to_winner": 3.3,
+                "race_id": 945757,
+                "race_name": "Thank You & Farewell Dr. Tim Tilsley Open Maiden NH Flat Race (GBB Race)",
+                "position_in_market": 6,
+                "favourite": false,
+                "race_type": "NH Flat",
+                "handicap": false,
+                "novice": false,
+                "mares": false,
+                "prize": 2723,
+                "days_since_previous_run": 248
+              },
+              {
                 "date": "2026-02-22",
                 "pos": 2,
                 "win": false,
@@ -12271,6 +12344,8 @@
                 "jockey_id": 951,
                 "ride_description": "Led, pushed along approaching final furlong, kept on and ridden inside last, challenged towards finish and headed final strides",
                 "beaten_lengths": "Neck",
+                "beaten_to_winner": 0.3,
+                "race_id": 903976,
                 "race_name": "Blackmore Building Contractors 'Junior' NH Flat Race (GBB Race)",
                 "position_in_market": 5,
                 "favourite": false,
@@ -12305,6 +12380,8 @@
                 "jockey_id": 29488,
                 "ride_description": "Wore red hood to post, rear mid-division, ridden 2f out, no real headway",
                 "beaten_lengths": "2 1/4l",
+                "beaten_to_winner": 11.75,
+                "race_id": 894209,
                 "race_name": "Celebrating Chris Wood's 80th Birthday Fillies' 'Junior' NH Flat Race (GBB Race)",
                 "position_in_market": 1,
                 "favourite": true,
@@ -12316,7 +12393,7 @@
                 "days_since_previous_run": null
               }
             ],
-            "is_unexposed": true,
+            "is_unexposed": false,
             "silk_url": "https://www.sportinglife.com/images/silks/20261208fon134511.png",
             "headgear": [],
             "race_course": "Fontwell",
@@ -12327,15 +12404,15 @@
             "race_id": 952166,
             "non_runner": false,
             "timeform_stars": 3,
-            "historical_runs": 2,
-            "days_since_run": 289,
-            "last_run_date_used": "2026-02-22",
+            "historical_runs": 3,
+            "days_since_run": 41,
+            "last_run_date_used": "2026-10-28",
             "history": {
               "averageOR": null,
               "wins": 0,
-              "places": 1,
-              "averageFinish": 5.5,
-              "daysSinceRun": 289
+              "places": 2,
+              "averageFinish": 4.7,
+              "daysSinceRun": 41
             },
             "form": {
               "raw": "92-3",
@@ -12357,25 +12434,25 @@
             },
             "speed_figure": null,
             "horse_profile": {
-              "running_style": "HELD_UP",
-              "running_style_confidence": 50,
+              "running_style": "LEADER",
+              "running_style_confidence": 40,
               "style_scores": {
-                "LEADER": 3,
+                "LEADER": 6,
                 "PROMINENT": 0,
                 "MIDFIELD": 3,
                 "HELD_UP": 6,
                 "UNKNOWN": 0
               },
               "style_distribution": {
-                "LEADER": 25,
+                "LEADER": 40,
                 "PROMINENT": 0,
-                "MIDFIELD": 25,
-                "HELD_UP": 50
+                "MIDFIELD": 20,
+                "HELD_UP": 40
               },
-              "sample_size": 2
+              "sample_size": 3
             },
-            "v2_score": 41,
-            "power_rating": 41,
+            "v2_score": 42,
+            "power_rating": 42,
             "confidence": 31,
             "confidence_grade": "CAUTIOUS",
             "rating_breakdown": {
@@ -12385,9 +12462,9 @@
                 "weighted": 11.7
               },
               "context": {
-                "score": 19,
+                "score": 26,
                 "weight": 0.15,
-                "weighted": 2.85
+                "weighted": 3.9
               },
               "market": {
                 "score": 62,
@@ -12428,19 +12505,19 @@
               },
               "context": {
                 "engine": "context",
-                "score": 19,
+                "score": 26,
                 "confidence": "Low",
                 "reasons": [
-                  "1 place",
-                  "Ran 289 days ago",
+                  "2 places",
+                  "Ran 41 days ago",
                   "Trainer hot form: 3/8 placed last 14 days"
                 ],
                 "metrics": {
                   "averageOR": 0,
                   "wins": 0,
-                  "places": 1,
-                  "averageFinish": 5.5,
-                  "daysSinceRun": 289,
+                  "places": 2,
+                  "averageFinish": 4.7,
+                  "daysSinceRun": 41,
                   "trainerFormPoints": 7,
                   "jockeyOnDebutantPoints": 0,
                   "jockeyWonOutsiderPoints": 0
@@ -12473,7 +12550,7 @@
                 }
               }
             },
-            "checklist_rating": 51.3,
+            "checklist_rating": 54.8,
             "checklist_breakdown": {
               "class": {
                 "points": 0.5,
@@ -12485,7 +12562,7 @@
                 "points": 0,
                 "max": 0.25,
                 "answer": "Same",
-                "evidence": "2nd, 22/02/2026, Class 4 both times"
+                "evidence": "3rd, 28/10/2026, Class 4 both times"
               },
               "tripChange": {
                 "points": 0,
@@ -12494,10 +12571,10 @@
                 "evidence": "+3.1f vs last run (16.0f → 19.1f)"
               },
               "recentForm": {
-                "points": 2.4,
+                "points": 1.8,
                 "max": 3,
                 "answer": "Placed",
-                "evidence": "2nd, 22/02/2026, finished 2nd last time"
+                "evidence": "3rd, 28/10/2026, finished 3rd last time"
               },
               "speed": {
                 "points": 0,
@@ -12520,10 +12597,10 @@
                 "evidence": null
               },
               "fitness": {
-                "points": 0,
+                "points": 1,
                 "max": 1,
-                "answer": "No",
-                "evidence": "289 days since last run (22/02/2026)"
+                "answer": "Yes",
+                "evidence": "41 days since last run (28/10/2026)"
               },
               "firstTimeAids": {
                 "points": 1,
@@ -12553,7 +12630,7 @@
                 "points": 0,
                 "max": 0.25,
                 "answer": "Up",
-                "evidence": "2nd, 22/02/2026, 5lb more than last time"
+                "evidence": "3rd, 28/10/2026, 4lb more than last time"
               },
               "trainerCourse": {
                 "points": 0,
@@ -12620,18 +12697,18 @@
               "weightAdvantage": 0,
               "combined": null
             },
-            "checklist_points": "5.9/11.5",
-            "checklist_earned_points": 5.9,
-            "stat_rating": 10.72,
-            "meta_rating": 9.38,
+            "checklist_points": "6.3/11.5",
+            "checklist_earned_points": 6.3,
+            "stat_rating": 12.82,
+            "meta_rating": 9.3,
             "trainer_trend": "hot",
-            "form_chance": 0.134,
+            "form_chance": 0.106,
             "form_facts": {
-              "runs": 2,
+              "runs": 3,
               "wins": 0,
-              "lastPos": 2,
-              "lastRunners": 10,
-              "daysOff": 289,
+              "lastPos": 3,
+              "lastRunners": 7,
+              "daysOff": 41,
               "course": [
                 0,
                 0
@@ -12642,7 +12719,7 @@
               ],
               "going": [
                 0,
-                2
+                3
               ],
               "cd": false,
               "type": "Hurdle",
@@ -12677,6 +12754,42 @@
             "insights": [],
             "past_results": [
               {
+                "date": "2026-10-15",
+                "pos": 3,
+                "win": false,
+                "place": true,
+                "runners": 6,
+                "course": "Fontwell",
+                "course_code": "FON",
+                "dist": "2m 1f 162y",
+                "distance_furlongs": 17.74,
+                "class": 4,
+                "weight": 158,
+                "weight_st": "11-4",
+                "going": "Good to Soft (Good in places)",
+                "odds": "125/1",
+                "draw": null,
+                "official_rating": "null",
+                "bha": "null",
+                "trainer": "N P Mulholland",
+                "trainer_id": 126,
+                "jockey": "Jack Tudor",
+                "jockey_id": 26911,
+                "ride_description": "Led, not fluent 3rd, headed before 2 out, no extra in third last",
+                "beaten_lengths": "8 1/2l",
+                "beaten_to_winner": 11.25,
+                "race_id": 943568,
+                "race_name": "Betting.Bet Free Bets Mares' Maiden Hurdle (GBB Race)",
+                "position_in_market": 6,
+                "favourite": false,
+                "race_type": "Hurdle",
+                "handicap": false,
+                "novice": false,
+                "mares": true,
+                "prize": 5446,
+                "days_since_previous_run": 21
+              },
+              {
                 "date": "2026-09-24",
                 "pos": 5,
                 "win": false,
@@ -12700,6 +12813,8 @@
                 "jockey_id": 26911,
                 "ride_description": "Novicey jumping, always last, well behind 3 out, tailed off",
                 "beaten_lengths": "69l",
+                "beaten_to_winner": 76.5,
+                "race_id": 939983,
                 "race_name": "Saltire Hospitality EBF Mares' 'National Hunt' Novices' Hurdle (GBB Race)",
                 "position_in_market": 5,
                 "favourite": false,
@@ -12734,6 +12849,8 @@
                 "jockey_id": 730,
                 "ride_description": "Tracked leader, led 4f out, pushed along over 2f out, headed well over 1f out and bumped, soon weakened",
                 "beaten_lengths": "4 1/2l",
+                "beaten_to_winner": 11.75,
+                "race_id": 918520,
                 "race_name": "Land & Power Mares' Open Maiden NH Flat Race (GBB Race)",
                 "position_in_market": 3,
                 "favourite": false,
@@ -12745,7 +12862,7 @@
                 "days_since_previous_run": null
               }
             ],
-            "is_unexposed": true,
+            "is_unexposed": false,
             "silk_url": "https://www.sportinglife.com/images/silks/20261208fon134510.png",
             "headgear": [],
             "race_course": "Fontwell",
@@ -12756,15 +12873,15 @@
             "race_id": 952166,
             "non_runner": false,
             "timeform_stars": 2,
-            "historical_runs": 2,
-            "days_since_run": 75,
-            "last_run_date_used": "2026-09-24",
+            "historical_runs": 3,
+            "days_since_run": 54,
+            "last_run_date_used": "2026-10-15",
             "history": {
               "averageOR": null,
               "wins": 0,
-              "places": 0,
-              "averageFinish": 4.5,
-              "daysSinceRun": 75
+              "places": 1,
+              "averageFinish": 4,
+              "daysSinceRun": 54
             },
             "form": {
               "raw": "F2P-453",
@@ -12787,25 +12904,25 @@
             },
             "speed_figure": 87,
             "horse_profile": {
-              "running_style": "PROMINENT",
-              "running_style_confidence": 40,
+              "running_style": "LEADER",
+              "running_style_confidence": 38,
               "style_scores": {
-                "LEADER": 3,
+                "LEADER": 6,
                 "PROMINENT": 4,
                 "MIDFIELD": 0,
-                "HELD_UP": 3,
+                "HELD_UP": 6,
                 "UNKNOWN": 0
               },
               "style_distribution": {
-                "LEADER": 30,
-                "PROMINENT": 40,
+                "LEADER": 38,
+                "PROMINENT": 25,
                 "MIDFIELD": 0,
-                "HELD_UP": 30
+                "HELD_UP": 38
               },
-              "sample_size": 2
+              "sample_size": 3
             },
-            "v2_score": 38.1,
-            "power_rating": 38.1,
+            "v2_score": 38.5,
+            "power_rating": 38.5,
             "confidence": 40,
             "confidence_grade": "CAUTIOUS",
             "rating_breakdown": {
@@ -12815,9 +12932,9 @@
                 "weighted": 15.6
               },
               "context": {
-                "score": 17,
+                "score": 19,
                 "weight": 0.15,
-                "weighted": 2.55
+                "weighted": 2.85
               },
               "market": {
                 "score": 50,
@@ -12858,18 +12975,19 @@
               },
               "context": {
                 "engine": "context",
-                "score": 17,
+                "score": 19,
                 "confidence": "Low",
                 "reasons": [
-                  "Ran 75 days ago",
+                  "1 place",
+                  "Ran 54 days ago",
                   "Trainer hot form: 11/35 placed last 14 days"
                 ],
                 "metrics": {
                   "averageOR": 0,
                   "wins": 0,
-                  "places": 0,
-                  "averageFinish": 4.5,
-                  "daysSinceRun": 75,
+                  "places": 1,
+                  "averageFinish": 4,
+                  "daysSinceRun": 54,
                   "trainerFormPoints": 7,
                   "jockeyOnDebutantPoints": 0,
                   "jockeyWonOutsiderPoints": 0
@@ -12902,7 +13020,7 @@
                 }
               }
             },
-            "checklist_rating": 26.7,
+            "checklist_rating": 37.4,
             "checklist_breakdown": {
               "class": {
                 "points": 0,
@@ -12914,19 +13032,19 @@
                 "points": 0,
                 "max": 0.25,
                 "answer": "Same",
-                "evidence": "5th, 24/09/2026, Class 4 both times"
+                "evidence": "3rd, 15/10/2026, Class 4 both times"
               },
               "tripChange": {
                 "points": 0,
                 "max": 0,
-                "answer": "Down",
-                "evidence": "-1f vs last run (20.2f → 19.1f)"
+                "answer": "Up",
+                "evidence": "+1.4f vs last run (17.7f → 19.1f)"
               },
               "recentForm": {
-                "points": 0.6,
+                "points": 1.8,
                 "max": 3,
-                "answer": "Mid-field",
-                "evidence": "5th, 24/09/2026, finished 5th last time"
+                "answer": "Placed",
+                "evidence": "3rd, 15/10/2026, finished 3rd last time"
               },
               "speed": {
                 "points": 0,
@@ -12951,7 +13069,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "75 days since last run (24/09/2026)"
+                "evidence": "54 days since last run (15/10/2026)"
               },
               "firstTimeAids": {
                 "points": 1,
@@ -12963,7 +13081,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "5th, 24/09/2026, Jack Tudor"
+                "evidence": "3rd, 15/10/2026, Jack Tudor"
               },
               "jockeyForm": {
                 "points": 1,
@@ -12978,10 +13096,10 @@
                 "evidence": "11 of 35 runners placed in the last 14 days"
               },
               "weightChange": {
-                "points": 0,
+                "points": 0.25,
                 "max": 0.25,
-                "answer": "Same",
-                "evidence": "5th, 24/09/2026, Same weight as last time"
+                "answer": "Down",
+                "evidence": "3rd, 15/10/2026, 4lb less than last time"
               },
               "trainerCourse": {
                 "points": 0,
@@ -13048,29 +13166,29 @@
               "weightAdvantage": 0,
               "combined": null
             },
-            "checklist_points": "3.6/13.5",
-            "checklist_earned_points": 3.6,
-            "stat_rating": 11.26,
-            "meta_rating": 5.4,
+            "checklist_points": "5.05/13.5",
+            "checklist_earned_points": 5.05,
+            "stat_rating": 12.04,
+            "meta_rating": 6.13,
             "trainer_trend": "cold",
-            "form_chance": 0.029,
+            "form_chance": 0.104,
             "form_facts": {
-              "runs": 2,
+              "runs": 3,
               "wins": 0,
-              "lastPos": 5,
-              "lastRunners": 5,
-              "daysOff": 75,
+              "lastPos": 3,
+              "lastRunners": 6,
+              "daysOff": 54,
               "course": [
                 0,
-                1
+                2
               ],
               "dist": [
                 0,
-                2
+                3
               ],
               "going": [
                 0,
-                2
+                3
               ],
               "cd": false,
               "type": "Hurdle",
@@ -13483,9 +13601,9 @@
             "checklist_points": "3/13",
             "checklist_earned_points": 3,
             "stat_rating": 7.23,
-            "meta_rating": 6.49,
+            "meta_rating": 6.23,
             "trainer_trend": "flat",
-            "form_chance": 0.073,
+            "form_chance": 0.055,
             "form_facts": {
               "runs": 2,
               "wins": 0,
@@ -13921,7 +14039,7 @@
             "stat_rating": 14.95,
             "meta_rating": 3.39,
             "trainer_trend": "hot",
-            "form_chance": 0.062,
+            "form_chance": 0.045,
             "form_facts": {
               "runs": 2,
               "wins": 0,
@@ -13973,6 +14091,42 @@
             "insights": [],
             "past_results": [
               {
+                "date": "2026-10-06",
+                "pos": 3,
+                "win": false,
+                "place": true,
+                "runners": 5,
+                "course": "Huntingdon",
+                "course_code": "HUN",
+                "dist": "2m 3f 137y",
+                "distance_furlongs": 19.62,
+                "class": 4,
+                "weight": 158,
+                "weight_st": "11-4",
+                "going": "Good (Good to Firm in places)",
+                "odds": "33/1",
+                "draw": null,
+                "official_rating": "null",
+                "bha": "null",
+                "trainer": "Cynthia Woods",
+                "trainer_id": 24502,
+                "jockey": "Tom Cannon",
+                "jockey_id": 713,
+                "ride_description": "Took keen hold, prominent, slow 1st, pressed leader after 5th, a length behind 3 out, every chance 2 out, ridden and dropped to third approaching last, kept on same pace",
+                "beaten_lengths": "3l",
+                "beaten_to_winner": 4.5,
+                "race_id": 941947,
+                "race_name": "Book 2026/27 Hospitality At Huntingdon Racecourse Mares' Maiden Hurdle (GBB Race)",
+                "position_in_market": 4,
+                "favourite": false,
+                "race_type": "Hurdle",
+                "handicap": false,
+                "novice": false,
+                "mares": true,
+                "prize": 5446,
+                "days_since_previous_run": 144
+              },
+              {
                 "date": "2026-05-15",
                 "pos": 9,
                 "win": false,
@@ -13996,6 +14150,8 @@
                 "jockey_id": 28588,
                 "ride_description": "In touch with leaders, hampered halfway, outpaced and clipped heels when hampered again 3f out, soon weakened",
                 "beaten_lengths": "1 1/2 length",
+                "beaten_to_winner": 25.85,
+                "race_id": 917123,
                 "race_name": "'Point To Point' Bumper NH Flat Race (Amateur Jockeys' Race) (GBB Race)",
                 "position_in_market": 12,
                 "favourite": false,
@@ -14018,15 +14174,15 @@
             "race_id": 952166,
             "non_runner": false,
             "timeform_stars": 2,
-            "historical_runs": 1,
-            "days_since_run": 207,
-            "last_run_date_used": "2026-05-15",
+            "historical_runs": 2,
+            "days_since_run": 63,
+            "last_run_date_used": "2026-10-06",
             "history": {
               "averageOR": null,
               "wins": 0,
-              "places": 0,
-              "averageFinish": 9,
-              "daysSinceRun": 207
+              "places": 1,
+              "averageFinish": 6,
+              "daysSinceRun": 63
             },
             "form": {
               "raw": "4/1PP-93",
@@ -14049,25 +14205,25 @@
             },
             "speed_figure": 76,
             "horse_profile": {
-              "running_style": "MIDFIELD",
-              "running_style_confidence": 100,
+              "running_style": "PROMINENT",
+              "running_style_confidence": 38,
               "style_scores": {
                 "LEADER": 0,
-                "PROMINENT": 0,
+                "PROMINENT": 3,
                 "MIDFIELD": 2,
-                "HELD_UP": 0,
+                "HELD_UP": 3,
                 "UNKNOWN": 0
               },
               "style_distribution": {
                 "LEADER": 0,
-                "PROMINENT": 0,
-                "MIDFIELD": 100,
-                "HELD_UP": 0
+                "PROMINENT": 38,
+                "MIDFIELD": 25,
+                "HELD_UP": 38
               },
-              "sample_size": 1
+              "sample_size": 2
             },
-            "v2_score": 31.7,
-            "power_rating": 31.7,
+            "v2_score": 32,
+            "power_rating": 32,
             "confidence": 40,
             "confidence_grade": "CAUTIOUS",
             "rating_breakdown": {
@@ -14077,9 +14233,9 @@
                 "weighted": 9
               },
               "context": {
-                "score": 10,
+                "score": 12,
                 "weight": 0.15,
-                "weighted": 1.5
+                "weighted": 1.8
               },
               "market": {
                 "score": 56,
@@ -14120,17 +14276,18 @@
               },
               "context": {
                 "engine": "context",
-                "score": 10,
+                "score": 12,
                 "confidence": "Low",
                 "reasons": [
-                  "Ran 207 days ago"
+                  "1 place",
+                  "Ran 63 days ago"
                 ],
                 "metrics": {
                   "averageOR": 0,
                   "wins": 0,
-                  "places": 0,
-                  "averageFinish": 9,
-                  "daysSinceRun": 207,
+                  "places": 1,
+                  "averageFinish": 6,
+                  "daysSinceRun": 63,
                   "trainerFormPoints": 0,
                   "jockeyOnDebutantPoints": 0,
                   "jockeyWonOutsiderPoints": 0
@@ -14163,7 +14320,7 @@
                 }
               }
             },
-            "checklist_rating": 15.5,
+            "checklist_rating": 26.1,
             "checklist_breakdown": {
               "class": {
                 "points": 0,
@@ -14175,19 +14332,19 @@
                 "points": 0,
                 "max": 0.25,
                 "answer": "Same",
-                "evidence": "9th, 15/05/2026, Class 4 both times"
+                "evidence": "3rd, 06/10/2026, Class 4 both times"
               },
               "tripChange": {
                 "points": 0,
                 "max": 0,
-                "answer": "Up",
-                "evidence": "+3.1f vs last run (16.0f → 19.1f)"
+                "answer": "Same",
+                "evidence": "Same trip as last run (19.1f)"
               },
               "recentForm": {
-                "points": 0,
+                "points": 1.8,
                 "max": 3,
-                "answer": "Well beaten",
-                "evidence": "9th, 15/05/2026, finished 9th last time"
+                "answer": "Placed",
+                "evidence": "3rd, 06/10/2026, finished 3rd last time"
               },
               "speed": {
                 "points": 0,
@@ -14212,7 +14369,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "207 days since last run (15/05/2026)"
+                "evidence": "63 days since last run (06/10/2026)"
               },
               "firstTimeAids": {
                 "points": 1,
@@ -14236,13 +14393,13 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "1 of 2 runners placed in the last 14 days"
+                "evidence": "2 of 3 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0.25,
                 "max": 0.25,
                 "answer": "Down",
-                "evidence": "9th, 15/05/2026, 5lb less than last time"
+                "evidence": "3rd, 06/10/2026, 4lb less than last time"
               },
               "trainerCourse": {
                 "points": 0,
@@ -14262,7 +14419,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "9.1% with this jockey (11 runs) vs 4% overall for this trainer"
+                "evidence": "10% with this jockey (10 runs) vs 4% overall for this trainer"
               },
               "jockeyOnDebutant": {
                 "points": 0,
@@ -14285,10 +14442,9 @@
               },
               "runningStyle": {
                 "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "Not enough classifiable running commentary"
+                "max": 1,
+                "answer": "Mixed",
+                "evidence": "1 stayed-on, 1 faded, of last 2 classifiable runs"
               },
               "beatenFavourite": {
                 "points": 0,
@@ -14308,29 +14464,29 @@
               "weightAdvantage": 0,
               "combined": null
             },
-            "checklist_points": "2.25/14.5",
-            "checklist_earned_points": 2.25,
-            "stat_rating": 9.09,
-            "meta_rating": 4.19,
-            "trainer_trend": null,
-            "form_chance": 0.046,
+            "checklist_points": "4.05/15.5",
+            "checklist_earned_points": 4.05,
+            "stat_rating": 9.67,
+            "meta_rating": 4.75,
+            "trainer_trend": "flat",
+            "form_chance": 0.09,
             "form_facts": {
-              "runs": 1,
+              "runs": 2,
               "wins": 0,
-              "lastPos": 9,
-              "lastRunners": 14,
-              "daysOff": 207,
+              "lastPos": 3,
+              "lastRunners": 5,
+              "daysOff": 63,
               "course": [
                 0,
                 0
               ],
               "dist": [
                 0,
-                0
+                1
               ],
               "going": [
                 0,
-                1
+                2
               ],
               "cd": false,
               "type": "Hurdle",
@@ -14741,9 +14897,9 @@
             "checklist_points": "4.25/14.5",
             "checklist_earned_points": 4.25,
             "stat_rating": 9.46,
-            "meta_rating": 3.98,
+            "meta_rating": 3.82,
             "trainer_trend": "cold",
-            "form_chance": 0.056,
+            "form_chance": 0.043,
             "form_facts": {
               "runs": 2,
               "wins": 0,
@@ -14795,6 +14951,42 @@
             "insights": [],
             "past_results": [
               {
+                "date": "2026-11-19",
+                "pos": 8,
+                "win": false,
+                "place": false,
+                "runners": 10,
+                "course": "Warwick",
+                "course_code": "WAR",
+                "dist": "2m 3f",
+                "distance_furlongs": 19,
+                "class": 4,
+                "weight": 154,
+                "weight_st": "11-0",
+                "going": "Soft (Good to Soft in places)",
+                "odds": "125/1",
+                "draw": null,
+                "official_rating": "null",
+                "bha": "null",
+                "trainer": "N J Gifford",
+                "trainer_id": 957,
+                "jockey": "Tabitha Worsley",
+                "jockey_id": 1734,
+                "ride_description": "Towards rear, pushed along and struggling 6th",
+                "beaten_lengths": "50l",
+                "beaten_to_winner": 98.55,
+                "race_id": 949230,
+                "race_name": "Great British Bonus Supporting Breeders' Day Mares' Novices' Hurdle (GBB Race)",
+                "position_in_market": 7,
+                "favourite": false,
+                "race_type": "Hurdle",
+                "handicap": false,
+                "novice": true,
+                "mares": true,
+                "prize": 5446,
+                "days_since_previous_run": 272
+              },
+              {
                 "date": "2026-02-20",
                 "pos": 4,
                 "win": false,
@@ -14842,15 +15034,15 @@
             "race_id": 952166,
             "non_runner": false,
             "timeform_stars": 1,
-            "historical_runs": 1,
-            "days_since_run": 291,
-            "last_run_date_used": "2026-02-20",
+            "historical_runs": 2,
+            "days_since_run": 19,
+            "last_run_date_used": "2026-11-19",
             "history": {
               "averageOR": null,
               "wins": 0,
               "places": 0,
-              "averageFinish": 4,
-              "daysSinceRun": 291
+              "averageFinish": 6,
+              "daysSinceRun": 19
             },
             "form": {
               "raw": "4-8",
@@ -14871,25 +15063,25 @@
             },
             "speed_figure": 90,
             "horse_profile": {
-              "running_style": "MIDFIELD",
-              "running_style_confidence": 100,
+              "running_style": "HELD_UP",
+              "running_style_confidence": 78,
               "style_scores": {
                 "LEADER": 0,
                 "PROMINENT": 0,
                 "MIDFIELD": 2,
-                "HELD_UP": 0,
+                "HELD_UP": 7,
                 "UNKNOWN": 0
               },
               "style_distribution": {
                 "LEADER": 0,
                 "PROMINENT": 0,
-                "MIDFIELD": 100,
-                "HELD_UP": 0
+                "MIDFIELD": 22,
+                "HELD_UP": 78
               },
-              "sample_size": 1
+              "sample_size": 2
             },
-            "v2_score": 26.5,
-            "power_rating": 26.5,
+            "v2_score": 27.3,
+            "power_rating": 27.3,
             "confidence": 28,
             "confidence_grade": "CAUTIOUS",
             "rating_breakdown": {
@@ -14899,9 +15091,9 @@
                 "weighted": 9
               },
               "context": {
-                "score": 17,
+                "score": 22,
                 "weight": 0.15,
-                "weighted": 2.55
+                "weighted": 3.3
               },
               "market": {
                 "score": 45,
@@ -14942,18 +15134,18 @@
               },
               "context": {
                 "engine": "context",
-                "score": 17,
+                "score": 22,
                 "confidence": "Low",
                 "reasons": [
-                  "Ran 291 days ago",
+                  "Ran 19 days ago",
                   "Trainer hot form: 3/4 placed last 14 days"
                 ],
                 "metrics": {
                   "averageOR": 0,
                   "wins": 0,
                   "places": 0,
-                  "averageFinish": 4,
-                  "daysSinceRun": 291,
+                  "averageFinish": 6,
+                  "daysSinceRun": 19,
                   "trainerFormPoints": 7,
                   "jockeyOnDebutantPoints": 0,
                   "jockeyWonOutsiderPoints": 0
@@ -14986,32 +15178,31 @@
                 }
               }
             },
-            "checklist_rating": 28.7,
+            "checklist_rating": 25.8,
             "checklist_breakdown": {
               "class": {
                 "points": 0,
                 "max": 3,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "No qualifying class history recorded"
+                "answer": "Neither",
+                "evidence": null
               },
               "classChange": {
                 "points": 0,
                 "max": 0.25,
-                "answer": "Up",
-                "evidence": "4th, 20/02/2026, Class 5 → 4 today"
+                "answer": "Same",
+                "evidence": "8th, 19/11/2026, Class 4 both times"
               },
               "tripChange": {
                 "points": 0,
                 "max": 0,
-                "answer": "Up",
-                "evidence": "+3.1f vs last run (16.0f → 19.1f)"
+                "answer": "Same",
+                "evidence": "Same trip as last run (19.1f)"
               },
               "recentForm": {
-                "points": 1.2,
+                "points": 0,
                 "max": 3,
-                "answer": "Mid-field",
-                "evidence": "4th, 20/02/2026, finished 4th last time"
+                "answer": "Well beaten",
+                "evidence": "8th, 19/11/2026, finished 8th last time"
               },
               "speed": {
                 "points": 0,
@@ -15033,10 +15224,10 @@
                 "evidence": null
               },
               "fitness": {
-                "points": 0,
+                "points": 1,
                 "max": 1,
-                "answer": "No",
-                "evidence": "291 days since last run (20/02/2026)"
+                "answer": "Yes",
+                "evidence": "19 days since last run (19/11/2026)"
               },
               "firstTimeAids": {
                 "points": 1,
@@ -15048,7 +15239,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": null
+                "evidence": "8th, 19/11/2026, Tabitha Worsley"
               },
               "jockeyForm": {
                 "points": 1,
@@ -15063,10 +15254,10 @@
                 "evidence": "3 of 4 runners placed in the last 14 days"
               },
               "weightChange": {
-                "points": 0.25,
+                "points": 0,
                 "max": 0.25,
-                "answer": "Down",
-                "evidence": "4th, 20/02/2026, 2lb less than last time"
+                "answer": "Same",
+                "evidence": "8th, 19/11/2026, Same weight as last time"
               },
               "trainerCourse": {
                 "points": 0,
@@ -15131,34 +15322,34 @@
               "weightAdvantage": 0,
               "combined": null
             },
-            "checklist_points": "4.45/15.5",
-            "checklist_earned_points": 4.45,
-            "stat_rating": 5.24,
-            "meta_rating": 3.18,
+            "checklist_points": "4/15.5",
+            "checklist_earned_points": 4,
+            "stat_rating": 6.25,
+            "meta_rating": 2.67,
             "trainer_trend": "hot",
-            "form_chance": 0.038,
+            "form_chance": 0.037,
             "form_facts": {
-              "runs": 1,
+              "runs": 2,
               "wins": 0,
-              "lastPos": 4,
-              "lastRunners": 8,
-              "daysOff": 291,
+              "lastPos": 8,
+              "lastRunners": 10,
+              "daysOff": 19,
               "course": [
                 0,
                 0
               ],
               "dist": [
                 0,
-                0
+                1
               ],
               "going": [
                 0,
-                1
+                2
               ],
               "cd": false,
               "type": "Hurdle",
               "typeWins": 0,
-              "lastClass": 5,
+              "lastClass": 4,
               "todayClass": 4,
               "or": null
             }
@@ -16015,21 +16206,21 @@
             },
             "rated_weight_advantage": {
               "runnerOR": 89,
-              "medianOR": 92,
+              "medianOR": 91.5,
               "declaredWeight": 165,
               "jockeyClaim": 0,
               "effectiveWeight": 165,
               "medianEffectiveWeight": 158.5,
-              "orAdvantage": -3,
+              "orAdvantage": -2.5,
               "weightAdvantage": -6.5,
-              "combined": -9.5
+              "combined": -9
             },
             "checklist_points": "12/18.5",
             "checklist_earned_points": 12,
             "stat_rating": 17.73,
             "meta_rating": 25.66,
             "trainer_trend": "hot",
-            "form_chance": 0.198,
+            "form_chance": 0.197,
             "form_facts": {
               "runs": 14,
               "wins": 2,
@@ -16081,6 +16272,42 @@
             "insights": [],
             "past_results": [
               {
+                "date": "2026-11-15",
+                "pos": null,
+                "win": false,
+                "place": false,
+                "runners": 8,
+                "course": "Fontwell",
+                "course_code": "FON",
+                "dist": "2m 5f 164y",
+                "distance_furlongs": 21.75,
+                "class": 5,
+                "weight": 162,
+                "weight_st": "11-8",
+                "going": "Soft (Good to Soft in places)",
+                "odds": "9/4",
+                "draw": null,
+                "official_rating": 91,
+                "bha": 91,
+                "trainer": "C Gordon",
+                "trainer_id": 2717,
+                "jockey": "Freddie Gordon",
+                "jockey_id": 31297,
+                "ride_description": "Pressed leaders, briefly led 3rd, not fluent and unseated 6th",
+                "beaten_lengths": "null",
+                "beaten_to_winner": null,
+                "race_id": 948557,
+                "race_name": "Maria's And Aidie's 25th Wedding Anniversary Novices' Limited Handicap Hurdle",
+                "position_in_market": 2,
+                "favourite": false,
+                "race_type": "Hurdle",
+                "handicap": true,
+                "novice": true,
+                "mares": false,
+                "prize": 3697,
+                "days_since_previous_run": 25
+              },
+              {
                 "date": "2026-10-21",
                 "pos": 3,
                 "win": false,
@@ -16104,6 +16331,8 @@
                 "jockey_id": 31079,
                 "ride_description": "Held up towards rear, headway after 7th, outpaced before 2 out, went third and kept on flat, no impression, finished third, placed second",
                 "beaten_lengths": "7 1/2l",
+                "beaten_to_winner": 10,
+                "race_id": 944574,
                 "race_name": "tigerbet.co.uk Extra Place Races Novices' Limited Handicap Hurdle",
                 "position_in_market": 3,
                 "favourite": false,
@@ -16138,6 +16367,8 @@
                 "jockey_id": 31297,
                 "ride_description": "Prominent, disputed lead 4th, led 7th, joined before 2 out, ridden approaching last, headed run-in, kept on but always held by winner inside final 110yds",
                 "beaten_lengths": "5 1/2l",
+                "beaten_to_winner": 5.5,
+                "race_id": 941587,
                 "race_name": "KEP Communications Novices' Limited Handicap Hurdle",
                 "position_in_market": 2,
                 "favourite": false,
@@ -16172,6 +16403,8 @@
                 "jockey_id": 31079,
                 "ride_description": "Midfield, in touch with leaders 8th, disputed lead before 3 out, soon ridden, led narrowly when fell 2 out",
                 "beaten_lengths": "null",
+                "beaten_to_winner": null,
+                "race_id": 936859,
                 "race_name": "Mercedes-Benz Of Chichester Conditional Jockeys' Handicap Hurdle",
                 "position_in_market": 4,
                 "favourite": false,
@@ -16206,6 +16439,8 @@
                 "jockey_id": 711,
                 "ride_description": "Towards rear, lost touch and ridden 4 out, pulled up after 3 out",
                 "beaten_lengths": "null",
+                "beaten_to_winner": null,
+                "race_id": 934500,
                 "race_name": "Neu-Servo Best Repairs Hands Down Handicap Hurdle",
                 "position_in_market": 5,
                 "favourite": false,
@@ -16240,6 +16475,8 @@
                 "jockey_id": 31119,
                 "ride_description": "Rear, 11th after 6th, effort before 8th, headway after 8th, took closer order before 3 out, 3rd after 2 out, improved to 2nd before last, kept on run-in, no impression on winner",
                 "beaten_lengths": "4 1/2l",
+                "beaten_to_winner": 4.5,
+                "race_id": 893840,
                 "race_name": "Matchbook Best Odds On Festive Racing Handicap Hurdle (0-100) (Div 2)",
                 "position_in_market": 3,
                 "favourite": false,
@@ -16274,6 +16511,8 @@
                 "jockey_id": 31119,
                 "ride_description": "Towards rear, pushed along in 12th after 3 out, progress into 6th after next, went 3rd after last, soon ridden and kept on to go 2nd close home",
                 "beaten_lengths": "1 3/4 length",
+                "beaten_to_winner": 1.75,
+                "race_id": 882965,
                 "race_name": "Tipperary Races On X Handicap Hurdle (0-100)",
                 "position_in_market": 7,
                 "favourite": false,
@@ -16308,6 +16547,8 @@
                 "jockey_id": 9909,
                 "ride_description": "Towards rear, no impression from 3 out",
                 "beaten_lengths": "15l",
+                "beaten_to_winner": null,
+                "race_id": 867725,
                 "race_name": "New Forest Estate & Golf Club Handicap Hurdle (0-100)",
                 "position_in_market": 3,
                 "favourite": false,
@@ -16342,6 +16583,8 @@
                 "jockey_id": 9909,
                 "ride_description": "Tracked leaders, 4th halfway, progress into 2nd 2 out, pushed along entering straight, ridden after last, kept on, no impression on winner",
                 "beaten_lengths": "1 3/4 length",
+                "beaten_to_winner": 1.75,
+                "race_id": 861804,
                 "race_name": "Ladbrokes 'Gaffer Of All Accas' Handicap Hurdle (0-100) (Div 2)",
                 "position_in_market": 1,
                 "favourite": true,
@@ -16376,6 +16619,8 @@
                 "jockey_id": 31119,
                 "ride_description": "Tracked leaders, 7th halfway, pushed along after 3 out, went 3rd 2 out, ridden in 4th before last, kept on again to regain 3rd close home",
                 "beaten_lengths": "1 1/2 length",
+                "beaten_to_winner": null,
+                "race_id": 857361,
                 "race_name": "Tipperary Races On Twitter Handicap Hurdle (0-100)",
                 "position_in_market": 5,
                 "favourite": false,
@@ -16410,6 +16655,8 @@
                 "jockey_id": 815,
                 "ride_description": "Soon prominent, 4th after 6th, no impression in 5th before last, kept on same pace in 4th closing stages",
                 "beaten_lengths": "3l",
+                "beaten_to_winner": null,
+                "race_id": 833779,
                 "race_name": "See You On New Years Eve Handicap Hurdle (80-102) (Div 1)",
                 "position_in_market": 4,
                 "favourite": false,
@@ -16444,6 +16691,8 @@
                 "jockey_id": 1402,
                 "ride_description": "Mid-division, closer in 5th 3 out, ridden entering straight, under pressure in 7th 2 out, kept on one pace from before last",
                 "beaten_lengths": "6l",
+                "beaten_to_winner": null,
+                "race_id": 832119,
                 "race_name": "Horse & Jockey Handicap Hurdle (80-102)",
                 "position_in_market": 7,
                 "favourite": false,
@@ -16478,6 +16727,8 @@
                 "jockey_id": 31119,
                 "ride_description": "Close up, moderate 5th at 3rd, took closer order in 4th after 6th, no impression in 5th 2 out, kept on in moderate 4th run-in",
                 "beaten_lengths": "5 1/2l",
+                "beaten_to_winner": null,
+                "race_id": 828159,
                 "race_name": "Sign Up To Fairyhouse Newsletter Handicap Hurdle (80-95)",
                 "position_in_market": 3,
                 "favourite": false,
@@ -16512,6 +16763,8 @@
                 "jockey_id": 31119,
                 "ride_description": "Towards rear, 14th after 8th, effort and progress before 2 out, one paced before last",
                 "beaten_lengths": "3/4 length",
+                "beaten_to_winner": null,
+                "race_id": 826581,
                 "race_name": "COLM QUINN BMW Handicap Hurdle (80-95)",
                 "position_in_market": 16,
                 "favourite": false,
@@ -16546,6 +16799,8 @@
                 "jockey_id": 815,
                 "ride_description": "Rear of mid-division, not fluent 4 out and 3 out, soon reminders and no impression before 2 out, no extra",
                 "beaten_lengths": "9l",
+                "beaten_to_winner": null,
+                "race_id": 823374,
                 "race_name": "Galway Handicap Hurdle (80-95)",
                 "position_in_market": 5,
                 "favourite": false,
@@ -16580,6 +16835,8 @@
                 "jockey_id": 1402,
                 "ride_description": "Rear of mid-division, 10th after 7th, no impression after 2 out, no extra before last where not fluent",
                 "beaten_lengths": "Short Head",
+                "beaten_to_winner": null,
+                "race_id": 806725,
                 "race_name": "Kilcawley Construction Handicap Hurdle (80-95) (Div 1)",
                 "position_in_market": 14,
                 "favourite": false,
@@ -16614,6 +16871,8 @@
                 "jockey_id": 31963,
                 "ride_description": "Towards rear and well off pace, some headway into remote 7th 2 out, kept on in straight, never a factor",
                 "beaten_lengths": "4 1/4l",
+                "beaten_to_winner": null,
+                "race_id": 802283,
                 "race_name": "RSS Record Storage Service Opportunity Maiden Hurdle",
                 "position_in_market": 11,
                 "favourite": false,
@@ -16648,6 +16907,8 @@
                 "jockey_id": 1402,
                 "ride_description": "Towards rear for most, never a factor",
                 "beaten_lengths": "16l",
+                "beaten_to_winner": null,
+                "race_id": 797337,
                 "race_name": "Aisling Kennedy Memorial (C & G) Maiden Hurdle",
                 "position_in_market": 16,
                 "favourite": false,
@@ -16682,6 +16943,8 @@
                 "jockey_id": 1402,
                 "ride_description": "Always towards rear, never a factor",
                 "beaten_lengths": "2l",
+                "beaten_to_winner": null,
+                "race_id": 792607,
                 "race_name": "Colm White Bookmakers Maiden Hurdle",
                 "position_in_market": 12,
                 "favourite": false,
@@ -16710,15 +16973,15 @@
             "race_id": 952167,
             "non_runner": false,
             "timeform_stars": 4,
-            "historical_runs": 18,
-            "days_since_run": 48,
-            "last_run_date_used": "2026-10-21",
+            "historical_runs": 19,
+            "days_since_run": 23,
+            "last_run_date_used": "2026-11-15",
             "history": {
               "averageOR": 85,
               "wins": 0,
               "places": 6,
               "averageFinish": 5.8,
-              "daysSinceRun": 48
+              "daysSinceRun": 23
             },
             "form": {
               "raw": "2-PF22U",
@@ -16741,24 +17004,24 @@
             "speed_figure": 79,
             "horse_profile": {
               "running_style": "HELD_UP",
-              "running_style_confidence": 73,
+              "running_style_confidence": 71,
               "style_scores": {
-                "LEADER": 6,
+                "LEADER": 9,
                 "PROMINENT": 16,
                 "MIDFIELD": 14,
                 "HELD_UP": 97,
                 "UNKNOWN": 0
               },
               "style_distribution": {
-                "LEADER": 5,
+                "LEADER": 7,
                 "PROMINENT": 12,
-                "MIDFIELD": 11,
-                "HELD_UP": 73
+                "MIDFIELD": 10,
+                "HELD_UP": 71
               },
-              "sample_size": 18
+              "sample_size": 19
             },
-            "v2_score": 67.8,
-            "power_rating": 67.8,
+            "v2_score": 68.6,
+            "power_rating": 68.6,
             "confidence": 40,
             "confidence_grade": "CAUTIOUS",
             "rating_breakdown": {
@@ -16768,9 +17031,9 @@
                 "weighted": 20.1
               },
               "context": {
-                "score": 37,
+                "score": 42,
                 "weight": 0.15,
-                "weighted": 5.55
+                "weighted": 6.3
               },
               "market": {
                 "score": 86,
@@ -16811,12 +17074,12 @@
               },
               "context": {
                 "engine": "context",
-                "score": 37,
+                "score": 42,
                 "confidence": "Low",
                 "reasons": [
                   "Average OR 85",
                   "6 places",
-                  "Ran 48 days ago",
+                  "Ran 23 days ago",
                   "Trainer hot form: 7/19 placed last 14 days"
                 ],
                 "metrics": {
@@ -16824,7 +17087,7 @@
                   "wins": 0,
                   "places": 6,
                   "averageFinish": 5.8,
-                  "daysSinceRun": 48,
+                  "daysSinceRun": 23,
                   "trainerFormPoints": 7,
                   "jockeyOnDebutantPoints": 0,
                   "jockeyWonOutsiderPoints": 0
@@ -16859,7 +17122,7 @@
                 }
               }
             },
-            "checklist_rating": 60.9,
+            "checklist_rating": 61.1,
             "checklist_breakdown": {
               "class": {
                 "points": 2,
@@ -16871,7 +17134,7 @@
                 "points": 0,
                 "max": 0.25,
                 "answer": "Same",
-                "evidence": "3rd, 21/10/2026, Class 5 both times"
+                "evidence": "?, 15/11/2026, Class 5 both times"
               },
               "tripChange": {
                 "points": 0,
@@ -16880,10 +17143,11 @@
                 "evidence": "Same trip as last run (21.7f)"
               },
               "recentForm": {
-                "points": 1.8,
-                "max": 3,
-                "answer": "Placed",
-                "evidence": "3rd, 21/10/2026, finished 3rd last time"
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "No finishing position recorded for last run"
               },
               "speed": {
                 "points": 0,
@@ -16895,7 +17159,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "OR 92 vs highest in race 100 - not the field's top rating"
+                "evidence": "OR 91 vs highest in race 100 - not the field's top rating"
               },
               "draw": {
                 "points": 0,
@@ -16907,7 +17171,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "48 days since last run (21/10/2026)"
+                "evidence": "23 days since last run (15/11/2026)"
               },
               "firstTimeAids": {
                 "points": 1,
@@ -16937,7 +17201,7 @@
                 "points": 0.25,
                 "max": 0.25,
                 "answer": "Down",
-                "evidence": "3rd, 21/10/2026, 5lb less than last time"
+                "evidence": "?, 15/11/2026, 1lb less than last time"
               },
               "trainerCourse": {
                 "points": 0,
@@ -16983,7 +17247,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Stays On",
-                "evidence": "2 stayed-on, 0 faded, of last 2 classifiable runs"
+                "evidence": "3 stayed-on, 0 faded, of last 3 classifiable runs"
               },
               "beatenFavourite": {
                 "points": 0,
@@ -16993,46 +17257,46 @@
               }
             },
             "rated_weight_advantage": {
-              "runnerOR": 92,
-              "medianOR": 92,
+              "runnerOR": 91,
+              "medianOR": 91.5,
               "declaredWeight": 161,
               "jockeyClaim": 0,
               "effectiveWeight": 161,
               "medianEffectiveWeight": 158.5,
-              "orAdvantage": 0,
+              "orAdvantage": -0.5,
               "weightAdvantage": -2.5,
-              "combined": -2.5
+              "combined": -3
             },
-            "checklist_points": "10.05/16.5",
-            "checklist_earned_points": 10.05,
-            "stat_rating": 18.02,
+            "checklist_points": "8.25/13.5",
+            "checklist_earned_points": 8.25,
+            "stat_rating": 18.81,
             "meta_rating": 18.01,
             "trainer_trend": "flat",
-            "form_chance": 0.104,
+            "form_chance": 0.108,
             "form_facts": {
-              "runs": 18,
+              "runs": 19,
               "wins": 0,
-              "lastPos": 3,
-              "lastRunners": 7,
-              "daysOff": 48,
+              "lastPos": "DNF",
+              "lastRunners": 8,
+              "daysOff": 23,
               "course": [
                 0,
-                3
+                4
               ],
               "dist": [
                 0,
-                9
+                10
               ],
               "going": [
                 0,
-                17
+                18
               ],
               "cd": false,
               "type": "Hurdle",
               "typeWins": 0,
               "lastClass": 5,
               "todayClass": 5,
-              "or": 92
+              "or": 91
             }
           },
           {
@@ -17580,21 +17844,21 @@
             },
             "rated_weight_advantage": {
               "runnerOR": 95,
-              "medianOR": 92,
+              "medianOR": 91.5,
               "declaredWeight": 165,
               "jockeyClaim": 0,
               "effectiveWeight": 165,
               "medianEffectiveWeight": 158.5,
-              "orAdvantage": 3,
+              "orAdvantage": 3.5,
               "weightAdvantage": -6.5,
-              "combined": -3.5
+              "combined": -3
             },
             "checklist_points": "8.4/16.5",
             "checklist_earned_points": 8.4,
             "stat_rating": 13.15,
             "meta_rating": 18.05,
             "trainer_trend": "cold",
-            "form_chance": 0.222,
+            "form_chance": 0.221,
             "form_facts": {
               "runs": 6,
               "wins": 0,
@@ -19640,21 +19904,21 @@
             },
             "rated_weight_advantage": {
               "runnerOR": 92,
-              "medianOR": 92,
+              "medianOR": 91.5,
               "declaredWeight": 161,
               "jockeyClaim": 7,
               "effectiveWeight": 154,
               "medianEffectiveWeight": 158.5,
-              "orAdvantage": 0,
+              "orAdvantage": 0.5,
               "weightAdvantage": 4.5,
-              "combined": 4.5
+              "combined": 5
             },
             "checklist_points": "3.8/13.5",
             "checklist_earned_points": 3.8,
             "stat_rating": 13.39,
             "meta_rating": 9.77,
             "trainer_trend": null,
-            "form_chance": 0.14,
+            "form_chance": 0.139,
             "form_facts": {
               "runs": 47,
               "wins": 9,
@@ -20148,14 +20412,14 @@
             },
             "rated_weight_advantage": {
               "runnerOR": 100,
-              "medianOR": 92,
+              "medianOR": 91.5,
               "declaredWeight": 168,
               "jockeyClaim": 0,
               "effectiveWeight": 168,
               "medianEffectiveWeight": 158.5,
-              "orAdvantage": 8,
+              "orAdvantage": 8.5,
               "weightAdvantage": -9.5,
-              "combined": -1.5
+              "combined": -1
             },
             "checklist_points": "3.2/13.5",
             "checklist_earned_points": 3.2,
@@ -20983,14 +21247,14 @@
             },
             "rated_weight_advantage": {
               "runnerOR": 85,
-              "medianOR": 92,
+              "medianOR": 91.5,
               "declaredWeight": 160,
               "jockeyClaim": 0,
               "effectiveWeight": 160,
               "medianEffectiveWeight": 158.5,
-              "orAdvantage": -7,
+              "orAdvantage": -6.5,
               "weightAdvantage": -1.5,
-              "combined": -8.5
+              "combined": -8
             },
             "checklist_points": "4.8/16.5",
             "checklist_earned_points": 4.8,
@@ -22609,14 +22873,14 @@
             },
             "rated_weight_advantage": {
               "runnerOR": 84,
-              "medianOR": 92,
+              "medianOR": 91.5,
               "declaredWeight": 149,
               "jockeyClaim": 7,
               "effectiveWeight": 142,
               "medianEffectiveWeight": 158.5,
-              "orAdvantage": -8,
+              "orAdvantage": -7.5,
               "weightAdvantage": 16.5,
-              "combined": 8.5
+              "combined": 9
             },
             "checklist_points": "6.25/17.5",
             "checklist_earned_points": 6.25,
@@ -23951,14 +24215,14 @@
             },
             "rated_weight_advantage": {
               "runnerOR": 93,
-              "medianOR": 92,
+              "medianOR": 91.5,
               "declaredWeight": 160,
               "jockeyClaim": 5,
               "effectiveWeight": 155,
               "medianEffectiveWeight": 158.5,
-              "orAdvantage": 1,
+              "orAdvantage": 1.5,
               "weightAdvantage": 3.5,
-              "combined": 4.5
+              "combined": 5
             },
             "checklist_points": "3/17.5",
             "checklist_earned_points": 3,
@@ -25079,14 +25343,14 @@
             },
             "rated_weight_advantage": {
               "runnerOR": 90,
-              "medianOR": 92,
+              "medianOR": 91.5,
               "declaredWeight": 156,
               "jockeyClaim": 0,
               "effectiveWeight": 156,
               "medianEffectiveWeight": 158.5,
-              "orAdvantage": -2,
+              "orAdvantage": -1.5,
               "weightAdvantage": 2.5,
-              "combined": 0.5
+              "combined": 1
             },
             "checklist_points": "4.25/17.5",
             "checklist_earned_points": 4.25,
@@ -26084,14 +26348,14 @@
             },
             "rated_weight_advantage": {
               "runnerOR": 95,
-              "medianOR": 92,
+              "medianOR": 91.5,
               "declaredWeight": 157,
               "jockeyClaim": 0,
               "effectiveWeight": 157,
               "medianEffectiveWeight": 158.5,
-              "orAdvantage": 3,
+              "orAdvantage": 3.5,
               "weightAdvantage": 1.5,
-              "combined": 4.5
+              "combined": 5
             },
             "checklist_points": "3/14.5",
             "checklist_earned_points": 3,
@@ -26129,7 +26393,7 @@
         "code": "hurdle",
         "highestOR": 100,
         "speedTop": 111,
-        "medianOR": 92,
+        "medianOR": 91.5,
         "medianEffectiveWeight": 158.5,
         "asOfDate": "2026-12-08T00:00:00.000Z",
         "draw_advantage": "None"
@@ -28077,7 +28341,7 @@
                   "1 win",
                   "3 places",
                   "Ran 36 days ago",
-                  "Trainer hot form: 6/22 placed last 14 days"
+                  "Trainer hot form: 6/28 placed last 14 days"
                 ],
                 "metrics": {
                   "averageOR": 86,
@@ -28191,7 +28455,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "6 of 22 runners placed in the last 14 days"
+                "evidence": "6 of 28 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0.25,
@@ -28217,7 +28481,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "6.1% with this jockey (33 runs) vs 4% overall for this trainer"
+                "evidence": "2.9% with this jockey (34 runs) vs 2% overall for this trainer"
               },
               "jockeyOnDebutant": {
                 "points": 0,
@@ -31337,7 +31601,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "8 of 20 rides placed in the last 14 days"
+                "evidence": "8 of 21 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 1,
@@ -42898,7 +43162,7 @@
                   "1 win",
                   "1 place",
                   "Ran 611 days ago",
-                  "Trainer hot form: 6/22 placed last 14 days"
+                  "Trainer hot form: 6/28 placed last 14 days"
                 ],
                 "metrics": {
                   "averageOR": 88,
@@ -43012,7 +43276,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "6 of 22 runners placed in the last 14 days"
+                "evidence": "6 of 28 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -43038,7 +43302,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "6.1% with this jockey (33 runs) vs 4% overall for this trainer"
+                "evidence": "2.9% with this jockey (34 runs) vs 2% overall for this trainer"
               },
               "jockeyOnDebutant": {
                 "points": 0,
@@ -44344,7 +44608,7 @@
                 }
               }
             },
-            "checklist_rating": 65.4,
+            "checklist_rating": 70.2,
             "checklist_breakdown": {
               "class": {
                 "points": 3,
@@ -44416,7 +44680,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "0 of 2 runners placed in the last 14 days"
+                "evidence": "0 of 4 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -44425,10 +44689,10 @@
                 "evidence": "2nd, 19/10/2026, 1lb more than last time"
               },
               "trainerCourse": {
-                "points": 0,
+                "points": 1,
                 "max": 1,
-                "answer": "No",
-                "evidence": "26.3% at this course (19 runs) vs 20% overall"
+                "answer": "Yes",
+                "evidence": "26.3% at this course (19 runs) vs 18% overall"
               },
               "jockeyCourse": {
                 "points": 1,
@@ -44440,7 +44704,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "18.4% with this jockey (49 runs) vs 20% overall for this trainer"
+                "evidence": "16.3% with this jockey (49 runs) vs 18% overall for this trainer"
               },
               "jockeyOnDebutant": {
                 "points": 0,
@@ -44485,11 +44749,11 @@
               "weightAdvantage": -7.5,
               "combined": -2.5
             },
-            "checklist_points": "13.4/20.5",
-            "checklist_earned_points": 13.4,
+            "checklist_points": "14.4/20.5",
+            "checklist_earned_points": 14.4,
             "stat_rating": 17.42,
             "meta_rating": 25.56,
-            "trainer_trend": null,
+            "trainer_trend": "cold",
             "form_chance": 0.256,
             "form_facts": {
               "runs": 15,
@@ -45899,7 +46163,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "0 of 2 runners placed in the last 14 days"
+                "evidence": "0 of 3 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0.25,
@@ -45911,7 +46175,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "0% at this course (11 runs) vs 6% overall"
+                "evidence": "0% at this course (12 runs) vs 6% overall"
               },
               "jockeyCourse": {
                 "points": 0,
@@ -45975,7 +46239,7 @@
             "checklist_earned_points": 9.65,
             "stat_rating": 7.11,
             "meta_rating": 13.59,
-            "trainer_trend": null,
+            "trainer_trend": "flat",
             "form_chance": 0.097,
             "form_facts": {
               "runs": 7,
@@ -63746,7 +64010,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "1 of 7 runners placed in the last 14 days"
+                "evidence": "1 of 8 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0.25,
@@ -63758,7 +64022,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "0% at this course (17 runs) vs 4% overall"
+                "evidence": "0% at this course (18 runs) vs 4% overall"
               },
               "jockeyCourse": {
                 "points": 0,
@@ -63771,7 +64035,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "5.6% with this jockey (18 runs) vs 4% overall for this trainer"
+                "evidence": "5.9% with this jockey (17 runs) vs 4% overall for this trainer"
               },
               "jockeyOnDebutant": {
                 "points": 0,
@@ -69961,7 +70225,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "3 of 5 rides placed in the last 14 days"
+                "evidence": "3 of 6 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 0,
@@ -69985,7 +70249,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "14.3% at this course (14 runs) vs 8% overall"
+                "evidence": "13.3% at this course (15 runs) vs 8% overall"
               },
               "jockeyTrainerCombo": {
                 "points": 0,
@@ -73862,7 +74126,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "5 of 12 rides placed in the last 14 days"
+                "evidence": "5 of 14 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 1,
@@ -76583,7 +76847,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "5 of 27 rides placed in the last 14 days"
+                "evidence": "6 of 32 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 1,
@@ -80548,7 +80812,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "5 of 27 rides placed in the last 14 days"
+                "evidence": "6 of 32 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 1,
@@ -84638,7 +84902,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "5 of 6 rides placed in the last 14 days"
+                "evidence": "5 of 7 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 0,
@@ -90236,7 +90500,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "1 of 4 runners placed in the last 14 days"
+                "evidence": "2 of 5 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -95747,7 +96011,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "2 of 9 runners placed in the last 14 days"
+                "evidence": "2 of 10 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -95772,7 +96036,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "6.7% with this jockey (15 runs) vs 6% overall for this trainer"
+                "evidence": "7.1% with this jockey (14 runs) vs 6% overall for this trainer"
               },
               "jockeyOnDebutant": {
                 "points": 0,
@@ -97908,7 +98172,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "3 of 5 rides placed in the last 14 days"
+                "evidence": "3 of 6 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 0,
@@ -97933,7 +98197,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "14.3% at this course (14 runs) vs 8% overall"
+                "evidence": "13.3% at this course (15 runs) vs 8% overall"
               },
               "jockeyTrainerCombo": {
                 "points": 0,
@@ -108128,7 +108392,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "0 of 11 runners placed in the last 14 days"
+                "evidence": "0 of 13 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -114092,7 +114356,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "0 of 11 runners placed in the last 14 days"
+                "evidence": "0 of 13 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -115421,7 +115685,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "1 of 4 runners placed in the last 14 days"
+                "evidence": "2 of 5 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -123528,7 +123792,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "No runners in the last 14 days"
+                "evidence": "0 of 2 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -140487,7 +140751,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "3 of 5 rides placed in the last 14 days"
+                "evidence": "3 of 6 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 0,
@@ -140511,7 +140775,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "14.3% at this course (14 runs) vs 8% overall"
+                "evidence": "13.3% at this course (15 runs) vs 8% overall"
               },
               "jockeyTrainerCombo": {
                 "points": 0,
@@ -142336,7 +142600,7 @@
                   "4 wins",
                   "8 places",
                   "Ran 11 days ago",
-                  "Trainer hot form: 7/16 placed last 14 days"
+                  "Trainer hot form: 9/18 placed last 14 days"
                 ],
                 "metrics": {
                   "averageOR": 53,
@@ -142448,7 +142712,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "7 of 16 runners placed in the last 14 days"
+                "evidence": "9 of 18 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0.25,
@@ -142460,7 +142724,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "15.8% at this course (19 runs) vs 10% overall"
+                "evidence": "11.8% at this course (17 runs) vs 10% overall"
               },
               "jockeyCourse": {
                 "points": 0,
@@ -156674,7 +156938,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "1 of 3 runners placed in the last 14 days"
+                "evidence": "2 of 4 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -168946,7 +169210,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "0 of 11 runners placed in the last 14 days"
+                "evidence": "0 of 13 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -170660,7 +170924,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "0 of 2 rides placed in the last 14 days"
+                "evidence": "1 of 4 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 1,
@@ -171651,7 +171915,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "2 of 9 runners placed in the last 14 days"
+                "evidence": "2 of 10 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -172343,7 +172607,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "1 of 3 runners placed in the last 14 days"
+                "evidence": "2 of 4 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0.25,
@@ -179477,7 +179741,7 @@
                 }
               }
             },
-            "checklist_rating": 80,
+            "checklist_rating": 85.7,
             "checklist_breakdown": {
               "class": {
                 "points": 3,
@@ -179540,10 +179804,10 @@
                 "evidence": "1st, 30/11/2026, Darragh O'Sullivan"
               },
               "jockeyForm": {
-                "points": 0,
+                "points": 1,
                 "max": 1,
-                "answer": "No",
-                "evidence": "2 of 8 rides placed in the last 14 days"
+                "answer": "Yes",
+                "evidence": "3 of 9 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 1,
@@ -179620,8 +179884,8 @@
               "weightAdvantage": -0.5,
               "combined": 2.5
             },
-            "checklist_points": "14/17.5",
-            "checklist_earned_points": 14,
+            "checklist_points": "15/17.5",
+            "checklist_earned_points": 15,
             "stat_rating": 19.52,
             "meta_rating": 25.56,
             "trainer_trend": "flat",
@@ -182068,7 +182332,7 @@
                   "2 wins",
                   "7 places",
                   "Ran 12 days ago",
-                  "Trainer hot form: 7/16 placed last 14 days"
+                  "Trainer hot form: 9/18 placed last 14 days"
                 ],
                 "metrics": {
                   "averageOR": 69,
@@ -182182,7 +182446,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "7 of 16 runners placed in the last 14 days"
+                "evidence": "9 of 18 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -183201,7 +183465,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "2 of 9 runners placed in the last 14 days"
+                "evidence": "2 of 10 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -205484,7 +205748,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "1 of 5 rides placed in the last 14 days"
+                "evidence": "1 of 6 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 0,
@@ -210166,7 +210430,7 @@
                   "1 win",
                   "3 places",
                   "Ran 101 days ago",
-                  "Trainer hot form: 4/6 placed last 14 days"
+                  "Trainer hot form: 6/8 placed last 14 days"
                 ],
                 "metrics": {
                   "averageOR": 76,
@@ -210278,7 +210542,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "4 of 6 runners placed in the last 14 days"
+                "evidence": "6 of 8 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -213747,7 +214011,8 @@
                 "points": 0,
                 "max": 0,
                 "answer": "N/A",
-                "evidence": null
+                "evidence": null,
+                "note": "Fewer than 10 runs at this course on record"
               },
               "jockeyCourse": {
                 "points": 0,
@@ -213760,7 +214025,8 @@
                 "points": 0,
                 "max": 0,
                 "answer": "N/A",
-                "evidence": null
+                "evidence": null,
+                "note": "Fewer than 10 runs recorded for this trainer-jockey pairing"
               },
               "jockeyOnDebutant": {
                 "points": 0,
@@ -219642,7 +219908,7 @@
                 "confidence": "Low",
                 "reasons": [
                   "Ran 64 days ago",
-                  "Trainer hot form: 3/6 placed last 14 days"
+                  "Trainer hot form: 3/7 placed last 14 days"
                 ],
                 "metrics": {
                   "averageOR": 0,
@@ -219755,7 +220021,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "3 of 6 runners placed in the last 14 days"
+                "evidence": "3 of 7 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -220924,7 +221190,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "0 of 1 rides placed in the last 14 days"
+                "evidence": "1 of 2 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 0,
@@ -221313,7 +221579,7 @@
                   "2 places",
                   "Average finish 1.7",
                   "Ran 36 days ago",
-                  "Trainer hot form: 3/6 placed last 14 days"
+                  "Trainer hot form: 3/7 placed last 14 days"
                 ],
                 "metrics": {
                   "averageOR": 75,
@@ -221429,7 +221695,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Yes",
-                "evidence": "3 of 6 runners placed in the last 14 days"
+                "evidence": "3 of 7 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -224275,7 +224541,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "1 of 11 rides placed in the last 14 days"
+                "evidence": "1 of 15 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 1,
@@ -225319,7 +225585,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "0 of 1 rides placed in the last 14 days"
+                "evidence": "1 of 2 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 0,
@@ -230972,7 +231238,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "2 of 11 rides placed in the last 14 days"
+                "evidence": "2 of 12 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 1,
@@ -230997,7 +231263,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "0% at this course (14 runs) vs 4% overall"
+                "evidence": "0% at this course (14 runs) vs 2% overall"
               },
               "jockeyTrainerCombo": {
                 "points": 0,
@@ -242199,7 +242465,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "1 of 6 rides placed in the last 14 days"
+                "evidence": "2 of 8 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 1,
@@ -252594,7 +252860,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "1 of 2 runners placed in the last 14 days"
+                "evidence": "2 of 3 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -252671,7 +252937,7 @@
             "checklist_earned_points": 5,
             "stat_rating": 7.72,
             "meta_rating": 9.22,
-            "trainer_trend": null,
+            "trainer_trend": "cold",
             "form_chance": 0.072,
             "form_facts": {
               "runs": 11,
@@ -255412,7 +255678,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "1 of 5 rides placed in the last 14 days"
+                "evidence": "1 of 7 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 0,
@@ -258512,7 +258778,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "0 of 2 runners placed in the last 14 days"
+                "evidence": "1 of 3 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -258589,7 +258855,7 @@
             "checklist_earned_points": 1,
             "stat_rating": 7.15,
             "meta_rating": 4.14,
-            "trainer_trend": null,
+            "trainer_trend": "flat",
             "form_chance": 0.034,
             "form_facts": {
               "runs": 1,
@@ -278143,7 +278409,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "1 of 5 rides placed in the last 14 days"
+                "evidence": "1 of 7 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 0,
@@ -283957,7 +284223,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "1 of 8 rides placed in the last 14 days"
+                "evidence": "1 of 10 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 0,
@@ -285298,7 +285564,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "No rides in the last 14 days"
+                "evidence": "0 of 1 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 0,
@@ -286199,7 +286465,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "0 of 1 rides placed in the last 14 days"
+                "evidence": "0 of 2 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 0,
@@ -286779,7 +287045,7 @@
                 }
               }
             },
-            "checklist_rating": 52.8,
+            "checklist_rating": 60.4,
             "checklist_breakdown": {
               "class": {
                 "points": 0,
@@ -286843,10 +287109,10 @@
                 "evidence": "1st, 09/11/2026, Josh Williamson"
               },
               "jockeyForm": {
-                "points": 0,
+                "points": 1,
                 "max": 1,
-                "answer": "No",
-                "evidence": "2 of 14 rides placed in the last 14 days"
+                "answer": "Yes",
+                "evidence": "3 of 16 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 1,
@@ -286924,8 +287190,8 @@
               "weightAdvantage": 1,
               "combined": -7
             },
-            "checklist_points": "7/13.25",
-            "checklist_earned_points": 7,
+            "checklist_points": "8/13.25",
+            "checklist_earned_points": 8,
             "stat_rating": 8.32,
             "meta_rating": 26,
             "trainer_trend": "flat",
@@ -292497,7 +292763,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "1 of 5 rides placed in the last 14 days"
+                "evidence": "1 of 7 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 1,
@@ -293416,7 +293682,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "0 of 1 runners placed in the last 14 days"
+                "evidence": "1 of 3 runners placed in the last 14 days"
               },
               "weightChange": {
                 "points": 0,
@@ -293493,7 +293759,7 @@
             "checklist_earned_points": 2,
             "stat_rating": 9.52,
             "meta_rating": 11.11,
-            "trainer_trend": null,
+            "trainer_trend": "hot",
             "form_chance": 0.046,
             "form_facts": {
               "runs": 15,
@@ -296890,7 +297156,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "No",
-                "evidence": "0 of 2 rides placed in the last 14 days"
+                "evidence": "1 of 4 rides placed in the last 14 days"
               },
               "trainer": {
                 "points": 1,
