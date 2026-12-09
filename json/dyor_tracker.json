@@ -22541,25 +22541,52 @@
       "fav": {
         "horse": "GUILDMASTER",
         "price": "7/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-09T19:20:56.936Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "2/1",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2026-12-09|Kempton|20:00",
+      "date": "2026-12-09",
+      "course": "Kempton",
+      "time": "20:00",
+      "horse": "TWIRLER",
+      "price": "22/1",
+      "runners": 11,
+      "liveHorse": "GO ON MY SON",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "GO ON MY SON",
+        "price": "11/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-09T19:50:53.858Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 820,
+    "recorded": 821,
     "pick": {
-      "settled": 812,
+      "settled": 813,
       "won": 169,
-      "pl": -108.04,
-      "roi": -13.3
+      "pl": -109.04,
+      "roi": -13.4
     },
     "favourite": {
-      "settled": 809,
+      "settled": 810,
       "won": 273,
-      "pl": -52.94,
-      "roi": -6.5
+      "pl": -53.94,
+      "roi": -6.7
     },
     "agree": {
       "settled": 237,
@@ -22568,10 +22595,10 @@
       "roi": 1.8
     },
     "disagree": {
-      "settled": 575,
+      "settled": 576,
       "won": 74,
-      "pl": -112.25,
-      "roi": -19.5
+      "pl": -113.25,
+      "roi": -19.7
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
