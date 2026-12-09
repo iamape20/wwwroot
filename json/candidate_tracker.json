@@ -10780,7 +10780,11 @@
       "rating": 74.7,
       "runners": 8,
       "recordedAt": "2026-12-09T14:51:20.729Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "6/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-09|Hexham|15:06",
@@ -10792,15 +10796,19 @@
       "rating": 76.2,
       "runners": 10,
       "recordedAt": "2026-12-09T14:51:20.773Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "1/1",
+      "pl": -1,
+      "settledAt": "lost"
     }
   ],
   "stats": {
     "recorded": 656,
-    "settled": 648,
+    "settled": 650,
     "won": 312,
-    "pl": -44.22,
-    "roi": -6.8
+    "pl": -46.22,
+    "roi": -7.1
   },
   "lastBackfill": 1796823681470
 }
