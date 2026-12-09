@@ -21832,10 +21832,18 @@
       "fav": {
         "horse": "NOTABLE CHARM",
         "price": "11/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-09T13:11:29.974Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/8",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-09|Hexham|13:31",
@@ -21874,27 +21882,46 @@
       },
       "recordedAt": "2026-12-09T13:31:34.915Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-09|Lingfield|13:54",
+      "date": "2026-12-09",
+      "course": "Lingfield",
+      "time": "13:54",
+      "horse": "TWO AND TWO",
+      "price": "11/2",
+      "runners": 12,
+      "liveHorse": "BARRY THE WORM",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "BARRY THE WORM",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-09T13:41:24.357Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 795,
+    "recorded": 796,
     "pick": {
-      "settled": 789,
+      "settled": 790,
       "won": 169,
-      "pl": -85.04,
-      "roi": -10.8
+      "pl": -86.04,
+      "roi": -10.9
     },
     "favourite": {
-      "settled": 788,
+      "settled": 789,
       "won": 273,
-      "pl": -31.94,
-      "roi": -4.1
+      "pl": -32.94,
+      "roi": -4.2
     },
     "agree": {
-      "settled": 230,
+      "settled": 231,
       "won": 95,
-      "pl": 11.22,
-      "roi": 4.9
+      "pl": 10.22,
+      "roi": 4.4
     },
     "disagree": {
       "settled": 559,
