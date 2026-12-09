@@ -21965,10 +21965,14 @@
       "fav": {
         "horse": "NOBODY TOLD ME",
         "price": "3/10",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "30/100"
       },
       "recordedAt": "2026-12-09T14:02:14.713Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "30/100"
     },
     {
       "id": "2026-12-09|Lingfield|14:24",
@@ -22007,10 +22011,29 @@
       },
       "recordedAt": "2026-12-09T14:21:16.418Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-09|Leicester|14:45",
+      "date": "2026-12-09",
+      "course": "Leicester",
+      "time": "14:45",
+      "horse": "GETAROSE",
+      "price": "2/1",
+      "runners": 6,
+      "liveHorse": "LADY BOUJEE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "LADY BOUJEE",
+        "price": "5/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-09T14:31:22.313Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 800,
+    "recorded": 801,
     "pick": {
       "settled": 794,
       "won": 169,
