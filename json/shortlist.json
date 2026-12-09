@@ -1,8 +1,21 @@
 {
   "date": "2026-12-09",
-  "builtAt": "2026-12-09T02:31:42.169Z",
+  "builtAt": "2026-12-09T09:00:14.557Z",
   "strong": [],
   "moderate": [
+    {
+      "horse": "SUNDAY SLEW",
+      "course": "Lingfield",
+      "time": "11:54",
+      "rating": "68.6",
+      "margin": "13.2",
+      "marginValue": 13.199999999999996,
+      "confidence": 54,
+      "meetingId": "123026",
+      "raceIndex": 0,
+      "pickLead": 13.199999999999996,
+      "topRatedName": "CATCH CANARY"
+    },
     {
       "horse": "TEESHAN",
       "course": "Leicester",
@@ -15,51 +28,8 @@
       "raceIndex": 1,
       "pickLead": 11.400000000000006,
       "topRatedName": "MILORD D'ANJOU"
-    },
-    {
-      "horse": "MISS CASHMAN HOOKE",
-      "course": "Dundalk",
-      "time": "16:45",
-      "rating": "62.5",
-      "margin": "11.5",
-      "marginValue": 11.5,
-      "confidence": 67,
-      "meetingId": "123023",
-      "raceIndex": 3,
-      "pickLead": 11.5,
-      "topRatedName": "LEGAL BINDING"
     }
   ],
-  "dailyDouble": [
-    {
-      "horse": "TEESHAN",
-      "course": "Leicester",
-      "time": "13:12",
-      "rating": "67.9",
-      "margin": "11.4",
-      "marginValue": 11.4,
-      "confidence": 77,
-      "meetingId": "123025",
-      "raceIndex": 1,
-      "tier": "Moderate",
-      "pickLead": 11.400000000000006,
-      "topRatedName": "MILORD D'ANJOU",
-      "nap": true
-    },
-    {
-      "horse": "MISS CASHMAN HOOKE",
-      "course": "Dundalk",
-      "time": "16:45",
-      "rating": "62.5",
-      "margin": "11.5",
-      "marginValue": 11.5,
-      "confidence": 67,
-      "meetingId": "123023",
-      "raceIndex": 3,
-      "pickLead": 11.5,
-      "topRatedName": "LEGAL BINDING",
-      "tier": "Moderate"
-    }
-  ],
-  "pickMode": "double"
+  "dailyDouble": [],
+  "pickMode": "none"
 }
