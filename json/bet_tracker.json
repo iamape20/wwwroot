@@ -5942,8 +5942,9 @@
       "stake": 0,
       "result": "won",
       "isp": "4/7",
-      "bsp": null,
-      "pl": null
+      "bsp": 1.56,
+      "pl": 0,
+      "settledAt": "betfair_sp"
     },
     {
       "id": "2026-12-08|Punchestown|13:00",
@@ -5971,5 +5972,5 @@
   },
   "pausedAt": null,
   "restartNote": "Restarted 2026-10-02 13:51 UTC after the odds fix: every price, favourite and the 1.5x price-gap rule had been using Sporting Life's morning betting forecast, not live bookmaker prices (4 of 13 bets were not the real favourite). Previous test archived: json/bet_tracker_archive/bet_tracker_until_+process.argv[1]+.json",
-  "lastBackfill": 1796764849859
+  "lastBackfill": 1796799691269
 }
