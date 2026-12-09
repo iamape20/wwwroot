@@ -1,35 +1,65 @@
 {
-  "date": "2026-12-08",
-  "builtAt": "2026-12-08T09:00:07.647Z",
+  "date": "2026-12-09",
+  "builtAt": "2026-12-09T02:31:42.169Z",
   "strong": [],
   "moderate": [
     {
-      "horse": "GENEROUS RISK",
-      "course": "Punchestown",
-      "time": "11:30",
-      "rating": "78.4",
-      "margin": "14.3",
-      "marginValue": 14.300000000000011,
-      "confidence": 86,
-      "meetingId": "123024",
-      "raceIndex": 0,
-      "pickLead": 14.300000000000011,
-      "topRatedName": "BEGORRA MAN"
+      "horse": "TEESHAN",
+      "course": "Leicester",
+      "time": "13:12",
+      "rating": "67.9",
+      "margin": "11.4",
+      "marginValue": 11.400000000000006,
+      "confidence": 77,
+      "meetingId": "123025",
+      "raceIndex": 1,
+      "pickLead": 11.400000000000006,
+      "topRatedName": "MILORD D'ANJOU"
     },
     {
-      "horse": "LULTIMATOM",
-      "course": "Punchestown",
-      "time": "13:00",
-      "rating": "79.0",
-      "margin": "17.5",
-      "marginValue": 17.5,
-      "confidence": 74,
-      "meetingId": "123024",
+      "horse": "MISS CASHMAN HOOKE",
+      "course": "Dundalk",
+      "time": "16:45",
+      "rating": "62.5",
+      "margin": "11.5",
+      "marginValue": 11.5,
+      "confidence": 67,
+      "meetingId": "123023",
       "raceIndex": 3,
-      "pickLead": 17.5,
-      "topRatedName": "PORTHILL"
+      "pickLead": 11.5,
+      "topRatedName": "LEGAL BINDING"
     }
   ],
-  "dailyDouble": [],
-  "pickMode": "none"
+  "dailyDouble": [
+    {
+      "horse": "TEESHAN",
+      "course": "Leicester",
+      "time": "13:12",
+      "rating": "67.9",
+      "margin": "11.4",
+      "marginValue": 11.4,
+      "confidence": 77,
+      "meetingId": "123025",
+      "raceIndex": 1,
+      "tier": "Moderate",
+      "pickLead": 11.400000000000006,
+      "topRatedName": "MILORD D'ANJOU",
+      "nap": true
+    },
+    {
+      "horse": "MISS CASHMAN HOOKE",
+      "course": "Dundalk",
+      "time": "16:45",
+      "rating": "62.5",
+      "margin": "11.5",
+      "marginValue": 11.5,
+      "confidence": 67,
+      "meetingId": "123023",
+      "raceIndex": 3,
+      "pickLead": 11.5,
+      "topRatedName": "LEGAL BINDING",
+      "tier": "Moderate"
+    }
+  ],
+  "pickMode": "double"
 }
