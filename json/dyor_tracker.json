@@ -22283,10 +22283,14 @@
       "fav": {
         "horse": "MISS CASHMAN HOOKE",
         "price": "13/8",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "13/8"
       },
       "recordedAt": "2026-12-09T16:31:54.946Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "13/8"
     },
     {
       "id": "2026-12-09|Kempton|17:00",
@@ -22306,10 +22310,29 @@
       },
       "recordedAt": "2026-12-09T16:51:11.567Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-09|Dundalk|17:15",
+      "date": "2026-12-09",
+      "course": "Dundalk",
+      "time": "17:15",
+      "horse": "NAUTIC STAR",
+      "price": "11/4",
+      "runners": 14,
+      "liveHorse": "STOOKED",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "STOOKED",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-09T17:01:01.818Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 811,
+    "recorded": 812,
     "pick": {
       "settled": 804,
       "won": 169,
