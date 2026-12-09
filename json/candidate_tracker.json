@@ -10704,7 +10704,11 @@
       "rating": 78.5,
       "runners": 14,
       "recordedAt": "2026-12-09T12:41:30.663Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "6/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-09|Leicester|13:12",
@@ -10717,14 +10721,26 @@
       "runners": 6,
       "recordedAt": "2026-12-09T13:01:24.203Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-09|Lingfield|13:24",
+      "date": "2026-12-09",
+      "course": "Lingfield",
+      "time": "13:24",
+      "horse": "NOTABLE CHARM",
+      "price": "11/8",
+      "rating": 79.2,
+      "runners": 7,
+      "recordedAt": "2026-12-09T13:11:29.017Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 651,
-    "settled": 645,
+    "recorded": 652,
+    "settled": 646,
     "won": 312,
-    "pl": -41.22,
-    "roi": -6.4
+    "pl": -42.22,
+    "roi": -6.5
   },
   "lastBackfill": 1796799698256
 }
