@@ -21809,10 +21809,14 @@
       "fav": {
         "horse": "TEESHAN",
         "price": "4/11",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "1/4"
       },
       "recordedAt": "2026-12-09T13:01:25.429Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "1/4"
     },
     {
       "id": "2026-12-09|Lingfield|13:24",
@@ -21851,10 +21855,29 @@
       },
       "recordedAt": "2026-12-09T13:21:32.461Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-09|Leicester|13:42",
+      "date": "2026-12-09",
+      "course": "Leicester",
+      "time": "13:42",
+      "horse": "FORTIS ET LIBER",
+      "price": "9/4",
+      "runners": 7,
+      "liveHorse": "TARANIS DUBH",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "TARANIS DUBH",
+        "price": "10/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-09T13:31:34.915Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 794,
+    "recorded": 795,
     "pick": {
       "settled": 789,
       "won": 169,
