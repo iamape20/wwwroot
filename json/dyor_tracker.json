@@ -22464,10 +22464,18 @@
       "fav": {
         "horse": "SEA FORTRESS",
         "price": "6/5",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "1/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-09T18:21:02.933Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "1/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-09|Dundalk|18:45",
@@ -22487,27 +22495,46 @@
       },
       "recordedAt": "2026-12-09T18:30:54.635Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-09|Kempton|19:00",
+      "date": "2026-12-09",
+      "course": "Kempton",
+      "time": "19:00",
+      "horse": "THE LOST KING",
+      "price": "2/1",
+      "runners": 8,
+      "liveHorse": "TIME TO TURN",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "TIME TO TURN",
+        "price": "4/6",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-09T18:50:54.305Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 818,
+    "recorded": 819,
     "pick": {
-      "settled": 810,
+      "settled": 811,
       "won": 169,
-      "pl": -106.04,
-      "roi": -13.1
+      "pl": -107.04,
+      "roi": -13.2
     },
     "favourite": {
-      "settled": 807,
+      "settled": 808,
       "won": 273,
-      "pl": -50.94,
-      "roi": -6.3
+      "pl": -51.94,
+      "roi": -6.4
     },
     "agree": {
-      "settled": 236,
+      "settled": 237,
       "won": 95,
-      "pl": 5.22,
-      "roi": 2.2
+      "pl": 4.22,
+      "roi": 1.8
     },
     "disagree": {
       "settled": 574,
