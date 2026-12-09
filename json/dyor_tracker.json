@@ -21624,10 +21624,18 @@
       "fav": {
         "horse": "SUNDAY SLEW",
         "price": "11/10",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/6",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-09T11:42:07.028Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "14/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-09|Hexham|12:01",
@@ -21647,21 +21655,40 @@
       },
       "recordedAt": "2026-12-09T11:51:37.708Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-09|Lingfield|12:24",
+      "date": "2026-12-09",
+      "course": "Lingfield",
+      "time": "12:24",
+      "horse": "PERSIAN COAST",
+      "price": "7/2",
+      "runners": 10,
+      "liveHorse": "THE HONEY THIEF",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "THE HONEY THIEF",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-09T12:11:26.021Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 786,
+    "recorded": 787,
     "pick": {
-      "settled": 783,
+      "settled": 784,
       "won": 169,
-      "pl": -79.04,
-      "roi": -10.1
+      "pl": -80.04,
+      "roi": -10.2
     },
     "favourite": {
-      "settled": 782,
+      "settled": 783,
       "won": 273,
-      "pl": -25.94,
-      "roi": -3.3
+      "pl": -26.94,
+      "roi": -3.4
     },
     "agree": {
       "settled": 230,
@@ -21670,10 +21697,10 @@
       "roi": 4.9
     },
     "disagree": {
-      "settled": 553,
+      "settled": 554,
       "won": 74,
-      "pl": -90.25,
-      "roi": -16.3
+      "pl": -91.25,
+      "roi": -16.5
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
