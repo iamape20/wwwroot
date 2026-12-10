@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T18:10:47.024Z",
+  "generatedAt": "2026-12-10T18:20:41.980Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-10",
       "course": "Chelmsford City",
       "off": "18:00",
-      "horse": "VALLEJO"
-    }
-  ],
-  "recent": [
+      "horse": "VALLEJO",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-12-10",
       "course": "Chelmsford City",
@@ -174,21 +179,10 @@
       "bsp": null,
       "pl": 0,
       "settledAt": "lost"
-    },
-    {
-      "date": "2026-12-07",
-      "course": "Lingfield",
-      "off": "12:37",
-      "horse": "JAHAMI",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 2.02,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-10T18:10:46.906Z",
+    "updatedAt": "2026-12-10T18:20:41.822Z",
     "claude": {
       "races": 38,
       "won": 7,

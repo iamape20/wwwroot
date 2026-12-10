@@ -23245,31 +23245,58 @@
       "fav": {
         "horse": "VALLEJO",
         "price": "1/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "2/5",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-10T17:50:45.978Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "2/5",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2026-12-10|Chelmsford City|18:30",
+      "date": "2026-12-10",
+      "course": "Chelmsford City",
+      "time": "18:30",
+      "horse": "QUEENS BANDIT",
+      "price": "5/2",
+      "runners": 11,
+      "liveHorse": "QUEENS BANDIT",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "QUEENS BANDIT",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-10T18:20:45.308Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 846,
+    "recorded": 847,
     "pick": {
-      "settled": 834,
+      "settled": 835,
       "won": 175,
-      "pl": -108.5,
-      "roi": -13
+      "pl": -109.5,
+      "roi": -13.1
     },
     "favourite": {
-      "settled": 833,
+      "settled": 834,
       "won": 281,
-      "pl": -47.78,
-      "roi": -5.7
+      "pl": -48.78,
+      "roi": -5.8
     },
     "agree": {
-      "settled": 245,
+      "settled": 246,
       "won": 98,
-      "pl": 2.02,
-      "roi": 0.8
+      "pl": 1.02,
+      "roi": 0.4
     },
     "disagree": {
       "settled": 589,
