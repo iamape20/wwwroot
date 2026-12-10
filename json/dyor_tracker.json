@@ -23218,31 +23218,58 @@
       "fav": {
         "horse": "ALFEY MOON",
         "price": "8/11",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/5",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-10T17:20:52.993Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/5",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2026-12-10|Chelmsford City|18:00",
+      "date": "2026-12-10",
+      "course": "Chelmsford City",
+      "time": "18:00",
+      "horse": "VALLEJO",
+      "price": "1/2",
+      "runners": 6,
+      "liveHorse": "VALLEJO",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "VALLEJO",
+        "price": "1/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-10T17:50:45.978Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 845,
+    "recorded": 846,
     "pick": {
-      "settled": 833,
+      "settled": 834,
       "won": 175,
-      "pl": -107.5,
-      "roi": -12.9
+      "pl": -108.5,
+      "roi": -13
     },
     "favourite": {
-      "settled": 832,
+      "settled": 833,
       "won": 281,
-      "pl": -46.78,
-      "roi": -5.6
+      "pl": -47.78,
+      "roi": -5.7
     },
     "agree": {
-      "settled": 244,
+      "settled": 245,
       "won": 98,
-      "pl": 3.02,
-      "roi": 1.2
+      "pl": 2.02,
+      "roi": 0.8
     },
     "disagree": {
       "settled": 589,
