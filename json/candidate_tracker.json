@@ -10953,7 +10953,11 @@
       "rating": 76.2,
       "runners": 11,
       "recordedAt": "2026-12-10T13:01:40.347Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "6/5",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-10|Taunton|13:35",
@@ -10966,14 +10970,26 @@
       "runners": 8,
       "recordedAt": "2026-12-10T13:21:10.605Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-10|Newcastle|13:45",
+      "date": "2026-12-10",
+      "course": "Newcastle",
+      "time": "13:45",
+      "horse": "CARLENRIG",
+      "price": "4/11",
+      "rating": 90.5,
+      "runners": 4,
+      "recordedAt": "2026-12-10T13:31:08.662Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 667,
-    "settled": 656,
+    "recorded": 668,
+    "settled": 657,
     "won": 315,
-    "pl": -46.1,
-    "roi": -7
+    "pl": -47.1,
+    "roi": -7.2
   },
   "lastBackfill": 1796905919712
 }
