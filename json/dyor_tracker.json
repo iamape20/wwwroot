@@ -23324,31 +23324,58 @@
       "fav": {
         "horse": "BIG MONEY",
         "price": "13/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "2/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-10T19:20:44.221Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "2/1",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2026-12-10|Chelmsford City|20:00",
+      "date": "2026-12-10",
+      "course": "Chelmsford City",
+      "time": "20:00",
+      "horse": "ASUKA",
+      "price": "2/1",
+      "runners": 7,
+      "liveHorse": "ASUKA",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "ASUKA",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-10T19:50:42.789Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 849,
+    "recorded": 850,
     "pick": {
-      "settled": 837,
+      "settled": 838,
       "won": 175,
-      "pl": -111.5,
-      "roi": -13.3
+      "pl": -112.5,
+      "roi": -13.4
     },
     "favourite": {
-      "settled": 835,
+      "settled": 836,
       "won": 281,
-      "pl": -49.78,
-      "roi": -6
+      "pl": -50.78,
+      "roi": -6.1
     },
     "agree": {
-      "settled": 247,
+      "settled": 248,
       "won": 98,
-      "pl": 0.02,
-      "roi": 0
+      "pl": -0.98,
+      "roi": -0.4
     },
     "disagree": {
       "settled": 590,
