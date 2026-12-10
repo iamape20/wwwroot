@@ -22710,10 +22710,14 @@
       "fav": {
         "horse": "HERA D'INOR",
         "price": "8/11",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "2/5"
       },
       "recordedAt": "2026-12-10T12:21:51.650Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "2/5"
     },
     {
       "id": "2026-12-10|Newcastle|12:45",
@@ -22752,10 +22756,29 @@
       },
       "recordedAt": "2026-12-10T12:44:18.360Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-10|Taunton|13:05",
+      "date": "2026-12-10",
+      "course": "Taunton",
+      "time": "13:05",
+      "horse": "GREAT DANCE",
+      "price": "2/11",
+      "runners": 7,
+      "liveHorse": "GREAT DANCE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "GREAT DANCE",
+        "price": "2/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-10T12:51:31.540Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 827,
+    "recorded": 828,
     "pick": {
       "settled": 821,
       "won": 175,
