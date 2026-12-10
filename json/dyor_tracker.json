@@ -22935,10 +22935,16 @@
       "fav": {
         "horse": "LIGHTNING FLASH",
         "price": "9/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-10T13:51:26.023Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "10/3"
     },
     {
       "id": "2026-12-10|Newcastle|14:15",
@@ -22977,10 +22983,29 @@
       },
       "recordedAt": "2026-12-10T14:11:30.664Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-10|Taunton|14:35",
+      "date": "2026-12-10",
+      "course": "Taunton",
+      "time": "14:35",
+      "horse": "BLACK DAKOTA",
+      "price": "9/4",
+      "runners": 10,
+      "liveHorse": "BLACK DAKOTA",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "BLACK DAKOTA",
+        "price": "9/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-10T14:21:30.147Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 836,
+    "recorded": 837,
     "pick": {
       "settled": 826,
       "won": 175,
@@ -22988,10 +23013,10 @@
       "roi": -12.2
     },
     "favourite": {
-      "settled": 824,
+      "settled": 825,
       "won": 281,
-      "pl": -38.78,
-      "roi": -4.7
+      "pl": -39.78,
+      "roi": -4.8
     },
     "agree": {
       "settled": 242,
