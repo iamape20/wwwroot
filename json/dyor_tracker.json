@@ -22733,10 +22733,18 @@
       "fav": {
         "horse": "TRAVIS WHEATLEY",
         "price": "7/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "2/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-10T12:32:02.670Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "2/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-10|Warwick|12:55",
@@ -22775,27 +22783,46 @@
       },
       "recordedAt": "2026-12-10T12:51:31.540Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-10|Newcastle|13:15",
+      "date": "2026-12-10",
+      "course": "Newcastle",
+      "time": "13:15",
+      "horse": "CHISUM",
+      "price": "10/11",
+      "runners": 11,
+      "liveHorse": "CHISUM",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "CHISUM",
+        "price": "10/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-10T13:01:42.312Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 828,
+    "recorded": 829,
     "pick": {
-      "settled": 821,
+      "settled": 822,
       "won": 175,
-      "pl": -95.5,
-      "roi": -11.6
+      "pl": -96.5,
+      "roi": -11.7
     },
     "favourite": {
-      "settled": 820,
+      "settled": 821,
       "won": 281,
-      "pl": -34.78,
-      "roi": -4.2
+      "pl": -35.78,
+      "roi": -4.4
     },
     "agree": {
-      "settled": 240,
+      "settled": 241,
       "won": 98,
-      "pl": 7.02,
-      "roi": 2.9
+      "pl": 6.02,
+      "roi": 2.5
     },
     "disagree": {
       "settled": 581,
