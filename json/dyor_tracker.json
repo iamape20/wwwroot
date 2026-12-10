@@ -22664,10 +22664,14 @@
       "fav": {
         "horse": "MILLSTATT ABBEY",
         "price": "8/11",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "4/6"
       },
       "recordedAt": "2026-12-10T11:41:52.458Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "4/6"
     },
     {
       "id": "2026-12-10|Warwick|12:25",
@@ -22687,10 +22691,29 @@
       },
       "recordedAt": "2026-12-10T12:11:50.809Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-10|Taunton|12:35",
+      "date": "2026-12-10",
+      "course": "Taunton",
+      "time": "12:35",
+      "horse": "HERA D'INOR",
+      "price": "8/11",
+      "runners": 4,
+      "liveHorse": "HERA D'INOR",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "HERA D'INOR",
+        "price": "8/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-10T12:21:51.650Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 824,
+    "recorded": 825,
     "pick": {
       "settled": 821,
       "won": 175,
