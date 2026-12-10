@@ -22960,10 +22960,16 @@
       "fav": {
         "horse": "EVALUATION",
         "price": "5/6",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "1/1"
       },
       "recordedAt": "2026-12-10T14:01:43.542Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-10|Warwick|14:25",
@@ -22979,10 +22985,16 @@
       "fav": {
         "horse": "LEO WOOD",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/2",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-10T14:11:30.664Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "9/2"
     },
     {
       "id": "2026-12-10|Taunton|14:35",
@@ -23021,21 +23033,40 @@
       },
       "recordedAt": "2026-12-10T14:31:31.960Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-10|Warwick|14:55",
+      "date": "2026-12-10",
+      "course": "Warwick",
+      "time": "14:55",
+      "horse": "JONGLEUR D'ETOILES",
+      "price": "16/1",
+      "runners": 14,
+      "liveHorse": "ONEHUNDREDNEIGHTY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "ONEHUNDREDNEIGHTY",
+        "price": "9/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-10T14:40:56.068Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 838,
+    "recorded": 839,
     "pick": {
-      "settled": 826,
+      "settled": 827,
       "won": 175,
-      "pl": -100.5,
-      "roi": -12.2
+      "pl": -101.5,
+      "roi": -12.3
     },
     "favourite": {
-      "settled": 825,
+      "settled": 826,
       "won": 281,
-      "pl": -39.78,
-      "roi": -4.8
+      "pl": -40.78,
+      "roi": -4.9
     },
     "agree": {
       "settled": 242,
@@ -23044,10 +23075,10 @@
       "roi": 2.1
     },
     "disagree": {
-      "settled": 584,
+      "settled": 585,
       "won": 77,
-      "pl": -105.52,
-      "roi": -18.1
+      "pl": -106.52,
+      "roi": -18.2
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
