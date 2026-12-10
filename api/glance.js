@@ -19,6 +19,21 @@ function decimal(v) {
 // ---------------------------------------------------------------------------
 function safeLoad(name) { try { return json.load(name); } catch { return null; } }
 
+// "Recent finishes" dots, latest first, from the raw form string. The form
+// engine's positions list skips falls/pull-ups (F, P, U...), so CARLENRIG
+// "1/21F-2" showed 2-1-2-1 with no sign of its fall (2026-12-10). Non-finishes
+// are kept here as their letter; '0' (10th or worse) as 10, as the engine does.
+function finishes(formsummary, fallback) {
+    const s = String(formsummary || "").replace(/[-/]/g, "").toUpperCase();
+    if (!s) return fallback || [];
+    const out = [];
+    for (const ch of s) {
+        if (/[0-9]/.test(ch)) out.push(ch === "0" ? 10 : Number(ch));
+        else if (/[A-Z]/.test(ch)) out.push(ch);
+    }
+    return out.reverse();
+}
+
 const LABELS = {
     recentForm: "Last run", jockey: "Jockey", trainer: "Stable form", marketMove: "Market", classChange: "Class",
     tripChange: "Trip", speed: "Speed", draw: "Draw", fitness: "Fitness", jockeyForm: "Jockey form",
@@ -68,7 +83,7 @@ function guideEntry(ratings, meetingName, time, horse, label, tier, tierReason) 
         course: meetingName, time, horse: u.name, odds: u.current_odds || null,
         rating: u.power_rating, fieldSize: active.length,
         raceTitle: race.display_title || null, distance: race.distance || null, going: meeting.going || null,
-        trainer: u.trainer, jockey: u.jockey, form: u.formsummary || f.raw || null, positions: f.positions || [],
+        trainer: u.trainer, jockey: u.jockey, form: u.formsummary || f.raw || null, positions: finishes(u.formsummary || f.raw, f.positions),
         daysSinceRun: u.days_since_run, checklist: u.checklist_points || null,
         breakdown: u.rating_breakdown ? Object.entries(u.rating_breakdown).map(([k, v]) => ({ part: k, score: v.score, weight: v.weight })) : [],
         reasons: reasons.slice(0, 5), risks: risks.slice(0, 4)

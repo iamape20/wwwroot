@@ -100,7 +100,7 @@ summary { cursor: pointer; color: var(--muted); font-size: .82rem; }
     var UK = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", hour: "2-digit", minute: "2-digit" });
     function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
     function ukTime(date, hhmm) { return UK.format(new Date(date + "T" + hhmm + ":00Z")); }
-    function dot(p) { return "<span class='" + (p === 1 ? "w" : p <= 3 ? "p" : "") + "' title='Finished " + p + "'>" + p + "</span>"; }
+    function dot(p) { if (typeof p === "string") return "<span title='Did not finish (" + esc(p) + ")'>" + esc(p) + "</span>"; return "<span class='" + (p === 1 ? "w" : p <= 3 ? "p" : "") + "' title='Finished " + p + "'>" + p + "</span>"; }
     var NAMES = { form: "Form", context: "Context", market: "Market", verdict: "Verdict", stars: "Timeform stars" };
     fetch("data/glance-guide.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) {
         var msg = document.getElementById("msg");
