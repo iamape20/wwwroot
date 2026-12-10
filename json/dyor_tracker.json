@@ -23168,14 +23168,39 @@
       "fav": {
         "horse": "RAIDER",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-10T16:20:48.708Z",
+      "stake": 1,
+      "result": "won",
+      "isp": "2/1"
+    },
+    {
+      "id": "2026-12-10|Chelmsford City|17:00",
+      "date": "2026-12-10",
+      "course": "Chelmsford City",
+      "time": "17:00",
+      "horse": "BLACK CUILLIN",
+      "price": "11/4",
+      "runners": 11,
+      "liveHorse": "SEATHEGULLS",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SEATHEGULLS",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-10T16:50:49.321Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 843,
+    "recorded": 844,
     "pick": {
       "settled": 832,
       "won": 175,
@@ -23183,10 +23208,10 @@
       "roi": -12.8
     },
     "favourite": {
-      "settled": 831,
+      "settled": 832,
       "won": 281,
-      "pl": -45.78,
-      "roi": -5.5
+      "pl": -46.78,
+      "roi": -5.6
     },
     "agree": {
       "settled": 244,
