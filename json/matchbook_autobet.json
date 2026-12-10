@@ -3707,8 +3707,46 @@
       "pl": -2.59,
       "potAfter": 101.08,
       "settledAt": "2026-12-10T15:01:37.533Z"
+    },
+    {
+      "id": "2026-12-10|Chelmsford City|16:30|TRIP|GLITTERCODE",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-12-10",
+      "course": "Chelmsford City",
+      "time": "16:30",
+      "horse": "GLITTER CODE",
+      "decidedAt": "2026-12-10T16:20:47.090Z",
+      "minutesBeforeOff": 9,
+      "potBefore": 101.08,
+      "claude": {
+        "action": "skip",
+        "reason": "Wrongly flagged: the comment mentions his last run being back down in trip, but today he goes up from about 9 furlongs to 2 miles, so he is not a dropped-in-trip runner."
+      },
+      "eventId": "35077072764900023",
+      "marketId": "35077072844207002",
+      "runnerId": "35077072845301002",
+      "price": 7.8,
+      "available": 212.61,
+      "lay": 8,
+      "depth": [
+        [
+          7.8,
+          212.61
+        ],
+        [
+          7.6,
+          232.57
+        ],
+        [
+          7.4,
+          260.88
+        ]
+      ],
+      "status": "skipped",
+      "reason": "Claude decided not to bet: Wrongly flagged: the comment mentions his last run being back down in trip, but today he goes up from about 9 furlongs to 2 miles, so he is not a dropped-in-trip runner."
     }
   ],
-  "updatedAt": "2026-12-10T16:10:44.583Z",
+  "updatedAt": "2026-12-10T16:20:47.091Z",
   "bankPeak": 109.65222
 }
