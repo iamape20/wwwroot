@@ -23010,10 +23010,18 @@
       "fav": {
         "horse": "BLACK DAKOTA",
         "price": "9/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "3/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-10T14:21:30.147Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "3/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-10|Newcastle|14:45",
@@ -23052,27 +23060,46 @@
       },
       "recordedAt": "2026-12-10T14:40:56.068Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-10|Taunton|15:05",
+      "date": "2026-12-10",
+      "course": "Taunton",
+      "time": "15:05",
+      "horse": "BARAFUNDLE BAY",
+      "price": "2/1",
+      "runners": 7,
+      "liveHorse": "BARAFUNDLE BAY",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "BARAFUNDLE BAY",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-10T14:51:07.342Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 839,
+    "recorded": 840,
     "pick": {
-      "settled": 827,
+      "settled": 828,
       "won": 175,
-      "pl": -101.5,
-      "roi": -12.3
+      "pl": -102.5,
+      "roi": -12.4
     },
     "favourite": {
-      "settled": 826,
+      "settled": 827,
       "won": 281,
-      "pl": -40.78,
-      "roi": -4.9
+      "pl": -41.78,
+      "roi": -5.1
     },
     "agree": {
-      "settled": 242,
+      "settled": 243,
       "won": 98,
-      "pl": 5.02,
-      "roi": 2.1
+      "pl": 4.02,
+      "roi": 1.7
     },
     "disagree": {
       "settled": 585,
