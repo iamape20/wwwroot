@@ -22887,10 +22887,14 @@
       "fav": {
         "horse": "CARLENRIG",
         "price": "4/11",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "4/7"
       },
       "recordedAt": "2026-12-10T13:31:09.800Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "4/7"
     },
     {
       "id": "2026-12-10|Warwick|13:55",
@@ -22906,10 +22910,16 @@
       "fav": {
         "horse": "MISS WOOD",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-10T13:41:12.125Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "11/4"
     },
     {
       "id": "2026-12-10|Taunton|14:05",
@@ -22948,10 +22958,29 @@
       },
       "recordedAt": "2026-12-10T14:01:43.542Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-10|Warwick|14:25",
+      "date": "2026-12-10",
+      "course": "Warwick",
+      "time": "14:25",
+      "horse": "BLUE RUN",
+      "price": "9/2",
+      "runners": 14,
+      "liveHorse": "LEO WOOD",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "LEO WOOD",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-10T14:11:30.664Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 835,
+    "recorded": 836,
     "pick": {
       "settled": 826,
       "won": 175,
@@ -22959,10 +22988,10 @@
       "roi": -12.2
     },
     "favourite": {
-      "settled": 823,
+      "settled": 824,
       "won": 281,
-      "pl": -37.78,
-      "roi": -4.6
+      "pl": -38.78,
+      "roi": -4.7
     },
     "agree": {
       "settled": 242,
