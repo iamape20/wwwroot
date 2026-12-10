@@ -10722,7 +10722,10 @@
       "recordedAt": "2026-12-09T13:01:24.203Z",
       "stake": 1,
       "result": "won",
-      "isp": "1/4"
+      "isp": "1/4",
+      "bsp": 1.32,
+      "pl": 0.304,
+      "settledAt": "betfair_sp"
     },
     {
       "id": "2026-12-09|Lingfield|13:24",
@@ -10768,7 +10771,10 @@
       "recordedAt": "2026-12-09T14:02:12.835Z",
       "stake": 1,
       "result": "won",
-      "isp": "30/100"
+      "isp": "30/100",
+      "bsp": 1.33439479,
+      "pl": 0.318,
+      "settledAt": "betfair_sp"
     },
     {
       "id": "2026-12-09|Dundalk|15:00",
@@ -10814,7 +10820,10 @@
       "recordedAt": "2026-12-09T17:50:55.009Z",
       "stake": 1,
       "result": "won",
-      "isp": "2/1"
+      "isp": "2/1",
+      "bsp": 3.62478034,
+      "pl": 2.494,
+      "settledAt": "betfair_sp"
     },
     {
       "id": "2026-12-09|Dundalk|18:15",
@@ -10867,10 +10876,10 @@
   ],
   "stats": {
     "recorded": 660,
-    "settled": 653,
-    "won": 312,
-    "pl": -49.22,
-    "roi": -7.5
+    "settled": 656,
+    "won": 315,
+    "pl": -46.1,
+    "roi": -7
   },
-  "lastBackfill": 1796846450972
+  "lastBackfill": 1796886079782
 }
