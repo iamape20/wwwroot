@@ -22687,10 +22687,14 @@
       "fav": {
         "horse": "JEM'S LILLY",
         "price": "6/5",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "6/4"
       },
       "recordedAt": "2026-12-10T12:11:50.809Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "6/4"
     },
     {
       "id": "2026-12-10|Taunton|12:35",
@@ -22729,10 +22733,29 @@
       },
       "recordedAt": "2026-12-10T12:32:02.670Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-10|Warwick|12:55",
+      "date": "2026-12-10",
+      "course": "Warwick",
+      "time": "12:55",
+      "horse": "BARON DU BRIZAIS",
+      "price": "11/4",
+      "runners": 15,
+      "liveHorse": "LITTLE PATIENCE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "LITTLE PATIENCE",
+        "price": "5/6",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-10T12:44:18.360Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 826,
+    "recorded": 827,
     "pick": {
       "settled": 821,
       "won": 175,
