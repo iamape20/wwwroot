@@ -23701,10 +23701,16 @@
       "fav": {
         "horse": "MADE IN REUGNY",
         "price": "7/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "3/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-11T13:01:40.136Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "9/4"
     },
     {
       "id": "2026-12-11|Doncaster|13:25",
@@ -23720,10 +23726,14 @@
       "fav": {
         "horse": "KILLYCARN",
         "price": "3/1",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "7/2"
       },
       "recordedAt": "2026-12-11T13:11:56.980Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "7/2"
     },
     {
       "id": "2026-12-11|Bangor-on-Dee|13:35",
@@ -23743,10 +23753,29 @@
       },
       "recordedAt": "2026-12-11T13:21:08.099Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-11|Cheltenham|13:50",
+      "date": "2026-12-11",
+      "course": "Cheltenham",
+      "time": "13:50",
+      "horse": "LARZAC",
+      "price": "4/1",
+      "runners": 6,
+      "liveHorse": "EMID'IO PEPE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "EMID'IO PEPE",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-11T13:41:29.260Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 863,
+    "recorded": 864,
     "pick": {
       "settled": 859,
       "won": 185,
@@ -23754,10 +23783,10 @@
       "roi": -12.1
     },
     "favourite": {
-      "settled": 853,
+      "settled": 854,
       "won": 292,
-      "pl": -41.68,
-      "roi": -4.9
+      "pl": -42.68,
+      "roi": -5
     },
     "agree": {
       "settled": 256,
