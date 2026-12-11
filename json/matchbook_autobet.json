@@ -3823,8 +3823,48 @@
       "pl": -2.92,
       "potAfter": 113.97,
       "settledAt": "2026-12-10T19:50:40.978Z"
+    },
+    {
+      "id": "2026-12-11|Cheltenham|12:40",
+      "kind": "NAP",
+      "mode": "DRY RUN",
+      "date": "2026-12-11",
+      "course": "Cheltenham",
+      "time": "12:40",
+      "horse": "BOSSMAN JACK",
+      "decidedAt": "2026-12-11T12:31:30.221Z",
+      "minutesBeforeOff": 9,
+      "potBefore": 113.97,
+      "note": "half stake: price 1.54 is in the 1.5-2 band",
+      "claude": {
+        "action": "half",
+        "reason": "Very short price in a four-runner novice chase and his recent runs show repeated jumping mistakes (bad mistake at the last here in March, not fluent last time), so one error loses it."
+      },
+      "eventId": "35085796936901023",
+      "marketId": "35085796989101002",
+      "runnerId": "35085796989600002",
+      "price": 1.54,
+      "available": 745.34,
+      "lay": 1.55,
+      "depth": [
+        [
+          1.54,
+          745.34
+        ],
+        [
+          1.53,
+          1219.61
+        ],
+        [
+          1.52,
+          902.28
+        ]
+      ],
+      "status": "placed",
+      "stake": 2.84,
+      "matched": 2.84
     }
   ],
-  "updatedAt": "2026-12-11T12:21:12.917Z",
+  "updatedAt": "2026-12-11T12:31:30.223Z",
   "bankPeak": 109.65222
 }

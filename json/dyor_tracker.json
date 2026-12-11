@@ -23545,10 +23545,16 @@
       "fav": {
         "horse": "ROCCONTIER",
         "price": "5/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/4"
       },
       "recordedAt": "2026-12-11T11:51:26.722Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-11|Doncaster|12:15",
@@ -23564,10 +23570,16 @@
       "fav": {
         "horse": "LUCKIE DEVIL",
         "price": "11/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "3/1"
       },
       "recordedAt": "2026-12-11T12:01:56.612Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-11|Bangor-on-Dee|12:25",
@@ -23587,15 +23599,34 @@
       },
       "recordedAt": "2026-12-11T12:11:11.080Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-11|Cheltenham|12:40",
+      "date": "2026-12-11",
+      "course": "Cheltenham",
+      "time": "12:40",
+      "horse": "BOSSMAN JACK",
+      "price": "1/2",
+      "runners": 4,
+      "liveHorse": "BOSSMAN JACK",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "BOSSMAN JACK",
+        "price": "1/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-11T12:31:33.138Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 857,
+    "recorded": 858,
     "pick": {
-      "settled": 853,
+      "settled": 855,
       "won": 185,
-      "pl": -97.84,
-      "roi": -11.5
+      "pl": -99.84,
+      "roi": -11.7
     },
     "favourite": {
       "settled": 850,
@@ -23610,10 +23641,10 @@
       "roi": 1.4
     },
     "disagree": {
-      "settled": 598,
+      "settled": 600,
       "won": 81,
-      "pl": -101.46,
-      "roi": -17
+      "pl": -103.46,
+      "roi": -17.2
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
