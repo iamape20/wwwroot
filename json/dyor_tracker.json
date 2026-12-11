@@ -23982,10 +23982,18 @@
       "fav": {
         "horse": "MARCUS VITRUVIUS",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-11T15:11:06.216Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "10/3",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-11|Cheltenham|15:35",
@@ -24010,16 +24018,16 @@
   "stats": {
     "recorded": 873,
     "pick": {
-      "settled": 866,
+      "settled": 867,
       "won": 185,
-      "pl": -110.84,
-      "roi": -12.8
+      "pl": -111.84,
+      "roi": -12.9
     },
     "favourite": {
-      "settled": 860,
+      "settled": 861,
       "won": 292,
-      "pl": -48.68,
-      "roi": -5.7
+      "pl": -49.68,
+      "roi": -5.8
     },
     "agree": {
       "settled": 259,
@@ -24028,10 +24036,10 @@
       "roi": -0.1
     },
     "disagree": {
-      "settled": 607,
+      "settled": 608,
       "won": 81,
-      "pl": -110.46,
-      "roi": -18.2
+      "pl": -111.46,
+      "roi": -18.3
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
