@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T12:51:17.164Z",
+  "generatedAt": "2026-12-11T13:01:35.529Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-11",
       "course": "Cheltenham",
       "off": "12:40",
-      "horse": "BOSSMAN JACK"
-    }
-  ],
-  "recent": [
+      "horse": "BOSSMAN JACK",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-12-10",
       "course": "Chelmsford City",
@@ -174,21 +179,10 @@
       "bsp": 1.37,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-07",
-      "course": "Musselburgh",
-      "off": "12:45",
-      "horse": "BALLYDINE BOY",
-      "phase": "STOPPED",
-      "result": "lost",
-      "bsp": null,
-      "pl": 0,
-      "settledAt": "lost"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-11T12:51:17.054Z",
+    "updatedAt": "2026-12-11T13:01:35.404Z",
     "claude": {
       "races": 38,
       "won": 7,

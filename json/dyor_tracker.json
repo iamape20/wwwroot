@@ -23620,10 +23620,18 @@
       "fav": {
         "horse": "BOSSMAN JACK",
         "price": "1/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "8/15",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-11T12:31:33.138Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "8/15",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-11|Doncaster|12:50",
@@ -23662,27 +23670,46 @@
       },
       "recordedAt": "2026-12-11T12:51:21.161Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-11|Cheltenham|13:15",
+      "date": "2026-12-11",
+      "course": "Cheltenham",
+      "time": "13:15",
+      "horse": "LEXINGTON WOOD",
+      "price": "5/2",
+      "runners": 6,
+      "liveHorse": "MADE IN REUGNY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MADE IN REUGNY",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-11T13:01:40.136Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 860,
+    "recorded": 861,
     "pick": {
-      "settled": 856,
+      "settled": 857,
       "won": 185,
-      "pl": -100.84,
-      "roi": -11.8
+      "pl": -101.84,
+      "roi": -11.9
     },
     "favourite": {
-      "settled": 850,
+      "settled": 851,
       "won": 292,
-      "pl": -38.68,
-      "roi": -4.6
+      "pl": -39.68,
+      "roi": -4.7
     },
     "agree": {
-      "settled": 255,
+      "settled": 256,
       "won": 104,
-      "pl": 3.62,
-      "roi": 1.4
+      "pl": 2.62,
+      "roi": 1
     },
     "disagree": {
       "settled": 601,
