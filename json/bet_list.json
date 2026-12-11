@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:01:23.703Z",
+  "generatedAt": "2026-12-11T19:10:55.552Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-11",
       "course": "Southwell",
       "off": "19:00",
-      "horse": "RUBY SANDS"
-    }
-  ],
-  "recent": [
+      "horse": "RUBY SANDS",
+      "phase": "STOPPED",
+      "result": "won",
+      "bsp": null,
+      "pl": null,
+      "settledAt": null
+    },
     {
       "date": "2026-12-11",
       "course": "Dundalk",
@@ -174,21 +179,10 @@
       "bsp": 1.56,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-07",
-      "course": "Ffos Las",
-      "off": "13:25",
-      "horse": "MINELLA PREMIER",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 1.94,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-11T19:01:23.523Z",
+    "updatedAt": "2026-12-11T19:10:55.430Z",
     "claude": {
       "races": 38,
       "won": 7,
