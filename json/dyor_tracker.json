@@ -23828,10 +23828,18 @@
       "fav": {
         "horse": "HE'S BRESILIAN",
         "price": "4/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-11T14:02:12.192Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-11|Cheltenham|14:25",
@@ -23870,27 +23878,46 @@
       },
       "recordedAt": "2026-12-11T14:21:11.655Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-11|Bangor-on-Dee|14:45",
+      "date": "2026-12-11",
+      "course": "Bangor-on-Dee",
+      "time": "14:45",
+      "horse": "MOUTARDE",
+      "price": "12/1",
+      "runners": 10,
+      "liveHorse": "STATIC",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "STATIC",
+        "price": "3/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-11T14:31:00.978Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 868,
+    "recorded": 869,
     "pick": {
-      "settled": 862,
+      "settled": 863,
       "won": 185,
-      "pl": -106.84,
-      "roi": -12.4
+      "pl": -107.84,
+      "roi": -12.5
     },
     "favourite": {
-      "settled": 856,
+      "settled": 857,
       "won": 292,
-      "pl": -44.68,
-      "roi": -5.2
+      "pl": -45.68,
+      "roi": -5.3
     },
     "agree": {
-      "settled": 256,
+      "settled": 257,
       "won": 104,
-      "pl": 2.62,
-      "roi": 1
+      "pl": 1.62,
+      "roi": 0.6
     },
     "disagree": {
       "settled": 606,
