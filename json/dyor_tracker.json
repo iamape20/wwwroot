@@ -24036,10 +24036,18 @@
       "fav": {
         "horse": "POPULAR DREAM",
         "price": "7/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-11T16:51:02.427Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-11|Dundalk|17:15",
@@ -24059,27 +24067,46 @@
       },
       "recordedAt": "2026-12-11T17:01:01.084Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-11|Southwell|17:30",
+      "date": "2026-12-11",
+      "course": "Southwell",
+      "time": "17:30",
+      "horse": "NOLTON CROSS",
+      "price": "7/4",
+      "runners": 6,
+      "liveHorse": "NOLTON CROSS",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "NOLTON CROSS",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-11T17:21:06.472Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 875,
+    "recorded": 876,
     "pick": {
-      "settled": 868,
+      "settled": 869,
       "won": 185,
-      "pl": -112.84,
-      "roi": -13
+      "pl": -113.84,
+      "roi": -13.1
     },
     "favourite": {
-      "settled": 862,
+      "settled": 863,
       "won": 292,
-      "pl": -50.68,
-      "roi": -5.9
+      "pl": -51.68,
+      "roi": -6
     },
     "agree": {
-      "settled": 259,
+      "settled": 260,
       "won": 104,
-      "pl": -0.38,
-      "roi": -0.1
+      "pl": -1.38,
+      "roi": -0.5
     },
     "disagree": {
       "settled": 609,
