@@ -24271,10 +24271,16 @@
       "fav": {
         "horse": "EL REHAIBY",
         "price": "1/2",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "4/7"
       },
       "recordedAt": "2026-12-11T19:01:33.382Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "66/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-11|Southwell|19:30",
@@ -24294,15 +24300,34 @@
       },
       "recordedAt": "2026-12-11T19:20:57.037Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-11|Dundalk|19:45",
+      "date": "2026-12-11",
+      "course": "Dundalk",
+      "time": "19:45",
+      "horse": "POLANCO",
+      "price": "11/4",
+      "runners": 14,
+      "liveHorse": "POLANCO",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "POLANCO",
+        "price": "11/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-11T19:30:59.522Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 884,
+    "recorded": 885,
     "pick": {
-      "settled": 876,
+      "settled": 877,
       "won": 185,
-      "pl": -120.84,
-      "roi": -13.8
+      "pl": -121.84,
+      "roi": -13.9
     },
     "favourite": {
       "settled": 868,
@@ -24317,10 +24342,10 @@
       "roi": -1.7
     },
     "disagree": {
-      "settled": 613,
+      "settled": 614,
       "won": 81,
-      "pl": -116.46,
-      "roi": -19
+      "pl": -117.46,
+      "roi": -19.1
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
