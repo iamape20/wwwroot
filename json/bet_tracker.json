@@ -6038,8 +6038,9 @@
       "stake": 0,
       "result": "won",
       "isp": "2/5",
-      "bsp": null,
-      "pl": null
+      "bsp": 1.42350385,
+      "pl": 0,
+      "settledAt": "betfair_sp"
     },
     {
       "id": "2026-12-10|Taunton|13:05",
@@ -6053,8 +6054,9 @@
       "stake": 0,
       "result": "won",
       "isp": "1/7",
-      "bsp": null,
-      "pl": null
+      "bsp": 1.17,
+      "pl": 0,
+      "settledAt": "betfair_sp"
     },
     {
       "id": "2026-12-10|Newcastle|13:15",
@@ -6084,8 +6086,9 @@
       "stake": 0,
       "result": "won",
       "isp": "4/7",
-      "bsp": null,
-      "pl": null
+      "bsp": 1.62168168,
+      "pl": 0,
+      "settledAt": "betfair_sp"
     },
     {
       "id": "2026-12-10|Chelmsford City|17:30",
@@ -6129,5 +6132,5 @@
   },
   "pausedAt": null,
   "restartNote": "Restarted 2026-10-02 13:51 UTC after the odds fix: every price, favourite and the 1.5x price-gap rule had been using Sporting Life's morning betting forecast, not live bookmaker prices (4 of 13 bets were not the real favourite). Previous test archived: json/bet_tracker_archive/bet_tracker_until_+process.argv[1]+.json",
-  "lastBackfill": 1796929838103
+  "lastBackfill": 1796972489293
 }
