@@ -24142,10 +24142,18 @@
       "fav": {
         "horse": "SERGEI BREEZE",
         "price": "1/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "6/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-11T17:51:04.135Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "6/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-11|Dundalk|18:15",
@@ -24165,27 +24173,46 @@
       },
       "recordedAt": "2026-12-11T18:01:05.676Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-11|Southwell|18:30",
+      "date": "2026-12-11",
+      "course": "Southwell",
+      "time": "18:30",
+      "horse": "KEATS HOUSE",
+      "price": "7/2",
+      "runners": 12,
+      "liveHorse": "SPENT ALL ME MONEY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SPENT ALL ME MONEY",
+        "price": "5/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-11T18:21:06.662Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 879,
+    "recorded": 880,
     "pick": {
-      "settled": 872,
+      "settled": 873,
       "won": 185,
-      "pl": -116.84,
-      "roi": -13.4
+      "pl": -117.84,
+      "roi": -13.5
     },
     "favourite": {
-      "settled": 865,
+      "settled": 866,
       "won": 292,
-      "pl": -53.68,
-      "roi": -6.2
+      "pl": -54.68,
+      "roi": -6.3
     },
     "agree": {
-      "settled": 262,
+      "settled": 263,
       "won": 104,
-      "pl": -3.38,
-      "roi": -1.3
+      "pl": -4.38,
+      "roi": -1.7
     },
     "disagree": {
       "settled": 610,
