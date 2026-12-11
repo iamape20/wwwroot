@@ -1,61 +1,64 @@
 {
-  "date": "2026-12-10",
-  "builtAt": "2026-12-10T09:00:12.890Z",
+  "date": "2026-12-11",
+  "builtAt": "2026-12-11T02:31:57.691Z",
   "strong": [],
   "moderate": [
     {
-      "horse": "HERA D'INOR",
-      "course": "Taunton",
-      "time": "12:35",
-      "rating": "83.7",
-      "margin": "29.9",
-      "marginValue": 29.900000000000006,
-      "confidence": 75,
-      "meetingId": "123047",
+      "horse": "KELLY BURN",
+      "course": "Doncaster",
+      "time": "11:40",
+      "rating": "80.4",
+      "margin": "21.7",
+      "marginValue": 21.700000000000003,
+      "confidence": 72,
+      "meetingId": "123069",
       "raceIndex": 0,
-      "pickLead": 29.900000000000006,
-      "topRatedName": "CATCH YOUR DREAMS"
+      "pickLead": 21.700000000000003,
+      "topRatedName": "DARIUS DARK"
     },
     {
-      "horse": "CARLENRIG",
-      "course": "Newcastle",
-      "time": "13:45",
-      "rating": "90.5",
-      "margin": "24.7",
-      "marginValue": 24.700000000000003,
-      "confidence": 87,
-      "meetingId": "123048",
-      "raceIndex": 2,
-      "pickLead": 24.700000000000003,
-      "topRatedName": "GREEN ANGEL"
+      "horse": "BOSSMAN JACK",
+      "course": "Cheltenham",
+      "time": "12:40",
+      "rating": "96.8",
+      "margin": "17.5",
+      "marginValue": 17.5,
+      "confidence": 90,
+      "meetingId": "122887",
+      "raceIndex": 1,
+      "pickLead": 17.5,
+      "topRatedName": "POTTERS CHARM"
     },
     {
-      "horse": "ALFEY MOON",
-      "course": "Chelmsford City",
-      "time": "17:30",
-      "rating": "66.3",
-      "margin": "10.1",
-      "marginValue": 10.099999999999994,
+      "horse": "CONTROLLA",
+      "course": "Dundalk",
+      "time": "17:15",
+      "rating": "76.4",
+      "margin": "14.9",
+      "marginValue": 14.900000000000006,
       "confidence": 83,
-      "meetingId": "123049",
-      "raceIndex": 2,
-      "pickLead": 10.099999999999994,
-      "topRatedName": "ONE NINE SEVEN"
-    },
-    {
-      "horse": "VALLEJO",
-      "course": "Chelmsford City",
-      "time": "18:00",
-      "rating": "70.6",
-      "margin": "16.8",
-      "marginValue": 16.799999999999997,
-      "confidence": 75,
-      "meetingId": "123049",
-      "raceIndex": 3,
-      "pickLead": 16.799999999999997,
-      "topRatedName": "SPEED BASILICA"
+      "meetingId": "123093",
+      "raceIndex": 0,
+      "pickLead": 14.900000000000006,
+      "topRatedName": "I READY"
     }
   ],
-  "dailyDouble": [],
-  "pickMode": "none"
+  "dailyDouble": [
+    {
+      "horse": "KELLY BURN",
+      "course": "Doncaster",
+      "time": "11:40",
+      "rating": "80.4",
+      "margin": "21.7",
+      "marginValue": 21.7,
+      "confidence": 72,
+      "meetingId": "123069",
+      "raceIndex": 0,
+      "tier": "Moderate",
+      "pickLead": 21.700000000000003,
+      "topRatedName": "DARIUS DARK",
+      "nap": true
+    }
+  ],
+  "pickMode": "single"
 }
