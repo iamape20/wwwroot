@@ -23905,10 +23905,16 @@
       "fav": {
         "horse": "STATIC",
         "price": "3/1",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "2/1"
       },
       "recordedAt": "2026-12-11T14:31:00.978Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-11|Cheltenham|15:00",
@@ -23928,15 +23934,34 @@
       },
       "recordedAt": "2026-12-11T14:51:12.476Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-11|Doncaster|15:10",
+      "date": "2026-12-11",
+      "course": "Doncaster",
+      "time": "15:10",
+      "horse": "FRISKY WHISKEY",
+      "price": "9/2",
+      "runners": 9,
+      "liveHorse": "KEEP ON COBBLING",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "KEEP ON COBBLING",
+        "price": "11/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-11T15:00:58.017Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 870,
+    "recorded": 871,
     "pick": {
-      "settled": 864,
+      "settled": 865,
       "won": 185,
-      "pl": -108.84,
-      "roi": -12.6
+      "pl": -109.84,
+      "roi": -12.7
     },
     "favourite": {
       "settled": 858,
@@ -23951,12 +23976,12 @@
       "roi": 0.2
     },
     "disagree": {
-      "settled": 606,
+      "settled": 607,
       "won": 81,
-      "pl": -109.46,
-      "roi": -18.1
+      "pl": -110.46,
+      "roi": -18.2
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
-  "lastBackfill": 1796989886794
+  "lastBackfill": 1797001258097
 }
