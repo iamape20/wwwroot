@@ -24321,10 +24321,18 @@
       "fav": {
         "horse": "POLANCO",
         "price": "11/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "3/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-11T19:30:59.522Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "3/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-11|Southwell|20:00",
@@ -24344,27 +24352,46 @@
       },
       "recordedAt": "2026-12-11T19:50:50.720Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-11|Dundalk|20:15",
+      "date": "2026-12-11",
+      "course": "Dundalk",
+      "time": "20:15",
+      "horse": "YOUNG CHURCHILL",
+      "price": "11/2",
+      "runners": 14,
+      "liveHorse": "BIG DISPUTE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "BIG DISPUTE",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-11T20:01:19.896Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 886,
+    "recorded": 887,
     "pick": {
-      "settled": 878,
+      "settled": 879,
       "won": 185,
-      "pl": -122.84,
-      "roi": -14
+      "pl": -123.84,
+      "roi": -14.1
     },
     "favourite": {
-      "settled": 868,
+      "settled": 869,
       "won": 292,
-      "pl": -56.68,
-      "roi": -6.5
+      "pl": -57.68,
+      "roi": -6.6
     },
     "agree": {
-      "settled": 263,
+      "settled": 264,
       "won": 104,
-      "pl": -4.38,
-      "roi": -1.7
+      "pl": -5.38,
+      "roi": -2
     },
     "disagree": {
       "settled": 615,
