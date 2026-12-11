@@ -23855,10 +23855,18 @@
       "fav": {
         "horse": "L'HOMME PRESSE",
         "price": "9/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-11T14:11:15.664Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-11|Doncaster|14:35",
@@ -23874,10 +23882,14 @@
       "fav": {
         "horse": "NOBODY TOLD ME",
         "price": "4/7",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "8/11"
       },
       "recordedAt": "2026-12-11T14:21:11.655Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "8/11"
     },
     {
       "id": "2026-12-11|Bangor-on-Dee|14:45",
@@ -23897,27 +23909,46 @@
       },
       "recordedAt": "2026-12-11T14:31:00.978Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-11|Cheltenham|15:00",
+      "date": "2026-12-11",
+      "course": "Cheltenham",
+      "time": "15:00",
+      "horse": "THUNDER ROCK",
+      "price": "7/4",
+      "runners": 8,
+      "liveHorse": "THUNDER ROCK",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "THUNDER ROCK",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-11T14:51:12.476Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 869,
+    "recorded": 870,
     "pick": {
-      "settled": 863,
+      "settled": 864,
       "won": 185,
-      "pl": -107.84,
-      "roi": -12.5
+      "pl": -108.84,
+      "roi": -12.6
     },
     "favourite": {
-      "settled": 857,
+      "settled": 858,
       "won": 292,
-      "pl": -45.68,
-      "roi": -5.3
+      "pl": -46.68,
+      "roi": -5.4
     },
     "agree": {
-      "settled": 257,
+      "settled": 258,
       "won": 104,
-      "pl": 1.62,
-      "roi": 0.6
+      "pl": 0.62,
+      "roi": 0.2
     },
     "disagree": {
       "settled": 606,
