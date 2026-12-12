@@ -24876,10 +24876,18 @@
       "fav": {
         "horse": "WE'RE RED AND BLUE",
         "price": "13/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "13/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-12T14:11:17.716Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "13/8",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-12|Wolverhampton|14:18",
@@ -24962,27 +24970,65 @@
       },
       "recordedAt": "2026-12-12T14:41:09.460Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-12|Cheltenham|15:00",
+      "date": "2026-12-12",
+      "course": "Cheltenham",
+      "time": "15:00",
+      "horse": "LOCK STOCK",
+      "price": "11/4",
+      "runners": 6,
+      "liveHorse": "HITINTHEHEADLINES",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "HITINTHEHEADLINES",
+        "price": "11/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-12T14:51:29.413Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-12|Lingfield|15:05",
+      "date": "2026-12-12",
+      "course": "Lingfield",
+      "time": "15:05",
+      "horse": "RISK IT ALL",
+      "price": "11/2",
+      "runners": 10,
+      "liveHorse": "LOW EXPECTATIONS",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "LOW EXPECTATIONS",
+        "price": "9/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-12T14:51:29.698Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 908,
+    "recorded": 910,
     "pick": {
-      "settled": 901,
+      "settled": 902,
       "won": 192,
-      "pl": -119.28,
-      "roi": -13.2
+      "pl": -120.28,
+      "roi": -13.3
     },
     "favourite": {
-      "settled": 894,
+      "settled": 895,
       "won": 307,
-      "pl": -43.13,
-      "roi": -4.8
+      "pl": -44.13,
+      "roi": -4.9
     },
     "agree": {
-      "settled": 272,
+      "settled": 273,
       "won": 108,
-      "pl": -2.54,
-      "roi": -0.9
+      "pl": -3.54,
+      "roi": -1.3
     },
     "disagree": {
       "settled": 629,
