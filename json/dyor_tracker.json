@@ -24541,10 +24541,14 @@
       "fav": {
         "horse": "DON DANDY",
         "price": "2/5",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "4/9"
       },
       "recordedAt": "2026-12-12T11:51:35.230Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "4/9"
     },
     {
       "id": "2026-12-12|Fairyhouse|12:00",
@@ -24587,10 +24591,18 @@
       "fav": {
         "horse": "LORD MELBOURNE",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "2/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-12T12:01:54.101Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "10/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-12|Fairyhouse|12:30",
@@ -24610,21 +24622,40 @@
       },
       "recordedAt": "2026-12-12T12:21:26.849Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-12|Cheltenham|12:40",
+      "date": "2026-12-12",
+      "course": "Cheltenham",
+      "time": "12:40",
+      "horse": "GO TO WAR",
+      "price": "17/2",
+      "runners": 7,
+      "liveHorse": "TORMUND GIANTSBANE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "TORMUND GIANTSBANE",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-12T12:31:27.562Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 894,
+    "recorded": 895,
     "pick": {
-      "settled": 890,
+      "settled": 891,
       "won": 192,
-      "pl": -108.28,
-      "roi": -12.2
+      "pl": -109.28,
+      "roi": -12.3
     },
     "favourite": {
-      "settled": 888,
+      "settled": 889,
       "won": 307,
-      "pl": -37.13,
-      "roi": -4.2
+      "pl": -38.13,
+      "roi": -4.3
     },
     "agree": {
       "settled": 270,
@@ -24633,10 +24664,10 @@
       "roi": -0.2
     },
     "disagree": {
-      "settled": 620,
+      "settled": 621,
       "won": 84,
-      "pl": -107.74,
-      "roi": -17.4
+      "pl": -108.74,
+      "roi": -17.5
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
