@@ -150,7 +150,7 @@ function pickReturn(details) {
             const sp = dec(w?.odds);
             if (!sp) continue;
             races++; pl += sp - 1;
-        } else if (d.ourPickPosition != null || (d.nonFinishers || []).some(n => n.name === d.ourPick)) {
+        } else if (d.ourPickPosition != null || (d.nonFinishers || []).some(n => normaliseHorseName(n.name) === normaliseHorseName(d.ourPick))) {
             races++; pl -= 1;
         }
     }
