@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T15:11:02.546Z",
+  "generatedAt": "2026-12-12T15:21:11.832Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,13 +13,7 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
-    {
-      "course": "Cheltenham",
-      "off": "15:00",
-      "horse": "HITINTHEHEADLINES"
-    }
-  ],
+  "awaitingResult": [],
   "recent": [
     {
       "date": "2026-12-12",
@@ -31,6 +25,17 @@
       "bsp": null,
       "pl": null,
       "settledAt": null
+    },
+    {
+      "date": "2026-12-12",
+      "course": "Cheltenham",
+      "off": "15:00",
+      "horse": "HITINTHEHEADLINES",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
     },
     {
       "date": "2026-12-12",
@@ -174,21 +179,10 @@
       "bsp": null,
       "pl": 0,
       "settledAt": "lost"
-    },
-    {
-      "date": "2026-12-09",
-      "course": "Kempton",
-      "off": "17:00",
-      "horse": "FUTURE ROLE",
-      "phase": "STOPPED",
-      "result": "lost",
-      "bsp": null,
-      "pl": 0,
-      "settledAt": "lost"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-12T15:11:02.423Z",
+    "updatedAt": "2026-12-12T15:21:11.683Z",
     "claude": {
       "races": 38,
       "won": 7,
