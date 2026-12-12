@@ -24739,10 +24739,18 @@
       "fav": {
         "horse": "WINSTON'S OATH",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-12T13:11:23.090Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-12|Fairyhouse|13:37",
@@ -24781,27 +24789,46 @@
       },
       "recordedAt": "2026-12-12T13:41:16.513Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-12|Lingfield|13:57",
+      "date": "2026-12-12",
+      "course": "Lingfield",
+      "time": "13:57",
+      "horse": "JEU D'OPALE",
+      "price": "4/1",
+      "runners": 8,
+      "liveHorse": "SWINDON VILLAGE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SWINDON VILLAGE",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-12T13:51:21.557Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 901,
+    "recorded": 902,
     "pick": {
-      "settled": 894,
+      "settled": 895,
       "won": 192,
-      "pl": -112.28,
-      "roi": -12.6
+      "pl": -113.28,
+      "roi": -12.7
     },
     "favourite": {
-      "settled": 891,
+      "settled": 892,
       "won": 307,
-      "pl": -40.13,
-      "roi": -4.5
+      "pl": -41.13,
+      "roi": -4.6
     },
     "agree": {
-      "settled": 270,
+      "settled": 271,
       "won": 108,
-      "pl": -0.54,
-      "roi": -0.2
+      "pl": -1.54,
+      "roi": -0.6
     },
     "disagree": {
       "settled": 624,
