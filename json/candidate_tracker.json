@@ -11415,7 +11415,11 @@
       "rating": 62,
       "runners": 8,
       "recordedAt": "2026-12-12T16:31:16.563Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-12|Wolverhampton|17:00",
@@ -11427,15 +11431,17 @@
       "rating": 83,
       "runners": 3,
       "recordedAt": "2026-12-12T16:51:00.569Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "1/16"
     }
   ],
   "stats": {
     "recorded": 695,
-    "settled": 684,
+    "settled": 685,
     "won": 329,
-    "pl": -46.91,
-    "roi": -6.9
+    "pl": -47.91,
+    "roi": -7
   },
   "lastBackfill": 1797090659756
 }
