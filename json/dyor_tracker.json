@@ -25215,10 +25215,18 @@
       "fav": {
         "horse": "MOLLISHA",
         "price": "10/3",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "3/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-12T16:01:23.532Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "3/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-12|Wolverhampton|16:30",
@@ -25238,27 +25246,46 @@
       },
       "recordedAt": "2026-12-12T16:20:56.594Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-12|Newcastle|16:45",
+      "date": "2026-12-12",
+      "course": "Newcastle",
+      "time": "16:45",
+      "horse": "ORDNANCE",
+      "price": "3/1",
+      "runners": 8,
+      "liveHorse": "AL LAZZAZ",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "AL LAZZAZ",
+        "price": "4/5",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-12T16:31:18.376Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 918,
+    "recorded": 919,
     "pick": {
-      "settled": 911,
+      "settled": 912,
       "won": 192,
-      "pl": -129.28,
-      "roi": -14.2
+      "pl": -130.28,
+      "roi": -14.3
     },
     "favourite": {
-      "settled": 903,
+      "settled": 904,
       "won": 307,
-      "pl": -52.13,
-      "roi": -5.8
+      "pl": -53.13,
+      "roi": -5.9
     },
     "agree": {
-      "settled": 274,
+      "settled": 275,
       "won": 108,
-      "pl": -4.54,
-      "roi": -1.7
+      "pl": -5.54,
+      "roi": -2
     },
     "disagree": {
       "settled": 637,
