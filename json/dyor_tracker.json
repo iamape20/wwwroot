@@ -24670,10 +24670,14 @@
       "fav": {
         "horse": "FEROCIMO",
         "price": "1/7",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "1/7"
       },
       "recordedAt": "2026-12-12T12:41:19.697Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "1/7"
     },
     {
       "id": "2026-12-12|Fairyhouse|13:05",
@@ -24712,10 +24716,29 @@
       },
       "recordedAt": "2026-12-12T13:01:18.040Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-12|Lingfield|13:22",
+      "date": "2026-12-12",
+      "course": "Lingfield",
+      "time": "13:22",
+      "horse": "WINSTON'S OATH",
+      "price": "5/2",
+      "runners": 15,
+      "liveHorse": "WINSTON'S OATH",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "WINSTON'S OATH",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-12T13:11:23.090Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 898,
+    "recorded": 899,
     "pick": {
       "settled": 893,
       "won": 192,
