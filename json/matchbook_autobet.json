@@ -4024,8 +4024,84 @@
       "pl": -2,
       "potAfter": 123.32,
       "settledAt": "2026-12-12T14:31:17.814Z"
+    },
+    {
+      "id": "2026-12-12|Fairyhouse|14:47|TRIP|CLONBURYCOURT",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-12-12",
+      "course": "Fairyhouse",
+      "time": "14:47",
+      "horse": "CLONBURY COURT",
+      "decidedAt": "2026-12-12T14:41:07.147Z",
+      "minutesBeforeOff": 6,
+      "potBefore": 123.32,
+      "claude": {
+        "action": "skip",
+        "reason": "Stepping up from 2m to about 2m4f today; the comment only mentions a past drop in trip."
+      },
+      "eventId": "35094540859402002",
+      "marketId": "35094540971200023",
+      "runnerId": "35094540974101023",
+      "price": 5,
+      "available": 16.13,
+      "lay": 5.1,
+      "depth": [
+        [
+          5,
+          16.13
+        ],
+        [
+          4.9,
+          396.09
+        ],
+        [
+          4.8,
+          373.68
+        ]
+      ],
+      "status": "skipped",
+      "reason": "Claude decided not to bet: Stepping up from 2m to about 2m4f today; the comment only mentions a past drop in trip."
+    },
+    {
+      "id": "2026-12-12|Fairyhouse|14:47|TRIP|LEOMESSY",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-12-12",
+      "course": "Fairyhouse",
+      "time": "14:47",
+      "horse": "LEO MESSY",
+      "decidedAt": "2026-12-12T14:41:07.149Z",
+      "minutesBeforeOff": 6,
+      "potBefore": 123.32,
+      "claude": {
+        "action": "skip",
+        "reason": "Stepping up from 2m to about 2m4f today; the comment only mentions a past drop in trip."
+      },
+      "eventId": "35094540859402002",
+      "marketId": "35094540971200023",
+      "runnerId": "35094540974212023",
+      "price": 9.4,
+      "available": 25.02,
+      "lay": 9.6,
+      "depth": [
+        [
+          9.4,
+          25.02
+        ],
+        [
+          9.2,
+          83.94
+        ],
+        [
+          9,
+          110.92
+        ]
+      ],
+      "status": "skipped",
+      "reason": "Claude decided not to bet: Stepping up from 2m to about 2m4f today; the comment only mentions a past drop in trip."
     }
   ],
-  "updatedAt": "2026-12-12T14:31:18.053Z",
+  "updatedAt": "2026-12-12T14:41:07.149Z",
   "bankPeak": 109.65222
 }
