@@ -25479,31 +25479,58 @@
       "fav": {
         "horse": "BEALE STREET",
         "price": "4/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-12T18:31:00.281Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/1",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2026-12-12|Newcastle|19:15",
+      "date": "2026-12-12",
+      "course": "Newcastle",
+      "time": "19:15",
+      "horse": "TASEVER",
+      "price": "13/2",
+      "runners": 9,
+      "liveHorse": "SIGNCASTLE CITY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SIGNCASTLE CITY",
+        "price": "3/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-12T19:01:29.306Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 927,
+    "recorded": 928,
     "pick": {
-      "settled": 919,
+      "settled": 920,
       "won": 192,
-      "pl": -137.28,
-      "roi": -14.9
+      "pl": -138.28,
+      "roi": -15
     },
     "favourite": {
-      "settled": 912,
+      "settled": 913,
       "won": 307,
-      "pl": -61.13,
-      "roi": -6.7
+      "pl": -62.13,
+      "roi": -6.8
     },
     "agree": {
-      "settled": 276,
+      "settled": 277,
       "won": 108,
-      "pl": -6.54,
-      "roi": -2.4
+      "pl": -7.54,
+      "roi": -2.7
     },
     "disagree": {
       "settled": 643,
