@@ -4100,8 +4100,46 @@
       ],
       "status": "skipped",
       "reason": "Claude decided not to bet: Stepping up from 2m to about 2m4f today; the comment only mentions a past drop in trip."
+    },
+    {
+      "id": "2026-12-12|Wolverhampton|17:00",
+      "kind": "NAP",
+      "mode": "DRY RUN",
+      "date": "2026-12-12",
+      "course": "Wolverhampton",
+      "time": "17:00",
+      "horse": "VELVET VEGA",
+      "decidedAt": "2026-12-12T16:50:58.920Z",
+      "minutesBeforeOff": 9,
+      "potBefore": 123.32,
+      "claude": {
+        "action": "skip",
+        "reason": "Three-runner race at about 1/16, below the rules' price floor, and she has never won in four runs, so one bad run loses it for almost no return."
+      },
+      "eventId": "35094475069702002",
+      "marketId": "35094475141200002",
+      "runnerId": "35094475142207002",
+      "price": 1.06,
+      "available": 2592.82,
+      "lay": 1.07,
+      "depth": [
+        [
+          1.06,
+          2592.82
+        ],
+        [
+          1.05,
+          9394.57
+        ],
+        [
+          1.04,
+          10727.16
+        ]
+      ],
+      "status": "skipped",
+      "reason": "Claude decided not to bet: Three-runner race at about 1/16, below the rules' price floor, and she has never won in four runs, so one bad run loses it for almost no return."
     }
   ],
-  "updatedAt": "2026-12-12T16:40:51.585Z",
+  "updatedAt": "2026-12-12T16:50:58.921Z",
   "bankPeak": 109.65222
 }
