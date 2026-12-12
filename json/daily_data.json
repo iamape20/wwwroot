@@ -241,7 +241,7 @@
         "external_reference": []
       },
       "date": "2026-12-12",
-      "status": "DORMANT",
+      "status": "ABANDONED",
       "course": {
         "course_reference": {
           "id": 308,
@@ -261,7 +261,8 @@
       "going": "Good",
       "surface_summary": "Turf",
       "visible": true,
-      "weather": "Fine & Cold"
+      "weather": "Fine & Cold",
+      "abandoned": "Fozen"
     },
     "races": [
       {
@@ -285,7 +286,7 @@
         "date": "2026-12-12",
         "time": "11:50",
         "ride_count": 10,
-        "race_stage": "DORMANT",
+        "race_stage": "ABANDONED",
         "has_video": false,
         "going": "Good",
         "going_shortcode": "GD",
@@ -314,7 +315,7 @@
         "date": "2026-12-12",
         "time": "12:21",
         "ride_count": 5,
-        "race_stage": "DORMANT",
+        "race_stage": "ABANDONED",
         "has_video": false,
         "going": "Good",
         "going_shortcode": "GD",
@@ -343,7 +344,7 @@
         "date": "2026-12-12",
         "time": "12:57",
         "ride_count": 7,
-        "race_stage": "DORMANT",
+        "race_stage": "ABANDONED",
         "has_video": false,
         "going": "Good",
         "going_shortcode": "GD",
@@ -372,7 +373,7 @@
         "date": "2026-12-12",
         "time": "13:30",
         "ride_count": 7,
-        "race_stage": "DORMANT",
+        "race_stage": "ABANDONED",
         "has_video": false,
         "going": "Good",
         "going_shortcode": "GD",
@@ -401,7 +402,7 @@
         "date": "2026-12-12",
         "time": "14:05",
         "ride_count": 8,
-        "race_stage": "DORMANT",
+        "race_stage": "ABANDONED",
         "has_video": false,
         "going": "Good",
         "going_shortcode": "GD",
@@ -430,7 +431,7 @@
         "date": "2026-12-12",
         "time": "14:40",
         "ride_count": 9,
-        "race_stage": "DORMANT",
+        "race_stage": "ABANDONED",
         "has_video": false,
         "going": "Good",
         "going_shortcode": "GD",
@@ -459,7 +460,7 @@
         "date": "2026-12-12",
         "time": "15:15",
         "ride_count": 8,
-        "race_stage": "DORMANT",
+        "race_stage": "ABANDONED",
         "has_video": false,
         "going": "Good",
         "going_shortcode": "GD",
@@ -693,7 +694,7 @@
         "distance": "5f",
         "date": "2026-12-12",
         "time": "18:15",
-        "ride_count": 10,
+        "ride_count": 9,
         "race_stage": "DORMANT",
         "has_video": false,
         "going": "Standard",
@@ -722,7 +723,7 @@
         "distance": "6f",
         "date": "2026-12-12",
         "time": "18:45",
-        "ride_count": 10,
+        "ride_count": 9,
         "race_stage": "DORMANT",
         "has_video": false,
         "going": "Standard",
@@ -957,7 +958,7 @@
         "distance": "1m 1f 104y",
         "date": "2026-12-12",
         "time": "17:00",
-        "ride_count": 4,
+        "ride_count": 3,
         "race_stage": "DORMANT",
         "has_video": false,
         "going": "Standard",
@@ -1279,7 +1280,7 @@
         "distance": "2m",
         "date": "2026-12-12",
         "time": "15:05",
-        "ride_count": 11,
+        "ride_count": 10,
         "race_stage": "DORMANT",
         "has_video": false,
         "going": "Good to Soft",
@@ -1799,7 +1800,8 @@
       },
       "going": "Standard",
       "surface_summary": "Sand",
-      "visible": true
+      "visible": true,
+      "weather": "Sunny"
     },
     "races": [
       {
@@ -1822,10 +1824,12 @@
         "distance": "1m 4f 203y",
         "date": "2026-12-12",
         "time": "09:55",
+        "off_time": "09:56:00",
         "ride_count": 16,
-        "race_stage": "DORMANT",
+        "race_stage": "RESULT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -1852,7 +1856,8 @@
         "ride_count": 13,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -1879,7 +1884,8 @@
         "ride_count": 12,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -1906,7 +1912,8 @@
         "ride_count": 16,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -1933,7 +1940,8 @@
         "ride_count": 14,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -1960,7 +1968,8 @@
         "ride_count": 16,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -1987,7 +1996,8 @@
         "ride_count": 14,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2014,7 +2024,8 @@
         "ride_count": 13,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       }
@@ -2045,7 +2056,8 @@
       },
       "going": "Standard",
       "surface_summary": "Sand",
-      "visible": true
+      "visible": true,
+      "weather": "Overcast & Showers"
     },
     "races": [
       {
@@ -2070,7 +2082,8 @@
         "ride_count": 11,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2093,10 +2106,11 @@
         "distance": "1m 5f 92y",
         "date": "2026-12-12",
         "time": "12:58",
-        "ride_count": 15,
+        "ride_count": 14,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2122,7 +2136,8 @@
         "ride_count": 15,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2148,7 +2163,8 @@
         "ride_count": 16,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2174,7 +2190,8 @@
         "ride_count": 12,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2200,7 +2217,8 @@
         "ride_count": 13,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2226,7 +2244,8 @@
         "ride_count": 17,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2252,7 +2271,8 @@
         "ride_count": 15,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2278,7 +2298,8 @@
         "ride_count": 9,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       }
@@ -2309,7 +2330,8 @@
       },
       "going": "Standard",
       "surface_summary": "Sand",
-      "visible": true
+      "visible": true,
+      "weather": "Fine"
     },
     "races": [
       {
@@ -2335,7 +2357,8 @@
         "ride_count": 12,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2359,10 +2382,11 @@
         "distance": "1m 6f 118y",
         "date": "2026-12-12",
         "time": "16:45",
-        "ride_count": 16,
+        "ride_count": 14,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2389,7 +2413,8 @@
         "ride_count": 16,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2416,7 +2441,8 @@
         "ride_count": 16,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2440,10 +2466,11 @@
         "distance": "1m 6f 118y",
         "date": "2026-12-12",
         "time": "18:18",
-        "ride_count": 14,
+        "ride_count": 13,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2470,7 +2497,8 @@
         "ride_count": 14,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2497,7 +2525,8 @@
         "ride_count": 14,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2524,7 +2553,8 @@
         "ride_count": 16,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       }
@@ -2555,7 +2585,8 @@
       },
       "going": "Standard",
       "surface_summary": "Fibresand",
-      "visible": true
+      "visible": true,
+      "weather": "Overcast & Showers"
     },
     "races": [
       {
@@ -2581,7 +2612,8 @@
         "ride_count": 16,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": true,
         "hidden": false
       },
@@ -2608,7 +2640,8 @@
         "ride_count": 15,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": true,
         "hidden": false
       },
@@ -2635,7 +2668,8 @@
         "ride_count": 16,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2662,7 +2696,8 @@
         "ride_count": 16,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2689,7 +2724,8 @@
         "ride_count": 16,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2716,7 +2752,8 @@
         "ride_count": 14,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2743,7 +2780,8 @@
         "ride_count": 11,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       },
@@ -2770,7 +2808,8 @@
         "ride_count": 15,
         "race_stage": "DORMANT",
         "has_video": false,
-        "going": "",
+        "going": "Standard",
+        "going_shortcode": "ST",
         "has_handicap": false,
         "hidden": false
       }
