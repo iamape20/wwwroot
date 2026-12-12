@@ -25506,25 +25506,33 @@
       "fav": {
         "horse": "SIGNCASTLE CITY",
         "price": "3/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "10/3",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-12T19:01:29.306Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "6/1",
+      "pl": -1,
+      "settledAt": "lost"
     }
   ],
   "stats": {
     "recorded": 928,
     "pick": {
-      "settled": 920,
+      "settled": 921,
       "won": 192,
-      "pl": -138.28,
-      "roi": -15
+      "pl": -139.28,
+      "roi": -15.1
     },
     "favourite": {
-      "settled": 913,
+      "settled": 914,
       "won": 307,
-      "pl": -62.13,
-      "roi": -6.8
+      "pl": -63.13,
+      "roi": -6.9
     },
     "agree": {
       "settled": 277,
@@ -25533,10 +25541,10 @@
       "roi": -2.7
     },
     "disagree": {
-      "settled": 643,
+      "settled": 644,
       "won": 84,
-      "pl": -130.74,
-      "roi": -20.3
+      "pl": -131.74,
+      "roi": -20.5
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
