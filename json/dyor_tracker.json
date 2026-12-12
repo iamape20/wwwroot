@@ -24955,10 +24955,14 @@
       "fav": {
         "horse": "MISS DEEDS",
         "price": "1/1",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "11/8"
       },
       "recordedAt": "2026-12-12T14:41:09.205Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "11/8"
     },
     {
       "id": "2026-12-12|Fairyhouse|14:47",
@@ -24974,10 +24978,18 @@
       "fav": {
         "horse": "CLONBURY COURT",
         "price": "3/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-12T14:41:09.460Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "6/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-12|Cheltenham|15:00",
@@ -25035,21 +25047,40 @@
       },
       "recordedAt": "2026-12-12T15:01:05.948Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-12|Fairyhouse|15:22",
+      "date": "2026-12-12",
+      "course": "Fairyhouse",
+      "time": "15:22",
+      "horse": "BRIDE OF ARAINN",
+      "price": "4/1",
+      "runners": 16,
+      "liveHorse": "FLEUR DINO",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "FLEUR DINO",
+        "price": "5/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-12T15:11:08.026Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 911,
+    "recorded": 912,
     "pick": {
-      "settled": 903,
+      "settled": 904,
       "won": 192,
-      "pl": -121.28,
-      "roi": -13.4
+      "pl": -122.28,
+      "roi": -13.5
     },
     "favourite": {
-      "settled": 896,
+      "settled": 897,
       "won": 307,
-      "pl": -45.13,
-      "roi": -5
+      "pl": -46.13,
+      "roi": -5.1
     },
     "agree": {
       "settled": 273,
@@ -25058,12 +25089,12 @@
       "roi": -1.3
     },
     "disagree": {
-      "settled": 630,
+      "settled": 631,
       "won": 84,
-      "pl": -117.74,
-      "roi": -18.7
+      "pl": -118.74,
+      "roi": -18.8
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
-  "lastBackfill": 1797076914133
+  "lastBackfill": 1797088268046
 }
