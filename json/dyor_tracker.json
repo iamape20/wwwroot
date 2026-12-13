@@ -25666,10 +25666,16 @@
       "fav": {
         "horse": "SEASMOKE",
         "price": "7/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "2/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-13T12:11:01.475Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "9/4"
     },
     {
       "id": "2026-12-13|Carlisle|12:32",
@@ -25708,10 +25714,48 @@
       },
       "recordedAt": "2026-12-13T12:31:23.671Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-13|Wincanton|12:48",
+      "date": "2026-12-13",
+      "course": "Wincanton",
+      "time": "12:48",
+      "horse": "HANDMEDOWNASTAR",
+      "price": "2/1",
+      "runners": 6,
+      "liveHorse": "SKEETER ROCK",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SKEETER ROCK",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-13T12:40:59.619Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-13|Southwell|12:55",
+      "date": "2026-12-13",
+      "course": "Southwell",
+      "time": "12:55",
+      "horse": "PRIDE HILL",
+      "price": "2/1",
+      "runners": 14,
+      "liveHorse": "COUNTY PROSPECT",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "COUNTY PROSPECT",
+        "price": "1/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-13T12:40:59.641Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 934,
+    "recorded": 936,
     "pick": {
       "settled": 930,
       "won": 198,
@@ -25719,10 +25763,10 @@
       "roi": -14.7
     },
     "favourite": {
-      "settled": 928,
+      "settled": 929,
       "won": 319,
-      "pl": -46.38,
-      "roi": -5
+      "pl": -47.38,
+      "roi": -5.1
     },
     "agree": {
       "settled": 282,
