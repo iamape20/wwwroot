@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T12:10:57.487Z",
+  "generatedAt": "2026-12-13T12:21:08.163Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-13",
       "course": "Carlisle",
       "off": "12:02",
-      "horse": "RATTLIN HOME"
-    }
-  ],
-  "recent": [
+      "horse": "RATTLIN HOME",
+      "phase": "STOPPED",
+      "result": "won",
+      "bsp": null,
+      "pl": null,
+      "settledAt": null
+    },
     {
       "date": "2026-12-12",
       "course": "Wolverhampton",
@@ -174,21 +179,10 @@
       "bsp": null,
       "pl": 0,
       "settledAt": "lost"
-    },
-    {
-      "date": "2026-12-10",
-      "course": "Taunton",
-      "off": "13:05",
-      "horse": "GREAT DANCE",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 1.17,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-13T12:10:57.390Z",
+    "updatedAt": "2026-12-13T12:21:08.031Z",
     "claude": {
       "races": 38,
       "won": 7,
