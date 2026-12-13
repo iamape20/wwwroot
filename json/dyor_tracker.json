@@ -25745,10 +25745,16 @@
       "fav": {
         "horse": "SKEETER ROCK",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "9/4"
       },
       "recordedAt": "2026-12-13T12:40:59.619Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "3/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-13|Southwell|12:55",
@@ -25764,10 +25770,16 @@
       "fav": {
         "horse": "COUNTY PROSPECT",
         "price": "1/2",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "4/9"
       },
       "recordedAt": "2026-12-13T12:40:59.641Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-13|Carlisle|13:02",
@@ -25806,15 +25818,53 @@
       },
       "recordedAt": "2026-12-13T13:00:59.102Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-13|Wincanton|13:18",
+      "date": "2026-12-13",
+      "course": "Wincanton",
+      "time": "13:18",
+      "horse": "GRACEFUL GLANCE",
+      "price": "11/8",
+      "runners": 13,
+      "liveHorse": "GRACEFUL GLANCE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "GRACEFUL GLANCE",
+        "price": "11/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-13T13:11:07.633Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-13|Southwell|13:25",
+      "date": "2026-12-13",
+      "course": "Southwell",
+      "time": "13:25",
+      "horse": "MILLY OCEAN",
+      "price": "17/2",
+      "runners": 10,
+      "liveHorse": "SAPPHOS WORD",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SAPPHOS WORD",
+        "price": "8/15",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-13T13:11:07.652Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 938,
+    "recorded": 940,
     "pick": {
-      "settled": 932,
+      "settled": 934,
       "won": 198,
-      "pl": -138.31,
-      "roi": -14.8
+      "pl": -140.31,
+      "roi": -15
     },
     "favourite": {
       "settled": 931,
@@ -25829,10 +25879,10 @@
       "roi": -1.6
     },
     "disagree": {
-      "settled": 650,
+      "settled": 652,
       "won": 85,
-      "pl": -133.89,
-      "roi": -20.6
+      "pl": -135.89,
+      "roi": -20.8
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
