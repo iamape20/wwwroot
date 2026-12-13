@@ -26184,10 +26184,18 @@
       "fav": {
         "horse": "THE BOSS BEAR",
         "price": "6/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-13T15:00:47.380Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/8",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-13|Carlisle|15:18",
@@ -26226,27 +26234,46 @@
       },
       "recordedAt": "2026-12-13T15:20:58.815Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-13|Wincanton|15:36",
+      "date": "2026-12-13",
+      "course": "Wincanton",
+      "time": "15:36",
+      "horse": "DUBLINOFFICECALLIN",
+      "price": "7/4",
+      "runners": 5,
+      "liveHorse": "DUBLINOFFICECALLIN",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "DUBLINOFFICECALLIN",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-13T15:30:46.035Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 954,
+    "recorded": 955,
     "pick": {
-      "settled": 945,
+      "settled": 946,
       "won": 198,
-      "pl": -151.31,
-      "roi": -16
+      "pl": -152.31,
+      "roi": -16.1
     },
     "favourite": {
-      "settled": 942,
+      "settled": 943,
       "won": 319,
-      "pl": -60.38,
-      "roi": -6.4
+      "pl": -61.38,
+      "roi": -6.5
     },
     "agree": {
-      "settled": 284,
+      "settled": 285,
       "won": 113,
-      "pl": -6.42,
-      "roi": -2.3
+      "pl": -7.42,
+      "roi": -2.6
     },
     "disagree": {
       "settled": 661,
