@@ -26084,10 +26084,18 @@
       "fav": {
         "horse": "I LOVE YOU SIVOLA",
         "price": "6/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "13/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-13T14:20:56.730Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "13/8",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-13|Carlisle|14:43",
@@ -26126,27 +26134,46 @@
       },
       "recordedAt": "2026-12-13T14:40:57.072Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-13|Wincanton|15:01",
+      "date": "2026-12-13",
+      "course": "Wincanton",
+      "time": "15:01",
+      "horse": "THAT IS BLUE",
+      "price": "11/8",
+      "runners": 4,
+      "liveHorse": "THAT IS BLUE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "THAT IS BLUE",
+        "price": "11/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-13T14:50:42.545Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 950,
+    "recorded": 951,
     "pick": {
-      "settled": 943,
+      "settled": 944,
       "won": 198,
-      "pl": -149.31,
-      "roi": -15.8
+      "pl": -150.31,
+      "roi": -15.9
     },
     "favourite": {
-      "settled": 940,
+      "settled": 941,
       "won": 319,
-      "pl": -58.38,
-      "roi": -6.2
+      "pl": -59.38,
+      "roi": -6.3
     },
     "agree": {
-      "settled": 283,
+      "settled": 284,
       "won": 113,
-      "pl": -5.42,
-      "roi": -1.9
+      "pl": -6.42,
+      "roi": -2.3
     },
     "disagree": {
       "settled": 660,
