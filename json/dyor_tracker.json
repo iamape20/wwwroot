@@ -25899,10 +25899,14 @@
       "fav": {
         "horse": "KAZAR FOREZ",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/2"
       },
       "recordedAt": "2026-12-13T13:21:09.993Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "5/2"
     },
     {
       "id": "2026-12-13|Navan|13:42",
@@ -25941,10 +25945,29 @@
       },
       "recordedAt": "2026-12-13T13:41:03.230Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-13|Southwell|13:59",
+      "date": "2026-12-13",
+      "course": "Southwell",
+      "time": "13:59",
+      "horse": "CASTLE QUARTER",
+      "price": "12/1",
+      "runners": 12,
+      "liveHorse": "MAYDAY GAMES",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MAYDAY GAMES",
+        "price": "9/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-13T13:50:52.306Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 943,
+    "recorded": 944,
     "pick": {
       "settled": 937,
       "won": 198,

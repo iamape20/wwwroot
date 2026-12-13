@@ -2,7 +2,7 @@
   "mode": "DRY RUN",
   "startedAt": "2026-10-29T08:35:35.463Z",
   "startPot": 100,
-  "pot": 120.63,
+  "pot": 119.17,
   "bets": [
     {
       "id": "2026-10-30|Uttoxeter|13:07",
@@ -4294,7 +4294,11 @@
       ],
       "status": "placed",
       "stake": 1.46,
-      "matched": 1.46
+      "matched": 1.46,
+      "result": "lost",
+      "pl": -1.46,
+      "potAfter": 119.17,
+      "settledAt": "2026-12-13T13:50:49.746Z"
     },
     {
       "id": "2026-12-13|Wincanton|13:51|TRIP|KILNEWSUPREME",
@@ -4332,6 +4336,6 @@
       "matched": 3.01
     }
   ],
-  "updatedAt": "2026-12-13T13:41:01.454Z",
+  "updatedAt": "2026-12-13T13:50:50.372Z",
   "bankPeak": 109.65222
 }
