@@ -2,7 +2,7 @@
   "mode": "DRY RUN",
   "startedAt": "2026-10-29T08:35:35.463Z",
   "startPot": 100,
-  "pot": 117.24,
+  "pot": 120.63,
   "bets": [
     {
       "id": "2026-10-30|Uttoxeter|13:07",
@@ -4251,7 +4251,11 @@
       ],
       "status": "placed",
       "stake": 5.86,
-      "matched": 5.86
+      "matched": 5.86,
+      "result": "won",
+      "pl": 3.39,
+      "potAfter": 120.63,
+      "settledAt": "2026-12-13T13:41:00.640Z"
     },
     {
       "id": "2026-12-13|Carlisle|13:33|TRIP|CANUNCLECANI",
@@ -4291,8 +4295,43 @@
       "status": "placed",
       "stake": 1.46,
       "matched": 1.46
+    },
+    {
+      "id": "2026-12-13|Wincanton|13:51|TRIP|KILNEWSUPREME",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-12-13",
+      "course": "Wincanton",
+      "time": "13:51",
+      "horse": "KILNEW SUPREME",
+      "decidedAt": "2026-12-13T13:41:01.453Z",
+      "minutesBeforeOff": 10,
+      "potBefore": 120.63,
+      "eventId": "35103477021001002",
+      "marketId": "35103477062701002",
+      "runnerId": "35103477063703002",
+      "price": 2.24,
+      "available": 290.62,
+      "lay": 2.26,
+      "depth": [
+        [
+          2.24,
+          290.62
+        ],
+        [
+          2.22,
+          444.98
+        ],
+        [
+          2.2,
+          491.94
+        ]
+      ],
+      "status": "placed",
+      "stake": 3.01,
+      "matched": 3.01
     }
   ],
-  "updatedAt": "2026-12-13T13:30:51.300Z",
+  "updatedAt": "2026-12-13T13:41:01.454Z",
   "bankPeak": 109.65222
 }
