@@ -25795,10 +25795,16 @@
       "fav": {
         "horse": "SANILAM",
         "price": "7/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/2",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-13T12:51:12.603Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "4/1"
     },
     {
       "id": "2026-12-13|Navan|13:10",
@@ -25856,10 +25862,29 @@
       },
       "recordedAt": "2026-12-13T13:11:07.652Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-13|Carlisle|13:33",
+      "date": "2026-12-13",
+      "course": "Carlisle",
+      "time": "13:33",
+      "horse": "KAZAR FOREZ",
+      "price": "15/8",
+      "runners": 6,
+      "liveHorse": "KAZAR FOREZ",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "KAZAR FOREZ",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-13T13:21:09.993Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 940,
+    "recorded": 941,
     "pick": {
       "settled": 934,
       "won": 198,
@@ -25867,10 +25892,10 @@
       "roi": -15
     },
     "favourite": {
-      "settled": 931,
+      "settled": 932,
       "won": 319,
-      "pl": -49.38,
-      "roi": -5.3
+      "pl": -50.38,
+      "roi": -5.4
     },
     "agree": {
       "settled": 282,
