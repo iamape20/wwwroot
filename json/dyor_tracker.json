@@ -25949,10 +25949,18 @@
       "fav": {
         "horse": "KILNEW SUPREME",
         "price": "1/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "1/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-13T13:41:03.230Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-13|Southwell|13:59",
@@ -25991,21 +25999,40 @@
       },
       "recordedAt": "2026-12-13T14:01:48.158Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-13|Navan|14:17",
+      "date": "2026-12-13",
+      "course": "Navan",
+      "time": "14:17",
+      "horse": "SOLOMAN LANE",
+      "price": "22/1",
+      "runners": 17,
+      "liveHorse": "POTTERS PAL",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "POTTERS PAL",
+        "price": "7/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-13T14:10:55.093Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 945,
+    "recorded": 946,
     "pick": {
-      "settled": 938,
+      "settled": 939,
       "won": 198,
-      "pl": -144.31,
-      "roi": -15.4
+      "pl": -145.31,
+      "roi": -15.5
     },
     "favourite": {
-      "settled": 935,
+      "settled": 936,
       "won": 319,
-      "pl": -53.38,
-      "roi": -5.7
+      "pl": -54.38,
+      "roi": -5.8
     },
     "agree": {
       "settled": 283,
@@ -26014,10 +26041,10 @@
       "roi": -1.9
     },
     "disagree": {
-      "settled": 655,
+      "settled": 656,
       "won": 85,
-      "pl": -138.89,
-      "roi": -21.2
+      "pl": -139.89,
+      "roi": -21.3
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
