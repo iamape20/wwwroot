@@ -25976,10 +25976,18 @@
       "fav": {
         "horse": "MAYDAY GAMES",
         "price": "9/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-13T13:50:52.306Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "12/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-13|Carlisle|14:08",
@@ -26018,21 +26026,59 @@
       },
       "recordedAt": "2026-12-13T14:10:55.093Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-13|Wincanton|14:26",
+      "date": "2026-12-13",
+      "course": "Wincanton",
+      "time": "14:26",
+      "horse": "KNIGHT TEMPLAR",
+      "price": "9/1",
+      "runners": 7,
+      "liveHorse": "SECRET SNIPER",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SECRET SNIPER",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-13T14:20:56.471Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-13|Southwell|14:34",
+      "date": "2026-12-13",
+      "course": "Southwell",
+      "time": "14:34",
+      "horse": "I LOVE YOU SIVOLA",
+      "price": "6/4",
+      "runners": 7,
+      "liveHorse": "I LOVE YOU SIVOLA",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "I LOVE YOU SIVOLA",
+        "price": "6/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-13T14:20:56.730Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 946,
+    "recorded": 948,
     "pick": {
-      "settled": 939,
+      "settled": 940,
       "won": 198,
-      "pl": -145.31,
-      "roi": -15.5
+      "pl": -146.31,
+      "roi": -15.6
     },
     "favourite": {
-      "settled": 936,
+      "settled": 937,
       "won": 319,
-      "pl": -54.38,
-      "roi": -5.8
+      "pl": -55.38,
+      "roi": -5.9
     },
     "agree": {
       "settled": 283,
@@ -26041,10 +26087,10 @@
       "roi": -1.9
     },
     "disagree": {
-      "settled": 656,
+      "settled": 657,
       "won": 85,
-      "pl": -139.89,
-      "roi": -21.3
+      "pl": -140.89,
+      "roi": -21.4
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
