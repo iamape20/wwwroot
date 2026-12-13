@@ -26161,10 +26161,14 @@
       "fav": {
         "horse": "THAT IS BLUE",
         "price": "11/8",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "13/8"
       },
       "recordedAt": "2026-12-13T14:50:42.545Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "13/8"
     },
     {
       "id": "2026-12-13|Southwell|15:09",
@@ -26203,10 +26207,29 @@
       },
       "recordedAt": "2026-12-13T15:10:43.633Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-13|Navan|15:27",
+      "date": "2026-12-13",
+      "course": "Navan",
+      "time": "15:27",
+      "horse": "OH MY WORD",
+      "price": "13/8",
+      "runners": 7,
+      "liveHorse": "OH MY WORD",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "OH MY WORD",
+        "price": "13/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-13T15:20:58.815Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 953,
+    "recorded": 954,
     "pick": {
       "settled": 945,
       "won": 198,
