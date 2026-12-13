@@ -26111,10 +26111,16 @@
       "fav": {
         "horse": "COTE D'ANGE",
         "price": "11/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-13T14:30:47.206Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "14/1"
     },
     {
       "id": "2026-12-13|Navan|14:52",
@@ -26153,10 +26159,29 @@
       },
       "recordedAt": "2026-12-13T14:50:42.545Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-13|Southwell|15:09",
+      "date": "2026-12-13",
+      "course": "Southwell",
+      "time": "15:09",
+      "horse": "THE BOSS BEAR",
+      "price": "6/4",
+      "runners": 11,
+      "liveHorse": "THE BOSS BEAR",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "THE BOSS BEAR",
+        "price": "6/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-13T15:00:47.380Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 951,
+    "recorded": 952,
     "pick": {
       "settled": 944,
       "won": 198,
@@ -26164,10 +26189,10 @@
       "roi": -15.9
     },
     "favourite": {
-      "settled": 941,
+      "settled": 942,
       "won": 319,
-      "pl": -59.38,
-      "roi": -6.3
+      "pl": -60.38,
+      "roi": -6.4
     },
     "agree": {
       "settled": 284,
