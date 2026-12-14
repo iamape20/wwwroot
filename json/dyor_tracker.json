@@ -26385,7 +26385,11 @@
       "fav": {
         "horse": "SORTUDO",
         "price": "1/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/9",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-14T11:41:16.176Z",
       "stake": 1
@@ -26408,10 +26412,29 @@
       },
       "recordedAt": "2026-12-14T12:01:42.504Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-14|Naas|12:20",
+      "date": "2026-12-14",
+      "course": "Naas",
+      "time": "12:20",
+      "horse": "DUCE BIGALOW",
+      "price": "7/4",
+      "runners": 20,
+      "liveHorse": "DUCE BIGALOW",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "DUCE BIGALOW",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-14T12:11:07.139Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 959,
+    "recorded": 960,
     "pick": {
       "settled": 956,
       "won": 204,
@@ -26419,10 +26442,10 @@
       "roi": -13.6
     },
     "favourite": {
-      "settled": 955,
+      "settled": 956,
       "won": 328,
-      "pl": -51.12,
-      "roi": -5.4
+      "pl": -52.12,
+      "roi": -5.5
     },
     "agree": {
       "settled": 291,
