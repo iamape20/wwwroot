@@ -2,7 +2,7 @@
   "mode": "DRY RUN",
   "startedAt": "2026-10-29T08:35:35.463Z",
   "startPot": 100,
-  "pot": 113.26,
+  "pot": 109.02,
   "bets": [
     {
       "id": "2026-10-30|Uttoxeter|13:07",
@@ -4489,7 +4489,11 @@
       ],
       "status": "placed",
       "stake": 2.83,
-      "matched": 2.83
+      "matched": 2.83,
+      "result": "lost",
+      "pl": -2.83,
+      "potAfter": 110.43,
+      "settledAt": "2026-12-14T15:40:50.935Z"
     },
     {
       "id": "2026-12-14|Naas|15:20|TRIP|BETTERTIMES",
@@ -4528,9 +4532,13 @@
       ],
       "status": "placed",
       "stake": 1.41,
-      "matched": 1.41
+      "matched": 1.41,
+      "result": "lost",
+      "pl": -1.41,
+      "potAfter": 109.02,
+      "settledAt": "2026-12-14T15:40:50.939Z"
     }
   ],
-  "updatedAt": "2026-12-14T15:30:57.943Z",
+  "updatedAt": "2026-12-14T15:40:51.113Z",
   "bankPeak": 109.65222
 }
