@@ -26464,10 +26464,16 @@
       "fav": {
         "horse": "QUAVISTE",
         "price": "4/7",
-        "stake": 1
+        "stake": 1,
+        "result": "void",
+        "pl": 0,
+        "settledAt": "non_runner"
       },
       "recordedAt": "2026-12-14T12:21:15.578Z",
-      "stake": 1
+      "stake": 1,
+      "result": "void",
+      "pl": 0,
+      "settledAt": "non_runner"
     },
     {
       "id": "2026-12-14|Lingfield|12:42",
@@ -26506,10 +26512,29 @@
       },
       "recordedAt": "2026-12-14T12:41:01.492Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-14|Plumpton|13:00",
+      "date": "2026-12-14",
+      "course": "Plumpton",
+      "time": "13:00",
+      "horse": "DIPLOMATIC ASH",
+      "price": "3/1",
+      "runners": 5,
+      "liveHorse": "ALWAYS BUSY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "ALWAYS BUSY",
+        "price": "11/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-14T12:51:09.591Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 963,
+    "recorded": 964,
     "pick": {
       "settled": 959,
       "won": 204,
