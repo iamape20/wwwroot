@@ -26670,10 +26670,18 @@
       "fav": {
         "horse": "LUXOR LOVE",
         "price": "8/15",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/9",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-14T13:40:59.748Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/9",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-14|Plumpton|14:00",
@@ -26712,27 +26720,46 @@
       },
       "recordedAt": "2026-12-14T14:01:34.384Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-14|Naas|14:20",
+      "date": "2026-12-14",
+      "course": "Naas",
+      "time": "14:20",
+      "horse": "ELLIS REDDING",
+      "price": "15/8",
+      "runners": 19,
+      "liveHorse": "ELLIS REDDING",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "ELLIS REDDING",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-14T14:11:00.376Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 971,
+    "recorded": 972,
     "pick": {
-      "settled": 965,
+      "settled": 966,
       "won": 204,
-      "pl": -138.71,
-      "roi": -14.4
+      "pl": -139.71,
+      "roi": -14.5
     },
     "favourite": {
-      "settled": 961,
+      "settled": 962,
       "won": 328,
-      "pl": -57.12,
-      "roi": -5.9
+      "pl": -58.12,
+      "roi": -6
     },
     "agree": {
-      "settled": 293,
+      "settled": 294,
       "won": 116,
-      "pl": -6.41,
-      "roi": -2.2
+      "pl": -7.41,
+      "roi": -2.5
     },
     "disagree": {
       "settled": 672,

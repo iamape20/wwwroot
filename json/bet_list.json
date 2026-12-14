@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:01:27.387Z",
+  "generatedAt": "2026-12-14T14:10:56.547Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-14",
       "course": "Naas",
       "off": "13:50",
-      "horse": "LUXOR LOVE"
-    }
-  ],
-  "recent": [
+      "horse": "LUXOR LOVE",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-12-14",
       "course": "Naas",
@@ -174,21 +179,10 @@
       "bsp": 1.6318505,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-11",
-      "course": "Southwell",
-      "off": "19:00",
-      "horse": "RUBY SANDS",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 2.16,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-14T14:01:27.198Z",
+    "updatedAt": "2026-12-14T14:10:56.422Z",
     "claude": {
       "races": 38,
       "won": 7,
