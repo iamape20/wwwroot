@@ -26776,10 +26776,16 @@
       "fav": {
         "horse": "ZEUS FORLONGE",
         "price": "5/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "6/5"
       },
       "recordedAt": "2026-12-14T14:20:58.760Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-14|Lingfield|14:42",
@@ -26818,15 +26824,34 @@
       },
       "recordedAt": "2026-12-14T14:40:58.646Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-14|Plumpton|15:00",
+      "date": "2026-12-14",
+      "course": "Plumpton",
+      "time": "15:00",
+      "horse": "IMPERIAL TROOPER",
+      "price": "8/11",
+      "runners": 4,
+      "liveHorse": "IMPERIAL TROOPER",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "IMPERIAL TROOPER",
+        "price": "8/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-14T14:50:47.074Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 975,
+    "recorded": 976,
     "pick": {
-      "settled": 969,
+      "settled": 970,
       "won": 204,
-      "pl": -142.71,
-      "roi": -14.7
+      "pl": -143.71,
+      "roi": -14.8
     },
     "favourite": {
       "settled": 964,
@@ -26841,10 +26866,10 @@
       "roi": -2.9
     },
     "disagree": {
-      "settled": 674,
+      "settled": 675,
       "won": 88,
-      "pl": -134.29,
-      "roi": -19.9
+      "pl": -135.29,
+      "roi": -20
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
