@@ -26358,10 +26358,18 @@
       "fav": {
         "horse": "SO THIS IS LOVE",
         "price": "5/6",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "1/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-14T11:31:48.131Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "1/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-14|Naas|11:50",
@@ -26381,27 +26389,46 @@
       },
       "recordedAt": "2026-12-14T11:41:16.176Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-14|Lingfield|12:12",
+      "date": "2026-12-14",
+      "course": "Lingfield",
+      "time": "12:12",
+      "horse": "GLOBAL SUCCESS",
+      "price": "9/1",
+      "runners": 7,
+      "liveHorse": "CLOAK OF POWER",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "CLOAK OF POWER",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-14T12:01:42.504Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 958,
+    "recorded": 959,
     "pick": {
-      "settled": 955,
+      "settled": 956,
       "won": 204,
-      "pl": -128.71,
-      "roi": -13.5
+      "pl": -129.71,
+      "roi": -13.6
     },
     "favourite": {
-      "settled": 954,
+      "settled": 955,
       "won": 328,
-      "pl": -50.12,
-      "roi": -5.3
+      "pl": -51.12,
+      "roi": -5.4
     },
     "agree": {
-      "settled": 290,
+      "settled": 291,
       "won": 116,
-      "pl": -3.41,
-      "roi": -1.2
+      "pl": -4.41,
+      "roi": -1.5
     },
     "disagree": {
       "settled": 665,
