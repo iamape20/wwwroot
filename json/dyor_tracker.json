@@ -26855,10 +26855,14 @@
       "fav": {
         "horse": "IMPERIAL TROOPER",
         "price": "8/11",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "4/5"
       },
       "recordedAt": "2026-12-14T14:50:47.074Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "4/5"
     },
     {
       "id": "2026-12-14|Lingfield|15:12",
@@ -26897,10 +26901,29 @@
       },
       "recordedAt": "2026-12-14T15:10:47.922Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-14|Plumpton|15:30",
+      "date": "2026-12-14",
+      "course": "Plumpton",
+      "time": "15:30",
+      "horse": "MILLIEDRAM",
+      "price": "50/1",
+      "runners": 11,
+      "liveHorse": "PRETTY FORTUNATE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "PRETTY FORTUNATE",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-14T15:20:50.075Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 978,
+    "recorded": 979,
     "pick": {
       "settled": 972,
       "won": 204,
