@@ -205,13 +205,33 @@ function applyFrozenMarketHybrid(
 }
 // True when the pick's race is on today's card but the horse is no longer
 // a declared runner (Sporting Life drops withdrawn horses from the list).
-function isWithdrawnPick(ratings, entry) {
+function isWithdrawnPick(ratings, entry, date) {
+    if (withdrawnAtStart(date, entry)) return true;
     const meeting = Object.values(ratings || {}).find(m =>
         String(m?.name || "").toUpperCase() === String(entry?.course || "").toUpperCase());
     const race = meeting?.races?.find(r => r.time === entry?.time);
     if (!race?.runners?.length) return false;
     return !race.runners.some(r => r && r.non_runner !== true &&
         String(r.name || "").toUpperCase() === String(entry?.horse || "").toUpperCase());
+}
+
+// A horse withdrawn at the start is still on the card (the card is frozen at
+// the off), so the check above can't see it. Found 2026-12-14: NAP QUAVISTE
+// (Plumpton 12:30) was withdrawn minutes before the off; the results feed
+// settled it void, but the NAP box showed it as running with no result all
+// afternoon. A full result lists everyone who ran (finishers and fallers/
+// pulled up), so a horse in neither list did not run.
+function withdrawnAtStart(date, entry) {
+    if (!date || !entry?.horse) return false;
+    const norm = s => String(s || "").toUpperCase().replace(/\s*\([A-Z]{2,3}\)\s*$/, "").replace(/[^A-Z0-9]/g, "");
+    try {
+        const feed = json.load("results_feed.json");
+        const day = (feed.days || []).find(d => d.date === date);
+        const race = day?.races?.find(r => norm(r.course) === norm(entry.course) && r.time === entry.time);
+        if (!race || race.fullField !== true || !(race.finishers || []).length) return false;
+        const h = norm(entry.horse);
+        return ![...(race.finishers || []), ...(race.nonFinishers || [])].some(f => norm(f.name) === h);
+    } catch { return false; }
 }
 
 // True when the leg's whole meeting has gone from today's card - dropAbandoned.js
@@ -271,7 +291,7 @@ function napNow(ratings, nap, list) {
     if (!nap?.active || !nap.name) return null;
     const entry = { course: nap.meeting, time: nap.time, horse: nap.name };
     const up = s => String(s || "").toUpperCase();
-    const nonRunner = isWithdrawnPick(ratings, entry);
+    const nonRunner = isWithdrawnPick(ratings, entry, nap.date);
     const abandoned = !!list && isAbandonedLeg(ratings, list, entry);
     const { nowTier, nowPick } = legNow(ratings, null, entry);
     const noBet = !nonRunner && !abandoned && !shortlistProvisional(list) && nap.tier !== "Value" &&
@@ -943,7 +963,7 @@ for (
 
 			(dailyDoubleData?.dailyDouble || []).map(e => ({
 				...e,
-				nonRunner: isWithdrawnPick(ratings, e),
+				nonRunner: isWithdrawnPick(ratings, e, dailyDoubleData?.date),
 				abandoned: isAbandonedLeg(ratings, dailyDoubleData, e),
 				...legNow(ratings, nap, e),
 				provisional: shortlistProvisional(dailyDoubleData),
