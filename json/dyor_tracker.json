@@ -26643,10 +26643,18 @@
       "fav": {
         "horse": "BLUE SAMUNA",
         "price": "3/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "10/3",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-14T13:31:06.819Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "3/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-14|Naas|13:50",
@@ -26685,21 +26693,40 @@
       },
       "recordedAt": "2026-12-14T13:50:59.668Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-14|Lingfield|14:12",
+      "date": "2026-12-14",
+      "course": "Lingfield",
+      "time": "14:12",
+      "horse": "ROYAL JET",
+      "price": "20/1",
+      "runners": 12,
+      "liveHorse": "PEDROS DREAM",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "PEDROS DREAM",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-14T14:01:34.384Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 970,
+    "recorded": 971,
     "pick": {
-      "settled": 964,
+      "settled": 965,
       "won": 204,
-      "pl": -137.71,
-      "roi": -14.3
+      "pl": -138.71,
+      "roi": -14.4
     },
     "favourite": {
-      "settled": 960,
+      "settled": 961,
       "won": 328,
-      "pl": -56.12,
-      "roi": -5.8
+      "pl": -57.12,
+      "roi": -5.9
     },
     "agree": {
       "settled": 293,
@@ -26708,10 +26735,10 @@
       "roi": -2.2
     },
     "disagree": {
-      "settled": 671,
+      "settled": 672,
       "won": 88,
-      "pl": -131.29,
-      "roi": -19.6
+      "pl": -132.29,
+      "roi": -19.7
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
