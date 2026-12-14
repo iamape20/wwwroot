@@ -4455,8 +4455,82 @@
       ],
       "status": "skipped",
       "reason": "Claude decided not to bet: The race comment matched only because it says the horse did not look suited by the drop in trip at Cork last time, so it is not a genuine trip-drop runner."
+    },
+    {
+      "id": "2026-12-14|Naas|15:20|TRIP|MANDOWN",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-12-14",
+      "course": "Naas",
+      "time": "15:20",
+      "horse": "MAN DOWN",
+      "decidedAt": "2026-12-14T15:10:46.359Z",
+      "minutesBeforeOff": 9,
+      "potBefore": 113.26,
+      "eventId": "35111765704402002",
+      "marketId": "35111765836303002",
+      "runnerId": "35111765838413002",
+      "price": 9.4,
+      "available": 13.3,
+      "lay": 9.6,
+      "depth": [
+        [
+          9.4,
+          13.3
+        ],
+        [
+          9.2,
+          61.17
+        ],
+        [
+          9,
+          78.48
+        ]
+      ],
+      "status": "placed",
+      "stake": 2.83,
+      "matched": 2.83
+    },
+    {
+      "id": "2026-12-14|Naas|15:20|TRIP|BETTERTIMES",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-12-14",
+      "course": "Naas",
+      "time": "15:20",
+      "horse": "BETTER TIMES",
+      "decidedAt": "2026-12-14T15:10:46.360Z",
+      "minutesBeforeOff": 9,
+      "potBefore": 113.26,
+      "claude": {
+        "action": "half",
+        "reason": "The race comment itself says the drop in trip may not suit him, with an inexperienced rider on board."
+      },
+      "eventId": "35111765704402002",
+      "marketId": "35111765836303002",
+      "runnerId": "35111765837405002",
+      "price": 9.2,
+      "available": 57.44,
+      "lay": 9.6,
+      "depth": [
+        [
+          9.2,
+          57.44
+        ],
+        [
+          9,
+          80.21
+        ],
+        [
+          8.8,
+          106.02
+        ]
+      ],
+      "status": "placed",
+      "stake": 1.41,
+      "matched": 1.41
     }
   ],
-  "updatedAt": "2026-12-14T15:00:52.671Z",
+  "updatedAt": "2026-12-14T15:10:46.360Z",
   "bankPeak": 109.65222
 }
