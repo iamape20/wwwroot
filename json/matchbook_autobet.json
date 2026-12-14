@@ -2,7 +2,7 @@
   "mode": "DRY RUN",
   "startedAt": "2026-10-29T08:35:35.463Z",
   "startPot": 100,
-  "pot": 116.16,
+  "pot": 113.26,
   "bets": [
     {
       "id": "2026-10-30|Uttoxeter|13:07",
@@ -4372,7 +4372,11 @@
       ],
       "status": "placed",
       "stake": 2.9,
-      "matched": 2.9
+      "matched": 2.9,
+      "result": "lost",
+      "pl": -2.9,
+      "potAfter": 113.26,
+      "settledAt": "2026-12-14T12:40:59.138Z"
     },
     {
       "id": "2026-12-14|Plumpton|12:30",
@@ -4409,8 +4413,46 @@
       "status": "placed",
       "stake": 5.8,
       "matched": 5.8
+    },
+    {
+      "id": "2026-12-14|Naas|12:50|TRIP|HANSELTHEPURSE",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-12-14",
+      "course": "Naas",
+      "time": "12:50",
+      "horse": "HANSEL THE PURSE",
+      "decidedAt": "2026-12-14T12:40:59.799Z",
+      "minutesBeforeOff": 9,
+      "potBefore": 113.26,
+      "claude": {
+        "action": "skip",
+        "reason": "The race comment matched only because it says the horse did not look suited by the drop in trip at Cork last time, so it is not a genuine trip-drop runner."
+      },
+      "eventId": "35111765703601002",
+      "marketId": "35111765836101002",
+      "runnerId": "35111765837609002",
+      "price": 9,
+      "available": 5.11,
+      "lay": 9.2,
+      "depth": [
+        [
+          9,
+          5.11
+        ],
+        [
+          8.8,
+          46.3
+        ],
+        [
+          8.6,
+          58.16
+        ]
+      ],
+      "status": "skipped",
+      "reason": "Claude decided not to bet: The race comment matched only because it says the horse did not look suited by the drop in trip at Cork last time, so it is not a genuine trip-drop runner."
     }
   ],
-  "updatedAt": "2026-12-14T12:31:16.456Z",
+  "updatedAt": "2026-12-14T12:40:59.800Z",
   "bankPeak": 109.65222
 }
