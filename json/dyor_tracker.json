@@ -26593,10 +26593,16 @@
       "fav": {
         "horse": "MES CHERS FRERES",
         "price": "8/11",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "1/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-14T13:11:17.666Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "5/4"
     },
     {
       "id": "2026-12-14|Plumpton|13:30",
@@ -26635,10 +26641,29 @@
       },
       "recordedAt": "2026-12-14T13:31:06.819Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-14|Naas|13:50",
+      "date": "2026-12-14",
+      "course": "Naas",
+      "time": "13:50",
+      "horse": "LUXOR LOVE",
+      "price": "8/15",
+      "runners": 11,
+      "liveHorse": "LUXOR LOVE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "LUXOR LOVE",
+        "price": "8/15",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-14T13:40:59.748Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 968,
+    "recorded": 969,
     "pick": {
       "settled": 963,
       "won": 204,
@@ -26646,10 +26671,10 @@
       "roi": -14.2
     },
     "favourite": {
-      "settled": 959,
+      "settled": 960,
       "won": 328,
-      "pl": -55.12,
-      "roi": -5.7
+      "pl": -56.12,
+      "roi": -5.8
     },
     "agree": {
       "settled": 293,
