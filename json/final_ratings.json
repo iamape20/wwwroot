@@ -4421,8 +4421,8 @@
               },
               "sample_size": 25
             },
-            "v2_score": 54.1,
-            "power_rating": 54.1,
+            "v2_score": 53.6,
+            "power_rating": 53.6,
             "confidence": 54,
             "confidence_grade": "MODERATE",
             "rating_breakdown": {
@@ -4432,14 +4432,14 @@
                 "weighted": 10.8
               },
               "context": {
-                "score": 42,
+                "score": 47,
                 "weight": 0.15,
-                "weighted": 6.3
+                "weighted": 7.05
               },
               "market": {
-                "score": 80,
+                "score": 74,
                 "weight": 0.2,
-                "weighted": 16
+                "weighted": 14.8
               },
               "verdict": {
                 "score": 60,
@@ -4475,13 +4475,14 @@
               },
               "context": {
                 "engine": "context",
-                "score": 42,
+                "score": 47,
                 "confidence": "Low",
                 "reasons": [
                   "2 wins",
                   "10 places",
                   "Ran 13 days ago",
-                  "Trainer hot form: 23/46 placed last 14 days"
+                  "Trainer hot form: 23/46 placed last 14 days",
+                  "Booked jockey previously won on this horse (market rank 5)"
                 ],
                 "metrics": {
                   "averageOR": 66,
@@ -4491,19 +4492,19 @@
                   "daysSinceRun": 13,
                   "trainerFormPoints": 7,
                   "jockeyOnDebutantPoints": 0,
-                  "jockeyWonOutsiderPoints": 0
+                  "jockeyWonOutsiderPoints": 5
                 }
               },
               "market": {
                 "engine": "market",
-                "score": 80,
+                "score": 74,
                 "confidence": "Medium",
                 "reasons": [
-                  "Market Rank 4",
+                  "Market Rank 5",
                   "Odds 12/1"
                 ],
                 "metrics": {
-                  "rank": 4,
+                  "rank": 5,
                   "odds": "12/1",
                   "decimal_odds": 13,
                   "favourite": false,
@@ -4670,7 +4671,7 @@
             "checklist_points": "9.1/18.5",
             "checklist_earned_points": 9.1,
             "stat_rating": 10.7,
-            "meta_rating": 8.3,
+            "meta_rating": 6.52,
             "trainer_trend": "flat",
             "form_chance": 0.13,
             "form_facts": {
@@ -4716,7 +4717,7 @@
             "jockey_claim": 0,
             "current_class": "5",
             "ride_status": "RUNNER",
-            "current_odds": "14/1",
+            "current_odds": "11/1",
             "historical_odds": [],
             "race_history_stats": [
               {
@@ -5078,8 +5079,8 @@
               },
               "sample_size": 8
             },
-            "v2_score": 47.3,
-            "power_rating": 47.3,
+            "v2_score": 48.5,
+            "power_rating": 48.5,
             "confidence": 54,
             "confidence_grade": "MODERATE",
             "rating_breakdown": {
@@ -5094,9 +5095,9 @@
                 "weighted": 4.35
               },
               "market": {
-                "score": 74,
+                "score": 80,
                 "weight": 0.2,
-                "weighted": 14.8
+                "weighted": 16
               },
               "verdict": {
                 "score": 40,
@@ -5153,16 +5154,16 @@
               },
               "market": {
                 "engine": "market",
-                "score": 74,
+                "score": 80,
                 "confidence": "Medium",
                 "reasons": [
-                  "Market Rank 5",
-                  "Odds 14/1"
+                  "Market Rank 4",
+                  "Odds 11/1"
                 ],
                 "metrics": {
-                  "rank": 5,
-                  "odds": "14/1",
-                  "decimal_odds": 15,
+                  "rank": 4,
+                  "odds": "11/1",
+                  "decimal_odds": 12,
                   "favourite": false,
                   "runners_with_prices": 6
                 }
@@ -5287,7 +5288,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "7/1 → 14/1 (26 snapshots)"
+                "evidence": "7/1 → 11/1 (26 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -5323,7 +5324,7 @@
             "checklist_points": "8.2/20.5",
             "checklist_earned_points": 8.2,
             "stat_rating": 9.21,
-            "meta_rating": 3.84,
+            "meta_rating": 5.88,
             "trainer_trend": "flat",
             "form_chance": 0.12,
             "form_facts": {
@@ -5369,7 +5370,7 @@
             "jockey_claim": 0,
             "current_class": "5",
             "ride_status": "RUNNER",
-            "current_odds": "6/1",
+            "current_odds": "13/2",
             "historical_odds": [],
             "race_history_stats": [
               {
@@ -6248,12 +6249,12 @@
                 "confidence": "High",
                 "reasons": [
                   "Market Rank 3",
-                  "Odds 6/1"
+                  "Odds 13/2"
                 ],
                 "metrics": {
                   "rank": 3,
-                  "odds": "6/1",
-                  "decimal_odds": 7,
+                  "odds": "13/2",
+                  "decimal_odds": 7.5,
                   "favourite": false,
                   "runners_with_prices": 6
                 }
@@ -6379,7 +6380,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "9/2 → 6/1 (26 snapshots)"
+                "evidence": "9/2 → 13/2 (26 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -6414,7 +6415,7 @@
             "checklist_points": "5.75/20.5",
             "checklist_earned_points": 5.75,
             "stat_rating": 8.49,
-            "meta_rating": 6.92,
+            "meta_rating": 5.81,
             "trainer_trend": "hot",
             "form_chance": 0.206,
             "form_facts": {
@@ -12467,7 +12468,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "13/8",
+            "current_odds": "6/4",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -12646,12 +12647,12 @@
                 "confidence": "High",
                 "reasons": [
                   "Market Rank 2",
-                  "Odds 13/8"
+                  "Odds 6/4"
                 ],
                 "metrics": {
                   "rank": 2,
-                  "odds": "13/8",
-                  "decimal_odds": 2.625,
+                  "odds": "6/4",
+                  "decimal_odds": 2.5,
                   "favourite": false,
                   "runners_with_prices": 8
                 }
@@ -12780,8 +12781,8 @@
               "marketMove": {
                 "points": 0,
                 "max": 1,
-                "answer": "Drifter",
-                "evidence": "11/8 → 13/8 (26 snapshots)"
+                "answer": "Steady",
+                "evidence": "11/8 → 6/4 (26 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -13260,7 +13261,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "7/1",
+            "current_odds": "15/2",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -13391,12 +13392,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 4",
-                  "Odds 7/1"
+                  "Odds 15/2"
                 ],
                 "metrics": {
                   "rank": 4,
-                  "odds": "7/1",
-                  "decimal_odds": 8,
+                  "odds": "15/2",
+                  "decimal_odds": 8.5,
                   "favourite": false,
                   "runners_with_prices": 8
                 }
@@ -13526,7 +13527,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Steamer",
-                "evidence": "11/1 → 7/1 (26 snapshots)"
+                "evidence": "11/1 → 15/2 (26 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -13608,7 +13609,7 @@
             "jockey_claim": 5,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "40/1",
+            "current_odds": "50/1",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -13823,12 +13824,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 5",
-                  "Odds 40/1"
+                  "Odds 50/1"
                 ],
                 "metrics": {
                   "rank": 5,
-                  "odds": "40/1",
-                  "decimal_odds": 41,
+                  "odds": "50/1",
+                  "decimal_odds": 51,
                   "favourite": false,
                   "runners_with_prices": 8
                 }
@@ -13844,7 +13845,7 @@
                 }
               }
             },
-            "checklist_rating": 46,
+            "checklist_rating": 40.3,
             "checklist_breakdown": {
               "class": {
                 "points": 0,
@@ -13952,10 +13953,10 @@
                 "note": "Not a debutant - see jockey/jockeyForm instead"
               },
               "marketMove": {
-                "points": 1,
+                "points": 0,
                 "max": 1,
-                "answer": "Steamer",
-                "evidence": "50/1 → 40/1 (26 snapshots)"
+                "answer": "Steady",
+                "evidence": "50/1 → 50/1 (26 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -13988,8 +13989,8 @@
               "weightAdvantage": 4,
               "combined": null
             },
-            "checklist_points": "8.05/17.5",
-            "checklist_earned_points": 8.05,
+            "checklist_points": "7.05/17.5",
+            "checklist_earned_points": 7.05,
             "stat_rating": 9.6,
             "meta_rating": 6.87,
             "trainer_trend": "flat",
@@ -14037,7 +14038,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "200/1",
+            "current_odds": "150/1",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -14167,12 +14168,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 8",
-                  "Odds 200/1"
+                  "Odds 150/1"
                 ],
                 "metrics": {
                   "rank": 8,
-                  "odds": "200/1",
-                  "decimal_odds": 201,
+                  "odds": "150/1",
+                  "decimal_odds": 151,
                   "favourite": false,
                   "runners_with_prices": 8
                 }
@@ -14301,7 +14302,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "40/1 → 200/1 (26 snapshots)"
+                "evidence": "40/1 → 150/1 (26 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -14816,7 +14817,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "50/1",
+            "current_odds": "66/1",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -14993,12 +14994,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 6",
-                  "Odds 50/1"
+                  "Odds 66/1"
                 ],
                 "metrics": {
                   "rank": 6,
-                  "odds": "50/1",
-                  "decimal_odds": 51,
+                  "odds": "66/1",
+                  "decimal_odds": 67,
                   "favourite": false,
                   "runners_with_prices": 8
                 }
@@ -15126,7 +15127,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Steamer",
-                "evidence": "100/1 → 50/1 (26 snapshots)"
+                "evidence": "100/1 → 66/1 (26 snapshots)"
               },
               "winningMark": {
                 "points": 0,
