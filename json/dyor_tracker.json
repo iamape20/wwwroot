@@ -28022,10 +28022,16 @@
       "fav": {
         "horse": "COLLECTIVE POWER",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "15/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-16T16:21:19.826Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "11/4"
     },
     {
       "id": "2026-12-16|Kempton|16:45",
@@ -28064,10 +28070,29 @@
       },
       "recordedAt": "2026-12-16T16:31:33.593Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-16|Dundalk|17:00",
+      "date": "2026-12-16",
+      "course": "Dundalk",
+      "time": "17:00",
+      "horse": "CLOSEFIELD BEAU",
+      "price": "3/1",
+      "runners": 14,
+      "liveHorse": "CLOSEFIELD BEAU",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "CLOSEFIELD BEAU",
+        "price": "3/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-16T16:51:10.588Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1021,
+    "recorded": 1022,
     "pick": {
       "settled": 1011,
       "won": 209,
@@ -28075,10 +28100,10 @@
       "roi": -16.2
     },
     "favourite": {
-      "settled": 1006,
+      "settled": 1007,
       "won": 343,
-      "pl": -62.45,
-      "roi": -6.2
+      "pl": -63.45,
+      "roi": -6.3
     },
     "agree": {
       "settled": 305,
