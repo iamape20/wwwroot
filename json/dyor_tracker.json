@@ -28355,10 +28355,18 @@
       "fav": {
         "horse": "CELESTIAL ORDER",
         "price": "4/5",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/6",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-16T18:50:55.047Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/6",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-16|Kempton|19:15",
@@ -28378,27 +28386,46 @@
       },
       "recordedAt": "2026-12-16T19:01:02.720Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-16|Dundalk|19:30",
+      "date": "2026-12-16",
+      "course": "Dundalk",
+      "time": "19:30",
+      "horse": "THEORIST",
+      "price": "9/4",
+      "runners": 12,
+      "liveHorse": "TESTAVERDE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "TESTAVERDE",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-16T19:20:46.903Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1033,
+    "recorded": 1034,
     "pick": {
-      "settled": 1019,
+      "settled": 1020,
       "won": 209,
-      "pl": -171.78,
+      "pl": -172.78,
       "roi": -16.9
     },
     "favourite": {
-      "settled": 1015,
+      "settled": 1016,
       "won": 343,
-      "pl": -71.45,
-      "roi": -7
+      "pl": -72.45,
+      "roi": -7.1
     },
     "agree": {
-      "settled": 308,
+      "settled": 309,
       "won": 119,
-      "pl": -15.18,
-      "roi": -4.9
+      "pl": -16.18,
+      "roi": -5.2
     },
     "disagree": {
       "settled": 711,
