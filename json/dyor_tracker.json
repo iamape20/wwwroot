@@ -27839,10 +27839,18 @@
       "fav": {
         "horse": "PLATIN MOON",
         "price": "13/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-16T14:51:19.338Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-16|Southwell|15:10",
@@ -27862,27 +27870,46 @@
       },
       "recordedAt": "2026-12-16T15:01:21.241Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-16|Newbury|15:20",
+      "date": "2026-12-16",
+      "course": "Newbury",
+      "time": "15:20",
+      "horse": "KARALEE'S LEGACY",
+      "price": "9/1",
+      "runners": 11,
+      "liveHorse": "SARAH'S SURPRISE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SARAH'S SURPRISE",
+        "price": "4/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-16T15:11:28.880Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1013,
+    "recorded": 1014,
     "pick": {
-      "settled": 1005,
+      "settled": 1006,
       "won": 209,
-      "pl": -157.78,
-      "roi": -15.7
+      "pl": -158.78,
+      "roi": -15.8
     },
     "favourite": {
-      "settled": 1001,
+      "settled": 1002,
       "won": 343,
-      "pl": -57.45,
-      "roi": -5.7
+      "pl": -58.45,
+      "roi": -5.8
     },
     "agree": {
-      "settled": 303,
+      "settled": 304,
       "won": 119,
-      "pl": -10.18,
-      "roi": -3.4
+      "pl": -11.18,
+      "roi": -3.7
     },
     "disagree": {
       "settled": 702,
