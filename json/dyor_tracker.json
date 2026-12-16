@@ -27787,10 +27787,16 @@
       "fav": {
         "horse": "SIGLIOSA",
         "price": "7/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "15/8"
       },
       "recordedAt": "2026-12-16T14:21:20.851Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-16|Newbury|14:45",
@@ -27810,15 +27816,34 @@
       },
       "recordedAt": "2026-12-16T14:31:23.278Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-16|Ayr|14:58",
+      "date": "2026-12-16",
+      "course": "Ayr",
+      "time": "14:58",
+      "horse": "PLATIN MOON",
+      "price": "13/8",
+      "runners": 7,
+      "liveHorse": "PLATIN MOON",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "PLATIN MOON",
+        "price": "13/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-16T14:51:19.338Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1011,
+    "recorded": 1012,
     "pick": {
-      "settled": 1003,
+      "settled": 1004,
       "won": 209,
-      "pl": -155.78,
-      "roi": -15.5
+      "pl": -156.78,
+      "roi": -15.6
     },
     "favourite": {
       "settled": 1000,
@@ -27833,10 +27858,10 @@
       "roi": -3.4
     },
     "disagree": {
-      "settled": 700,
+      "settled": 701,
       "won": 90,
-      "pl": -145.6,
-      "roi": -20.8
+      "pl": -146.6,
+      "roi": -20.9
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
