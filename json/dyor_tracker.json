@@ -28282,10 +28282,14 @@
       "fav": {
         "horse": "LION'S PRIDE",
         "price": "4/5",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "8/11"
       },
       "recordedAt": "2026-12-16T18:01:02.350Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "8/11"
     },
     {
       "id": "2026-12-16|Dundalk|18:30",
@@ -28305,10 +28309,29 @@
       },
       "recordedAt": "2026-12-16T18:20:57.662Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-16|Kempton|18:45",
+      "date": "2026-12-16",
+      "course": "Kempton",
+      "time": "18:45",
+      "horse": "WARRIOR MODE",
+      "price": "15/2",
+      "runners": 11,
+      "liveHorse": "TEX",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "TEX",
+        "price": "5/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-16T18:31:08.917Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1030,
+    "recorded": 1031,
     "pick": {
       "settled": 1018,
       "won": 209,
