@@ -27483,10 +27483,18 @@
       "fav": {
         "horse": "MATURE",
         "price": "1/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/6",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-16T11:51:26.835Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-16|Ayr|12:15",
@@ -27506,21 +27514,40 @@
       },
       "recordedAt": "2026-12-16T12:02:11.949Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-16|Newbury|12:30",
+      "date": "2026-12-16",
+      "course": "Newbury",
+      "time": "12:30",
+      "horse": "FRIENDLY GLANCE",
+      "price": "3/1",
+      "runners": 19,
+      "liveHorse": "FRIENDLY GLANCE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "FRIENDLY GLANCE",
+        "price": "3/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-16T12:21:19.632Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 999,
+    "recorded": 1000,
     "pick": {
-      "settled": 995,
+      "settled": 996,
       "won": 209,
-      "pl": -147.78,
+      "pl": -148.78,
       "roi": -14.9
     },
     "favourite": {
-      "settled": 994,
+      "settled": 995,
       "won": 343,
-      "pl": -50.45,
-      "roi": -5.1
+      "pl": -51.45,
+      "roi": -5.2
     },
     "agree": {
       "settled": 301,
@@ -27529,10 +27556,10 @@
       "roi": -2.7
     },
     "disagree": {
-      "settled": 694,
+      "settled": 695,
       "won": 90,
-      "pl": -139.6,
-      "roi": -20.1
+      "pl": -140.6,
+      "roi": -20.2
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
