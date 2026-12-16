@@ -28436,10 +28436,14 @@
       "fav": {
         "horse": "ANNAF",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "1/1"
       },
       "recordedAt": "2026-12-16T19:30:43.407Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "1/1"
     },
     {
       "id": "2026-12-16|Dundalk|20:00",
@@ -28459,10 +28463,29 @@
       },
       "recordedAt": "2026-12-16T19:50:56.204Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-16|Kempton|20:15",
+      "date": "2026-12-16",
+      "course": "Kempton",
+      "time": "20:15",
+      "horse": "SUPERSTORM",
+      "price": "10/3",
+      "runners": 11,
+      "liveHorse": "MIDDLETON VIEW",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MIDDLETON VIEW",
+        "price": "3/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-16T20:00:43.397Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1036,
+    "recorded": 1037,
     "pick": {
       "settled": 1022,
       "won": 209,
