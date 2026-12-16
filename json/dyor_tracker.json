@@ -28047,10 +28047,18 @@
       "fav": {
         "horse": "DRINK FREE",
         "price": "1/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "6/5",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-16T16:31:33.540Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "6/5",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-16|Southwell|16:40",
@@ -28066,10 +28074,16 @@
       "fav": {
         "horse": "RIDGER",
         "price": "13/8",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "7/4"
       },
       "recordedAt": "2026-12-16T16:31:33.593Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "20/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-16|Dundalk|17:00",
@@ -28089,33 +28103,71 @@
       },
       "recordedAt": "2026-12-16T16:51:10.588Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-16|Kempton|17:15",
+      "date": "2026-12-16",
+      "course": "Kempton",
+      "time": "17:15",
+      "horse": "MALDIVES",
+      "price": "9/2",
+      "runners": 5,
+      "liveHorse": "DANSEUSE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "DANSEUSE",
+        "price": "11/10",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-16T17:01:09.749Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-16|Southwell|17:10",
+      "date": "2026-12-16",
+      "course": "Southwell",
+      "time": "17:10",
+      "horse": "KING OF YORK",
+      "price": "9/2",
+      "runners": 12,
+      "liveHorse": "QAZAQ",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "QAZAQ",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-16T17:01:10.014Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1022,
+    "recorded": 1024,
     "pick": {
-      "settled": 1011,
+      "settled": 1013,
       "won": 209,
-      "pl": -163.78,
-      "roi": -16.2
+      "pl": -165.78,
+      "roi": -16.4
     },
     "favourite": {
-      "settled": 1007,
+      "settled": 1008,
       "won": 343,
-      "pl": -63.45,
-      "roi": -6.3
+      "pl": -64.45,
+      "roi": -6.4
     },
     "agree": {
-      "settled": 305,
+      "settled": 306,
       "won": 119,
-      "pl": -12.18,
-      "roi": -4
+      "pl": -13.18,
+      "roi": -4.3
     },
     "disagree": {
-      "settled": 706,
+      "settled": 707,
       "won": 90,
-      "pl": -151.6,
-      "roi": -21.5
+      "pl": -152.6,
+      "roi": -21.6
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
