@@ -28255,10 +28255,18 @@
       "fav": {
         "horse": "DESERT OF THE SEA",
         "price": "10/3",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "10/3",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-16T17:51:01.913Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "10/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-16|Kempton|18:15",
@@ -28278,20 +28286,39 @@
       },
       "recordedAt": "2026-12-16T18:01:02.350Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-16|Dundalk|18:30",
+      "date": "2026-12-16",
+      "course": "Dundalk",
+      "time": "18:30",
+      "horse": "UNA MATATA",
+      "price": "8/1",
+      "runners": 14,
+      "liveHorse": "SEDRO WOOLLEY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SEDRO WOOLLEY",
+        "price": "11/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-16T18:20:57.662Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1029,
+    "recorded": 1030,
     "pick": {
-      "settled": 1017,
+      "settled": 1018,
       "won": 209,
-      "pl": -169.78,
-      "roi": -16.7
+      "pl": -170.78,
+      "roi": -16.8
     },
     "favourite": {
-      "settled": 1013,
+      "settled": 1014,
       "won": 343,
-      "pl": -69.45,
+      "pl": -70.45,
       "roi": -6.9
     },
     "agree": {
@@ -28301,10 +28328,10 @@
       "roi": -4.9
     },
     "disagree": {
-      "settled": 709,
+      "settled": 710,
       "won": 90,
-      "pl": -154.6,
-      "roi": -21.8
+      "pl": -155.6,
+      "roi": -21.9
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
