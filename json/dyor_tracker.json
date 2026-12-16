@@ -28203,10 +28203,18 @@
       "fav": {
         "horse": "DUST COVER",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "2/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-16T17:31:12.287Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "2/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-16|Southwell|17:40",
@@ -28251,27 +28259,46 @@
       },
       "recordedAt": "2026-12-16T17:51:01.913Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-16|Kempton|18:15",
+      "date": "2026-12-16",
+      "course": "Kempton",
+      "time": "18:15",
+      "horse": "LION'S PRIDE",
+      "price": "4/5",
+      "runners": 5,
+      "liveHorse": "LION'S PRIDE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "LION'S PRIDE",
+        "price": "4/5",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-16T18:01:02.350Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1028,
+    "recorded": 1029,
     "pick": {
-      "settled": 1016,
+      "settled": 1017,
       "won": 209,
-      "pl": -168.78,
-      "roi": -16.6
+      "pl": -169.78,
+      "roi": -16.7
     },
     "favourite": {
-      "settled": 1012,
+      "settled": 1013,
       "won": 343,
-      "pl": -68.45,
-      "roi": -6.8
+      "pl": -69.45,
+      "roi": -6.9
     },
     "agree": {
-      "settled": 307,
+      "settled": 308,
       "won": 119,
-      "pl": -14.18,
-      "roi": -4.6
+      "pl": -15.18,
+      "roi": -4.9
     },
     "disagree": {
       "settled": 709,
