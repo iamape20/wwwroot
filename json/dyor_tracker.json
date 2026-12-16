@@ -27970,10 +27970,16 @@
       "fav": {
         "horse": "DASHING DONKEY",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "7/4"
       },
       "recordedAt": "2026-12-16T16:01:33.970Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-16|Southwell|16:10",
@@ -28020,15 +28026,53 @@
       },
       "recordedAt": "2026-12-16T16:21:19.826Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-16|Kempton|16:45",
+      "date": "2026-12-16",
+      "course": "Kempton",
+      "time": "16:45",
+      "horse": "DRINK FREE",
+      "price": "1/1",
+      "runners": 10,
+      "liveHorse": "DRINK FREE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "DRINK FREE",
+        "price": "1/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-16T16:31:33.540Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-16|Southwell|16:40",
+      "date": "2026-12-16",
+      "course": "Southwell",
+      "time": "16:40",
+      "horse": "FOOLS RUSH IN",
+      "price": "16/1",
+      "runners": 12,
+      "liveHorse": "RIDGER",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "RIDGER",
+        "price": "13/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-16T16:31:33.593Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1019,
+    "recorded": 1021,
     "pick": {
-      "settled": 1010,
+      "settled": 1011,
       "won": 209,
-      "pl": -162.78,
-      "roi": -16.1
+      "pl": -163.78,
+      "roi": -16.2
     },
     "favourite": {
       "settled": 1006,
@@ -28043,12 +28087,12 @@
       "roi": -4
     },
     "disagree": {
-      "settled": 705,
+      "settled": 706,
       "won": 90,
-      "pl": -150.6,
-      "roi": -21.4
+      "pl": -151.6,
+      "roi": -21.5
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
-  "lastBackfill": 1797427888591
+  "lastBackfill": 1797438693599
 }
