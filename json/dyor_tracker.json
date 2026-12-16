@@ -27920,10 +27920,18 @@
       "fav": {
         "horse": "CONTAIN YOURSELF",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "15/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-16T15:21:10.886Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "15/8",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-16|Southwell|15:40",
@@ -27939,31 +27947,35 @@
       "fav": {
         "horse": "ASIAN JOURNEY",
         "price": "5/6",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "1/1"
       },
       "recordedAt": "2026-12-16T15:31:18.000Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "1/1"
     }
   ],
   "stats": {
     "recorded": 1016,
     "pick": {
-      "settled": 1008,
+      "settled": 1009,
       "won": 209,
-      "pl": -160.78,
+      "pl": -161.78,
       "roi": -16
     },
     "favourite": {
-      "settled": 1004,
+      "settled": 1005,
       "won": 343,
-      "pl": -60.45,
-      "roi": -6
+      "pl": -61.45,
+      "roi": -6.1
     },
     "agree": {
-      "settled": 304,
+      "settled": 305,
       "won": 119,
-      "pl": -11.18,
-      "roi": -3.7
+      "pl": -12.18,
+      "roi": -4
     },
     "disagree": {
       "settled": 704,
