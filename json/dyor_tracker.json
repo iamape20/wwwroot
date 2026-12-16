@@ -27689,10 +27689,14 @@
       "fav": {
         "horse": "GALATRONA",
         "price": "1/8",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "1/14"
       },
       "recordedAt": "2026-12-16T13:41:23.839Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "1/14"
     },
     {
       "id": "2026-12-16|Southwell|14:00",
@@ -27708,10 +27712,14 @@
       "fav": {
         "horse": "TEARDROPS",
         "price": "6/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "11/8"
       },
       "recordedAt": "2026-12-16T13:51:25.080Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "11/8"
     },
     {
       "id": "2026-12-16|Newbury|14:10",
@@ -27731,10 +27739,29 @@
       },
       "recordedAt": "2026-12-16T14:02:09.139Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-16|Ayr|14:23",
+      "date": "2026-12-16",
+      "course": "Ayr",
+      "time": "14:23",
+      "horse": "FOX'S FANCY",
+      "price": "6/1",
+      "runners": 13,
+      "liveHorse": "CAPTAIN BUTLER",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "CAPTAIN BUTLER",
+        "price": "3/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-16T14:11:23.335Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1008,
+    "recorded": 1009,
     "pick": {
       "settled": 1001,
       "won": 209,
