@@ -27591,10 +27591,14 @@
       "fav": {
         "horse": "RECKLESS SPENDING",
         "price": "6/5",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/4"
       },
       "recordedAt": "2026-12-16T12:51:21.140Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "5/4"
     },
     {
       "id": "2026-12-16|Ayr|13:17",
@@ -27614,10 +27618,48 @@
       },
       "recordedAt": "2026-12-16T13:11:33.338Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-16|Newbury|13:35",
+      "date": "2026-12-16",
+      "course": "Newbury",
+      "time": "13:35",
+      "horse": "EASTERN ROCK",
+      "price": "9/4",
+      "runners": 8,
+      "liveHorse": "MOULINS ROUGE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MOULINS ROUGE",
+        "price": "11/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-16T13:21:23.623Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-16|Southwell|13:27",
+      "date": "2026-12-16",
+      "course": "Southwell",
+      "time": "13:27",
+      "horse": "DADAWADA",
+      "price": "16/1",
+      "runners": 13,
+      "liveHorse": "NORTH COATES",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "NORTH COATES",
+        "price": "7/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-16T13:21:23.650Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1003,
+    "recorded": 1005,
     "pick": {
       "settled": 999,
       "won": 209,
