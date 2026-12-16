@@ -27537,10 +27537,18 @@
       "fav": {
         "horse": "FRIENDLY GLANCE",
         "price": "3/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/2",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-16T12:21:19.632Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-16|Ayr|12:45",
@@ -27560,27 +27568,46 @@
       },
       "recordedAt": "2026-12-16T12:31:41.080Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-16|Newbury|13:00",
+      "date": "2026-12-16",
+      "course": "Newbury",
+      "time": "13:00",
+      "horse": "RECKLESS SPENDING",
+      "price": "6/5",
+      "runners": 6,
+      "liveHorse": "RECKLESS SPENDING",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "RECKLESS SPENDING",
+        "price": "6/5",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-16T12:51:21.140Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1001,
+    "recorded": 1002,
     "pick": {
-      "settled": 997,
+      "settled": 998,
       "won": 209,
-      "pl": -149.78,
-      "roi": -15
+      "pl": -150.78,
+      "roi": -15.1
     },
     "favourite": {
-      "settled": 996,
+      "settled": 997,
       "won": 343,
-      "pl": -52.45,
-      "roi": -5.3
+      "pl": -53.45,
+      "roi": -5.4
     },
     "agree": {
-      "settled": 302,
+      "settled": 303,
       "won": 119,
-      "pl": -9.18,
-      "roi": -3
+      "pl": -10.18,
+      "roi": -3.4
     },
     "disagree": {
       "settled": 695,
