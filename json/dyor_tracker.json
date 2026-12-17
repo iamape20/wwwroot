@@ -29324,10 +29324,16 @@
       "fav": {
         "horse": "SEVENTEENOTHREE",
         "price": "7/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "9/4"
       },
       "recordedAt": "2026-12-17T14:41:21.841Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "15/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-17|Punchestown|14:57",
@@ -29404,15 +29410,34 @@
       },
       "recordedAt": "2026-12-17T15:01:05.029Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-17|Ffos Las|15:21",
+      "date": "2026-12-17",
+      "course": "Ffos Las",
+      "time": "15:21",
+      "horse": "ASK ERNIE",
+      "price": "10/1",
+      "runners": 14,
+      "liveHorse": "POSH PARK",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "POSH PARK",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-17T15:10:52.501Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1071,
+    "recorded": 1072,
     "pick": {
-      "settled": 1054,
+      "settled": 1055,
       "won": 220,
-      "pl": -159.03,
-      "roi": -15.1
+      "pl": -160.03,
+      "roi": -15.2
     },
     "favourite": {
       "settled": 1049,
@@ -29427,10 +29452,10 @@
       "roi": -5
     },
     "disagree": {
-      "settled": 733,
+      "settled": 734,
       "won": 95,
-      "pl": -142.92,
-      "roi": -19.5
+      "pl": -143.92,
+      "roi": -19.6
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
