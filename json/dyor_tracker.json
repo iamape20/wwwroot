@@ -28941,10 +28941,14 @@
       "fav": {
         "horse": "MERRY AWAY",
         "price": "10/11",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "11/10"
       },
       "recordedAt": "2026-12-17T13:11:36.128Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "11/10"
     },
     {
       "id": "2026-12-17|Punchestown|13:27",
@@ -29021,10 +29025,29 @@
       },
       "recordedAt": "2026-12-17T13:31:16.343Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-17|Ffos Las|13:51",
+      "date": "2026-12-17",
+      "course": "Ffos Las",
+      "time": "13:51",
+      "horse": "CATCH ON ME",
+      "price": "6/4",
+      "runners": 13,
+      "liveHorse": "CATCH ON ME",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "CATCH ON ME",
+        "price": "6/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-17T13:41:28.210Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1056,
+    "recorded": 1057,
     "pick": {
       "settled": 1044,
       "won": 220,
