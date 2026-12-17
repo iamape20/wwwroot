@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:41:22.021Z",
+  "generatedAt": "2026-12-17T12:51:38.285Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,19 +13,30 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
-      "course": "Punchestown",
-      "off": "12:27",
-      "horse": "RUM TUM TIGER"
-    },
-    {
+      "date": "2026-12-17",
       "course": "Catterick",
       "off": "12:34",
-      "horse": "CENTRAL COMMAND"
-    }
-  ],
-  "recent": [
+      "horse": "CENTRAL COMMAND",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
+    {
+      "date": "2026-12-17",
+      "course": "Punchestown",
+      "off": "12:27",
+      "horse": "RUM TUM TIGER",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-12-17",
       "course": "Lingfield",
@@ -168,32 +179,10 @@
       "bsp": 1.87,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-13",
-      "course": "Southwell",
-      "off": "12:55",
-      "horse": "COUNTY PROSPECT",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 1.49,
-      "pl": 0,
-      "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-13",
-      "course": "Carlisle",
-      "off": "12:02",
-      "horse": "RATTLIN HOME",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 1.35586589,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-17T12:41:21.883Z",
+    "updatedAt": "2026-12-17T12:51:38.118Z",
     "claude": {
       "races": 38,
       "won": 7,
