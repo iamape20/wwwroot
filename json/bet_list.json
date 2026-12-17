@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:51:45.458Z",
+  "generatedAt": "2026-12-17T12:02:00.091Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-17",
       "course": "Lingfield",
       "off": "11:40",
-      "horse": "QUAVO"
-    }
-  ],
-  "recent": [
+      "horse": "QUAVO",
+      "phase": "STOPPED",
+      "result": "won",
+      "bsp": null,
+      "pl": null,
+      "settledAt": null
+    },
     {
       "date": "2026-12-16",
       "course": "Dundalk",
@@ -174,21 +179,10 @@
       "bsp": 1.08,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-12",
-      "course": "Newcastle",
-      "off": "15:45",
-      "horse": "VIRTUOUS STAR",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 1.60104082,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-17T11:51:45.322Z",
+    "updatedAt": "2026-12-17T12:01:59.876Z",
     "claude": {
       "races": 38,
       "won": 7,
