@@ -29349,10 +29349,16 @@
       "fav": {
         "horse": "JONZAC",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "2/1"
       },
       "recordedAt": "2026-12-17T14:51:02.227Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "17/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-17|Catterick|15:04",
@@ -29368,10 +29374,16 @@
       "fav": {
         "horse": "TWILIGHT VEIL",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-17T14:51:02.244Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "3/1"
     },
     {
       "id": "2026-12-17|Exeter|15:15",
@@ -29406,10 +29418,18 @@
       "fav": {
         "horse": "ROMAN SPRING",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "6/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-17T15:01:05.029Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-17|Ffos Las|15:21",
@@ -29429,21 +29449,40 @@
       },
       "recordedAt": "2026-12-17T15:10:52.501Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-17|Punchestown|15:27",
+      "date": "2026-12-17",
+      "course": "Punchestown",
+      "time": "15:27",
+      "horse": "QUINLAN",
+      "price": "11/2",
+      "runners": 7,
+      "liveHorse": "AIRFORCE MARSHAL",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "AIRFORCE MARSHAL",
+        "price": "4/7",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-17T15:20:57.103Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1072,
+    "recorded": 1073,
     "pick": {
-      "settled": 1055,
+      "settled": 1057,
       "won": 220,
-      "pl": -160.03,
-      "roi": -15.2
+      "pl": -162.03,
+      "roi": -15.3
     },
     "favourite": {
-      "settled": 1049,
+      "settled": 1051,
       "won": 357,
-      "pl": -58.51,
-      "roi": -5.6
+      "pl": -60.51,
+      "roi": -5.8
     },
     "agree": {
       "settled": 321,
@@ -29452,10 +29491,10 @@
       "roi": -5
     },
     "disagree": {
-      "settled": 734,
+      "settled": 736,
       "won": 95,
-      "pl": -143.92,
-      "roi": -19.6
+      "pl": -145.92,
+      "roi": -19.8
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
