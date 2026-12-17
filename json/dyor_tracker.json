@@ -28820,10 +28820,14 @@
       "fav": {
         "horse": "PORT AND BRANDY",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "2/1"
       },
       "recordedAt": "2026-12-17T12:41:27.809Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "2/1"
     },
     {
       "id": "2026-12-17|Punchestown|12:57",
@@ -28900,10 +28904,29 @@
       },
       "recordedAt": "2026-12-17T13:01:28.505Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-17|Ffos Las|13:21",
+      "date": "2026-12-17",
+      "course": "Ffos Las",
+      "time": "13:21",
+      "horse": "MERRY AWAY",
+      "price": "10/11",
+      "runners": 15,
+      "liveHorse": "MERRY AWAY",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "MERRY AWAY",
+        "price": "10/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-17T13:11:36.128Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1051,
+    "recorded": 1052,
     "pick": {
       "settled": 1042,
       "won": 220,
