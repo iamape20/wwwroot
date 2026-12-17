@@ -28964,10 +28964,18 @@
       "fav": {
         "horse": "GALILEO SPRINGS",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-17T13:21:42.795Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-17|Catterick|13:34",
@@ -28983,10 +28991,16 @@
       "fav": {
         "horse": "RULE ME IN",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-17T13:21:42.817Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "4/1"
     },
     {
       "id": "2026-12-17|Exeter|13:45",
@@ -29021,10 +29035,18 @@
       "fav": {
         "horse": "DIGGER ONE",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/2",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-17T13:31:16.343Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-17|Ffos Las|13:51",
@@ -29044,33 +29066,71 @@
       },
       "recordedAt": "2026-12-17T13:41:28.210Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-17|Punchestown|13:57",
+      "date": "2026-12-17",
+      "course": "Punchestown",
+      "time": "13:57",
+      "horse": "WILD WILD WIND",
+      "price": "7/2",
+      "runners": 16,
+      "liveHorse": "WILD WILD WIND",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "WILD WILD WIND",
+        "price": "7/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-17T13:51:31.789Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-17|Catterick|14:04",
+      "date": "2026-12-17",
+      "course": "Catterick",
+      "time": "14:04",
+      "horse": "LONE STAR",
+      "price": "6/1",
+      "runners": 8,
+      "liveHorse": "MILADY DU BREUIL",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MILADY DU BREUIL",
+        "price": "11/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-17T13:51:31.813Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1057,
+    "recorded": 1059,
     "pick": {
-      "settled": 1044,
+      "settled": 1046,
       "won": 220,
-      "pl": -149.03,
-      "roi": -14.3
+      "pl": -151.03,
+      "roi": -14.4
     },
     "favourite": {
-      "settled": 1040,
+      "settled": 1043,
       "won": 357,
-      "pl": -49.51,
-      "roi": -4.8
+      "pl": -52.51,
+      "roi": -5
     },
     "agree": {
-      "settled": 319,
+      "settled": 320,
       "won": 125,
-      "pl": -14.1,
-      "roi": -4.4
+      "pl": -15.1,
+      "roi": -4.7
     },
     "disagree": {
-      "settled": 725,
+      "settled": 726,
       "won": 95,
-      "pl": -134.92,
-      "roi": -18.6
+      "pl": -135.92,
+      "roi": -18.7
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
