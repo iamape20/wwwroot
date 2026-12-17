@@ -29661,25 +29661,52 @@
       "fav": {
         "horse": "RED HAT EAGLE",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "2/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-17T19:20:54.863Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/1",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2026-12-17|Chelmsford City|20:00",
+      "date": "2026-12-17",
+      "course": "Chelmsford City",
+      "time": "20:00",
+      "horse": "SHALAA ASKER",
+      "price": "15/8",
+      "runners": 10,
+      "liveHorse": "REBEL PATH",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "REBEL PATH",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-17T19:50:47.969Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1080,
+    "recorded": 1081,
     "pick": {
-      "settled": 1064,
+      "settled": 1065,
       "won": 220,
-      "pl": -169.03,
-      "roi": -15.9
+      "pl": -170.03,
+      "roi": -16
     },
     "favourite": {
-      "settled": 1058,
+      "settled": 1059,
       "won": 357,
-      "pl": -67.51,
-      "roi": -6.4
+      "pl": -68.51,
+      "roi": -6.5
     },
     "agree": {
       "settled": 322,
@@ -29688,10 +29715,10 @@
       "roi": -5.3
     },
     "disagree": {
-      "settled": 742,
+      "settled": 743,
       "won": 95,
-      "pl": -151.92,
-      "roi": -20.5
+      "pl": -152.92,
+      "roi": -20.6
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
