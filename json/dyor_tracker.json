@@ -29222,10 +29222,16 @@
       "fav": {
         "horse": "LOVE SIGN D'AUNOU",
         "price": "4/7",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "4/7"
       },
       "recordedAt": "2026-12-17T14:21:17.305Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-17|Catterick|14:34",
@@ -29241,10 +29247,18 @@
       "fav": {
         "horse": "HANS LIPPERSHEY",
         "price": "6/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-17T14:21:17.334Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-17|Exeter|14:45",
@@ -29279,10 +29293,14 @@
       "fav": {
         "horse": "VEIL OF CLOUDS",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "15/8"
       },
       "recordedAt": "2026-12-17T14:30:59.750Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "15/8"
     },
     {
       "id": "2026-12-17|Ffos Las|14:51",
@@ -29302,33 +29320,71 @@
       },
       "recordedAt": "2026-12-17T14:41:21.841Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-17|Punchestown|14:57",
+      "date": "2026-12-17",
+      "course": "Punchestown",
+      "time": "14:57",
+      "horse": "TUDORISTA",
+      "price": "8/1",
+      "runners": 21,
+      "liveHorse": "JONZAC",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "JONZAC",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-17T14:51:02.227Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-17|Catterick|15:04",
+      "date": "2026-12-17",
+      "course": "Catterick",
+      "time": "15:04",
+      "horse": "KNOWONELIKESUS",
+      "price": "3/1",
+      "runners": 7,
+      "liveHorse": "TWILIGHT VEIL",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "TWILIGHT VEIL",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-17T14:51:02.244Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1067,
+    "recorded": 1069,
     "pick": {
-      "settled": 1051,
+      "settled": 1053,
       "won": 220,
-      "pl": -156.03,
-      "roi": -14.8
+      "pl": -158.03,
+      "roi": -15
     },
     "favourite": {
-      "settled": 1047,
+      "settled": 1048,
       "won": 357,
-      "pl": -56.51,
-      "roi": -5.4
+      "pl": -57.51,
+      "roi": -5.5
     },
     "agree": {
-      "settled": 320,
+      "settled": 321,
       "won": 125,
-      "pl": -15.1,
-      "roi": -4.7
+      "pl": -16.1,
+      "roi": -5
     },
     "disagree": {
-      "settled": 731,
+      "settled": 732,
       "won": 95,
-      "pl": -140.92,
-      "roi": -19.3
+      "pl": -141.92,
+      "roi": -19.4
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
