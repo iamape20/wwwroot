@@ -29070,10 +29070,14 @@
       "fav": {
         "horse": "CATCH ON ME",
         "price": "6/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "11/8"
       },
       "recordedAt": "2026-12-17T13:41:28.210Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "11/8"
     },
     {
       "id": "2026-12-17|Punchestown|13:57",
@@ -29150,10 +29154,29 @@
       },
       "recordedAt": "2026-12-17T14:02:09.091Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-17|Ffos Las|14:21",
+      "date": "2026-12-17",
+      "course": "Ffos Las",
+      "time": "14:21",
+      "horse": "ESPERTI",
+      "price": "12/1",
+      "runners": 18,
+      "liveHorse": "RIVER VOYAGE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "RIVER VOYAGE",
+        "price": "4/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-17T14:11:09.994Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1061,
+    "recorded": 1062,
     "pick": {
       "settled": 1047,
       "won": 220,
