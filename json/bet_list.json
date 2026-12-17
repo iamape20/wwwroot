@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:40:49.352Z",
+  "generatedAt": "2026-12-17T15:50:45.954Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,19 +13,24 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
-    {
-      "course": "Punchestown",
-      "off": "15:27",
-      "horse": "AIRFORCE MARSHAL"
-    }
-  ],
+  "awaitingResult": [],
   "recent": [
     {
       "date": "2026-12-17",
       "course": "Ffos Las",
       "off": "15:21",
       "horse": "POSH PARK",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
+    {
+      "date": "2026-12-17",
+      "course": "Punchestown",
+      "off": "15:27",
+      "horse": "AIRFORCE MARSHAL",
       "phase": "STOPPED",
       "result": "lost",
       "bsp": null,
@@ -174,21 +179,10 @@
       "bsp": null,
       "pl": 0,
       "settledAt": "lost"
-    },
-    {
-      "date": "2026-12-14",
-      "course": "Naas",
-      "off": "12:50",
-      "horse": "NOON BLU DODVILLE",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 2.74,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-17T15:40:49.214Z",
+    "updatedAt": "2026-12-17T15:50:45.840Z",
     "claude": {
       "races": 38,
       "won": 7,
