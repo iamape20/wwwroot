@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:10:50.822Z",
+  "generatedAt": "2026-12-17T18:20:47.010Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-17",
       "course": "Chelmsford City",
       "off": "18:00",
-      "horse": "EZZ AL LEITH"
-    }
-  ],
-  "recent": [
+      "horse": "EZZ AL LEITH",
+      "phase": "STOPPED",
+      "result": "won",
+      "bsp": null,
+      "pl": null,
+      "settledAt": null
+    },
     {
       "date": "2026-12-17",
       "course": "Chelmsford City",
@@ -174,21 +179,10 @@
       "bsp": null,
       "pl": 0,
       "settledAt": "lost"
-    },
-    {
-      "date": "2026-12-14",
-      "course": "Wolverhampton",
-      "off": "17:00",
-      "horse": "MR ROCCO",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 1.82,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-17T18:10:50.684Z",
+    "updatedAt": "2026-12-17T18:20:46.880Z",
     "claude": {
       "races": 38,
       "won": 7,
