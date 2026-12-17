@@ -1,36 +1,38 @@
 {
-  "date": "2026-12-16",
-  "builtAt": "2026-12-16T09:01:05.841Z",
-  "strong": [
-    {
-      "horse": "NATHAN DU CHENET",
-      "course": "Ayr",
-      "time": "12:15",
-      "rating": "85.4",
-      "margin": "30.0",
-      "marginValue": 30.000000000000007,
-      "confidence": 75,
-      "meetingId": "123160",
-      "raceIndex": 0,
-      "pickLead": 30.000000000000007,
-      "topRatedName": "NAVY SEALS"
-    }
-  ],
+  "date": "2026-12-17",
+  "builtAt": "2026-12-17T02:40:31.682Z",
+  "strong": [],
   "moderate": [
     {
-      "horse": "GALATRONA",
-      "course": "Ayr",
-      "time": "13:48",
-      "rating": "89.5",
-      "margin": "24.5",
-      "marginValue": 24.5,
-      "confidence": 84,
-      "meetingId": "123160",
-      "raceIndex": 3,
-      "pickLead": 24.5,
-      "topRatedName": "LOVEATFIRSTGLANCE"
+      "horse": "BULGADEN CASTLE",
+      "course": "Punchestown",
+      "time": "12:57",
+      "rating": "74.8",
+      "margin": "19.1",
+      "marginValue": 19.099999999999994,
+      "confidence": 80,
+      "meetingId": "123157",
+      "raceIndex": 1,
+      "pickLead": 19.099999999999994,
+      "topRatedName": "PETIT SECRET"
     }
   ],
-  "dailyDouble": [],
-  "pickMode": "none"
+  "dailyDouble": [
+    {
+      "horse": "BULGADEN CASTLE",
+      "course": "Punchestown",
+      "time": "12:57",
+      "rating": "74.8",
+      "margin": "19.1",
+      "marginValue": 19.1,
+      "confidence": 80,
+      "meetingId": "123157",
+      "raceIndex": 1,
+      "tier": "Moderate",
+      "pickLead": 19.099999999999994,
+      "topRatedName": "PETIT SECRET",
+      "nap": true
+    }
+  ],
+  "pickMode": "single"
 }
