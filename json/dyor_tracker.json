@@ -29016,10 +29016,18 @@
       "fav": {
         "horse": "HOTISSIMO",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "15/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-17T13:31:16.285Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "10/3",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-17|Lingfield|13:40",
@@ -29104,21 +29112,59 @@
       },
       "recordedAt": "2026-12-17T13:51:31.813Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-17|Exeter|14:15",
+      "date": "2026-12-17",
+      "course": "Exeter",
+      "time": "14:15",
+      "horse": "CHARLES RITZ",
+      "price": "7/2",
+      "runners": 5,
+      "liveHorse": "MUSKOKA",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MUSKOKA",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-17T14:02:09.053Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-17|Lingfield|14:10",
+      "date": "2026-12-17",
+      "course": "Lingfield",
+      "time": "14:10",
+      "horse": "CREDIT FORGEDD IT",
+      "price": "2/1",
+      "runners": 5,
+      "liveHorse": "DARK MANDATE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "DARK MANDATE",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-17T14:02:09.091Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1059,
+    "recorded": 1061,
     "pick": {
-      "settled": 1046,
+      "settled": 1047,
       "won": 220,
-      "pl": -151.03,
-      "roi": -14.4
+      "pl": -152.03,
+      "roi": -14.5
     },
     "favourite": {
-      "settled": 1043,
+      "settled": 1044,
       "won": 357,
-      "pl": -52.51,
-      "roi": -5
+      "pl": -53.51,
+      "roi": -5.1
     },
     "agree": {
       "settled": 320,
@@ -29127,10 +29173,10 @@
       "roi": -4.7
     },
     "disagree": {
-      "settled": 726,
+      "settled": 727,
       "won": 95,
-      "pl": -135.92,
-      "roi": -18.7
+      "pl": -136.92,
+      "roi": -18.8
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
