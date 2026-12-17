@@ -29534,25 +29534,33 @@
       "fav": {
         "horse": "URUMITA",
         "price": "4/5",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "10/11",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-17T16:50:51.549Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "6/1",
+      "pl": -1,
+      "settledAt": "lost"
     }
   ],
   "stats": {
     "recorded": 1075,
     "pick": {
-      "settled": 1061,
+      "settled": 1062,
       "won": 220,
-      "pl": -166.03,
-      "roi": -15.6
+      "pl": -167.03,
+      "roi": -15.7
     },
     "favourite": {
-      "settled": 1055,
+      "settled": 1056,
       "won": 357,
-      "pl": -64.51,
-      "roi": -6.1
+      "pl": -65.51,
+      "roi": -6.2
     },
     "agree": {
       "settled": 322,
@@ -29561,10 +29569,10 @@
       "roi": -5.3
     },
     "disagree": {
-      "settled": 739,
+      "settled": 740,
       "won": 95,
-      "pl": -148.92,
-      "roi": -20.2
+      "pl": -149.92,
+      "roi": -20.3
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
