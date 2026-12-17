@@ -28893,10 +28893,14 @@
       "fav": {
         "horse": "QUICKKICK",
         "price": "4/7",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "8/15"
       },
       "recordedAt": "2026-12-17T13:01:28.480Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "8/15"
     },
     {
       "id": "2026-12-17|Lingfield|13:10",
@@ -28979,10 +28983,48 @@
       },
       "recordedAt": "2026-12-17T13:21:42.817Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-17|Exeter|13:45",
+      "date": "2026-12-17",
+      "course": "Exeter",
+      "time": "13:45",
+      "horse": "ELECTRIC GAMBLER",
+      "price": "4/1",
+      "runners": 8,
+      "liveHorse": "HOTISSIMO",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "HOTISSIMO",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-17T13:31:16.285Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-17|Lingfield|13:40",
+      "date": "2026-12-17",
+      "course": "Lingfield",
+      "time": "13:40",
+      "horse": "ROGUE EMPIRE",
+      "price": "9/2",
+      "runners": 8,
+      "liveHorse": "DIGGER ONE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "DIGGER ONE",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-17T13:31:16.343Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1054,
+    "recorded": 1056,
     "pick": {
       "settled": 1044,
       "won": 220,
