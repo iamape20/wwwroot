@@ -29939,10 +29939,18 @@
       "fav": {
         "horse": "I HEARD A RUMOUR",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/2",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-18T12:51:22.604Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "40/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-18|Ascot|13:15",
@@ -29962,21 +29970,59 @@
       },
       "recordedAt": "2026-12-18T13:01:28.173Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-18|Southwell|13:28",
+      "date": "2026-12-18",
+      "course": "Southwell",
+      "time": "13:28",
+      "horse": "CYBERSPACE",
+      "price": "8/15",
+      "runners": 6,
+      "liveHorse": "CYBERSPACE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "CYBERSPACE",
+        "price": "8/15",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-18T13:22:14.191Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-18|Uttoxeter|13:35",
+      "date": "2026-12-18",
+      "course": "Uttoxeter",
+      "time": "13:35",
+      "horse": "FINE THING",
+      "price": "33/1",
+      "runners": 13,
+      "liveHorse": "BEST TRUMP",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "BEST TRUMP",
+        "price": "5/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-18T13:22:14.457Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1088,
+    "recorded": 1090,
     "pick": {
-      "settled": 1083,
+      "settled": 1084,
       "won": 232,
-      "pl": -150.25,
-      "roi": -13.9
+      "pl": -151.25,
+      "roi": -14
     },
     "favourite": {
-      "settled": 1082,
+      "settled": 1083,
       "won": 376,
-      "pl": -41.11,
-      "roi": -3.8
+      "pl": -42.11,
+      "roi": -3.9
     },
     "agree": {
       "settled": 334,
@@ -29985,10 +30031,10 @@
       "roi": -1.2
     },
     "disagree": {
-      "settled": 749,
+      "settled": 750,
       "won": 98,
-      "pl": -146.38,
-      "roi": -19.5
+      "pl": -147.38,
+      "roi": -19.7
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
