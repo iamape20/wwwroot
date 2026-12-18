@@ -30018,10 +30018,18 @@
       "fav": {
         "horse": "BEST TRUMP",
         "price": "5/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-18T13:22:14.457Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "33/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-18|Ascot|13:45",
@@ -30037,10 +30045,16 @@
       "fav": {
         "horse": "CINQUENTA",
         "price": "7/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "13/8"
       },
       "recordedAt": "2026-12-18T13:31:57.011Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-18|Southwell|13:58",
@@ -30060,21 +30074,40 @@
       },
       "recordedAt": "2026-12-18T13:51:57.490Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-18|Uttoxeter|14:07",
+      "date": "2026-12-18",
+      "course": "Uttoxeter",
+      "time": "14:07",
+      "horse": "WALKINTHEPRESENT",
+      "price": "8/1",
+      "runners": 15,
+      "liveHorse": "EASTSTONE BUCK'S",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "EASTSTONE BUCK'S",
+        "price": "10/3",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-18T14:03:01.573Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1092,
+    "recorded": 1093,
     "pick": {
-      "settled": 1086,
+      "settled": 1088,
       "won": 232,
-      "pl": -153.25,
-      "roi": -14.1
+      "pl": -155.25,
+      "roi": -14.3
     },
     "favourite": {
-      "settled": 1084,
+      "settled": 1085,
       "won": 376,
-      "pl": -43.11,
-      "roi": -4
+      "pl": -44.11,
+      "roi": -4.1
     },
     "agree": {
       "settled": 335,
@@ -30083,10 +30116,10 @@
       "roi": -1.5
     },
     "disagree": {
-      "settled": 751,
+      "settled": 753,
       "won": 98,
-      "pl": -148.38,
-      "roi": -19.8
+      "pl": -150.38,
+      "roi": -20
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
