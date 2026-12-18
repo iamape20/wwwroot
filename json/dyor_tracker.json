@@ -29889,10 +29889,29 @@
       },
       "recordedAt": "2026-12-18T12:21:30.485Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-18|Ascot|12:45",
+      "date": "2026-12-18",
+      "course": "Ascot",
+      "time": "12:45",
+      "horse": "ZARAKERJACK",
+      "price": "3/1",
+      "runners": 14,
+      "liveHorse": "ZARAKERJACK",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "ZARAKERJACK",
+        "price": "3/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-18T12:31:38.214Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1085,
+    "recorded": 1086,
     "pick": {
       "settled": 1081,
       "won": 232,
@@ -29919,5 +29938,5 @@
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
-  "lastBackfill": 1797577310482
+  "lastBackfill": 1797597098232
 }
