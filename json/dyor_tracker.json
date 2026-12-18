@@ -30727,10 +30727,18 @@
       "fav": {
         "horse": "BARLEYBROWN",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-18T18:21:14.339Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-18|Dundalk|18:50",
@@ -30750,27 +30758,46 @@
       },
       "recordedAt": "2026-12-18T18:41:19.897Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-18|Newcastle|19:00",
+      "date": "2026-12-18",
+      "course": "Newcastle",
+      "time": "19:00",
+      "horse": "DRAGONFLAME",
+      "price": "7/2",
+      "runners": 11,
+      "liveHorse": "CONCERT BOY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "CONCERT BOY",
+        "price": "10/3",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-18T18:51:13.394Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1118,
+    "recorded": 1119,
     "pick": {
-      "settled": 1110,
+      "settled": 1111,
       "won": 232,
-      "pl": -177.25,
+      "pl": -178.25,
       "roi": -16
     },
     "favourite": {
-      "settled": 1104,
+      "settled": 1105,
       "won": 376,
-      "pl": -63.11,
-      "roi": -5.7
+      "pl": -64.11,
+      "roi": -5.8
     },
     "agree": {
-      "settled": 336,
+      "settled": 337,
       "won": 134,
-      "pl": -5.87,
-      "roi": -1.7
+      "pl": -6.87,
+      "roi": -2
     },
     "disagree": {
       "settled": 774,
