@@ -29912,10 +29912,18 @@
       "fav": {
         "horse": "ZARAKERJACK",
         "price": "3/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "3/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-18T12:31:38.214Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "3/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-18|Uttoxeter|13:05",
@@ -29935,27 +29943,46 @@
       },
       "recordedAt": "2026-12-18T12:51:22.604Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-18|Ascot|13:15",
+      "date": "2026-12-18",
+      "course": "Ascot",
+      "time": "13:15",
+      "horse": "VEDIVICI",
+      "price": "10/3",
+      "runners": 7,
+      "liveHorse": "LEADER ALLEN",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "LEADER ALLEN",
+        "price": "1/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-18T13:01:28.173Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1087,
+    "recorded": 1088,
     "pick": {
-      "settled": 1082,
+      "settled": 1083,
       "won": 232,
-      "pl": -149.25,
-      "roi": -13.8
+      "pl": -150.25,
+      "roi": -13.9
     },
     "favourite": {
-      "settled": 1081,
+      "settled": 1082,
       "won": 376,
-      "pl": -40.11,
-      "roi": -3.7
+      "pl": -41.11,
+      "roi": -3.8
     },
     "agree": {
-      "settled": 333,
+      "settled": 334,
       "won": 134,
-      "pl": -2.87,
-      "roi": -0.9
+      "pl": -3.87,
+      "roi": -1.2
     },
     "disagree": {
       "settled": 749,
