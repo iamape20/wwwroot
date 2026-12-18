@@ -29860,19 +29860,44 @@
       "fav": {
         "horse": "SEA THE DAY",
         "price": "4/6",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "4/7"
       },
       "recordedAt": "2026-12-18T11:51:44.748Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "13/2",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2026-12-18|Uttoxeter|12:35",
+      "date": "2026-12-18",
+      "course": "Uttoxeter",
+      "time": "12:35",
+      "horse": "PARK PRINCESS",
+      "price": "5/1",
+      "runners": 7,
+      "liveHorse": "SUPREME MALINAS",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SUPREME MALINAS",
+        "price": "5/6",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-18T12:21:30.485Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1084,
+    "recorded": 1085,
     "pick": {
-      "settled": 1080,
+      "settled": 1081,
       "won": 232,
-      "pl": -147.25,
-      "roi": -13.6
+      "pl": -148.25,
+      "roi": -13.7
     },
     "favourite": {
       "settled": 1080,
@@ -29887,10 +29912,10 @@
       "roi": -0.9
     },
     "disagree": {
-      "settled": 747,
+      "settled": 748,
       "won": 98,
-      "pl": -144.38,
-      "roi": -19.3
+      "pl": -145.38,
+      "roi": -19.4
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",

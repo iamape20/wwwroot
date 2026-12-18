@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:11:23.470Z",
+  "generatedAt": "2026-12-18T12:21:26.302Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-18",
       "course": "Uttoxeter",
       "off": "12:05",
-      "horse": "SEA THE DAY"
-    }
-  ],
-  "recent": [
+      "horse": "SEA THE DAY",
+      "phase": "STOPPED",
+      "result": "won",
+      "bsp": null,
+      "pl": null,
+      "settledAt": null
+    },
     {
       "date": "2026-12-17",
       "course": "Chelmsford City",
@@ -174,21 +179,10 @@
       "bsp": null,
       "pl": 0,
       "settledAt": "lost"
-    },
-    {
-      "date": "2026-12-16",
-      "course": "Ayr",
-      "off": "12:15",
-      "horse": "NATHAN DU CHENET",
-      "phase": "STOPPED",
-      "result": "lost",
-      "bsp": null,
-      "pl": 0,
-      "settledAt": "lost"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-18T12:11:23.345Z",
+    "updatedAt": "2026-12-18T12:21:26.164Z",
     "claude": {
       "races": 38,
       "won": 7,
