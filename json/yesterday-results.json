@@ -1,37 +1,54 @@
 {
-  "date": "2026-12-16",
-  "strong": [
+  "date": "2026-12-17",
+  "strong": [],
+  "moderate": [
     {
-      "horse": "NATHAN DU CHENET",
-      "course": "Ayr",
-      "time": "12:15",
-      "rating": "85.4",
-      "margin": "30.0",
-      "marginValue": 30.000000000000007,
-      "confidence": 75,
-      "meetingId": "123160",
-      "raceIndex": 0,
-      "pickLead": 30.000000000000007,
-      "topRatedName": "NAVY SEALS",
+      "horse": "CARRY YOU HOME",
+      "course": "Lingfield",
+      "time": "12:10",
+      "rating": "71.7",
+      "margin": "14.2",
+      "marginValue": 14.200000000000003,
+      "confidence": 57,
+      "meetingId": "123186",
+      "raceIndex": 2,
+      "pickLead": 14.200000000000003,
+      "topRatedName": "BET YOU CAN'T",
+      "outcome": "won"
+    },
+    {
+      "horse": "SHIYAM",
+      "course": "Chelmsford City",
+      "time": "17:30",
+      "rating": "75.5",
+      "margin": "15.7",
+      "marginValue": 15.700000000000003,
+      "confidence": 58,
+      "meetingId": "123185",
+      "raceIndex": 1,
+      "pickLead": 15.700000000000003,
+      "topRatedName": "BERKSHIRE DREAM",
       "outcome": "placed"
     }
   ],
-  "moderate": [
+  "dailyDouble": [
     {
-      "horse": "GALATRONA",
-      "course": "Ayr",
-      "time": "13:48",
-      "rating": "89.5",
-      "margin": "24.5",
-      "marginValue": 24.5,
-      "confidence": 84,
-      "meetingId": "123160",
-      "raceIndex": 3,
-      "pickLead": 24.5,
-      "topRatedName": "LOVEATFIRSTGLANCE",
-      "outcome": "won"
+      "horse": "CARRY YOU HOME",
+      "course": "Lingfield",
+      "time": "12:10",
+      "rating": "71.7",
+      "margin": "14.2",
+      "marginValue": 14.200000000000003,
+      "confidence": 57,
+      "meetingId": "123186",
+      "raceIndex": 2,
+      "pickLead": 14.200000000000003,
+      "topRatedName": "BET YOU CAN'T",
+      "tier": "Moderate",
+      "outcome": "void",
+      "voidReason": "No bet - race was a VOID BET at the off",
+      "resultIfBacked": "won"
     }
   ],
-  "dailyDouble": [],
-  "pickMode": "none"
+  "pickMode": "single"
 }
