@@ -30598,10 +30598,16 @@
       "fav": {
         "horse": "GENEROUS RASCAL",
         "price": "11/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "10/3"
       },
       "recordedAt": "2026-12-18T17:21:14.492Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-18|Southwell|17:40",
@@ -30621,14 +30627,33 @@
       },
       "recordedAt": "2026-12-18T17:31:55.719Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-18|Dundalk|17:50",
+      "date": "2026-12-18",
+      "course": "Dundalk",
+      "time": "17:50",
+      "horse": "MOYASSR",
+      "price": "5/1",
+      "runners": 14,
+      "liveHorse": "GO OUT",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "GO OUT",
+        "price": "7/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-18T17:41:04.059Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1113,
+    "recorded": 1114,
     "pick": {
-      "settled": 1106,
+      "settled": 1107,
       "won": 232,
-      "pl": -173.25,
+      "pl": -174.25,
       "roi": -15.7
     },
     "favourite": {
@@ -30644,10 +30669,10 @@
       "roi": -1.7
     },
     "disagree": {
-      "settled": 770,
+      "settled": 771,
       "won": 98,
-      "pl": -167.38,
-      "roi": -21.7
+      "pl": -168.38,
+      "roi": -21.8
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
