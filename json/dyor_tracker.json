@@ -30253,10 +30253,18 @@
       "fav": {
         "horse": "KARTOON AND CO",
         "price": "11/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "15/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-18T15:02:23.669Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "40/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-18|Newcastle|15:20",
@@ -30272,10 +30280,16 @@
       "fav": {
         "horse": "SAAHIR",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "15/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-18T15:11:53.050Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "11/4"
     },
     {
       "id": "2026-12-18|Ascot|15:30",
@@ -30295,21 +30309,40 @@
       },
       "recordedAt": "2026-12-18T15:22:18.204Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-18|Southwell|15:40",
+      "date": "2026-12-18",
+      "course": "Southwell",
+      "time": "15:40",
+      "horse": "BETTER NATURE",
+      "price": "12/1",
+      "runners": 14,
+      "liveHorse": "HARRY WHO",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "HARRY WHO",
+        "price": "10/3",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-18T15:32:00.822Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1101,
+    "recorded": 1102,
     "pick": {
-      "settled": 1095,
+      "settled": 1096,
       "won": 232,
-      "pl": -162.25,
-      "roi": -14.8
+      "pl": -163.25,
+      "roi": -14.9
     },
     "favourite": {
-      "settled": 1089,
+      "settled": 1091,
       "won": 376,
-      "pl": -48.11,
-      "roi": -4.4
+      "pl": -50.11,
+      "roi": -4.6
     },
     "agree": {
       "settled": 335,
@@ -30318,12 +30351,12 @@
       "roi": -1.5
     },
     "disagree": {
-      "settled": 760,
+      "settled": 761,
       "won": 98,
-      "pl": -157.38,
-      "roi": -20.7
+      "pl": -158.38,
+      "roi": -20.8
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
-  "lastBackfill": 1797597098232
+  "lastBackfill": 1797607920863
 }
