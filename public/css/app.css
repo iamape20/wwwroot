@@ -1,20 +1,20 @@
 ﻿/* ============================================================
-   OVERLAY
+   RUNNING RAIL
    app.css
    2026-08-21 COMPACT CANDIDATE BOARD
    ============================================================ */
 
 :root {
-    --epr-bg: #07090d;
-    --epr-surface: #0d121a;
-    --epr-surface-2: #111823;
-    --epr-surface-3: #151d29;
+    --epr-bg: #061325;
+    --epr-surface: #0B1F3A;
+    --epr-surface-2: #102A4C;
+    --epr-surface-3: #14305A;
     --epr-border: rgba(255,255,255,.09);
-    --epr-border-strong: rgba(212,175,55,.42);
-    --epr-gold: #D4AF37;
-    --epr-gold-soft: #F0D77A;
+    --epr-border-strong: rgba(255,107,125,.42);
+    --epr-gold: #FF6B7D;
+    --epr-gold-soft: #FF9AA6;
     --epr-text: #F7F8FA;
-    --epr-muted: #94A0B2;
+    --epr-muted: #A3B0C2;
     --epr-green: #2ECC71;
     --epr-red: #DC2626;
     --epr-radius: 10px;
@@ -26,14 +26,14 @@
        given element uses - swapping the triplet re-themes all of
        them together instead of needing one variable per alpha. */
     --epr-overlay-rgb: 255,255,255;   /* subtle light-on-dark tints: borders, hover washes */
-    --epr-panel-rgb: 17,24,39;        /* translucent card/panel backgrounds */
-    --epr-panel-rgb-2: 13,18,26;      /* panel gradient stop 1 */
-    --epr-panel-rgb-3: 8,12,18;       /* panel gradient stop 2 */
+    --epr-panel-rgb: 13,30,56;        /* translucent card/panel backgrounds */
+    --epr-panel-rgb-2: 11,31,58;      /* panel gradient stop 1 */
+    --epr-panel-rgb-3: 7,22,42;       /* panel gradient stop 2 */
 
-    --epr-panel-deep: #0A0E17;        /* opaque detail-panel background (checklist/engine) */
-    --epr-divider: #2D3748;           /* row/section dividers, secondary borders */
-    --epr-hover-surface: #161D2A;     /* row hover background */
-    --epr-scrollbar: #394355;
+    --epr-panel-deep: #081629;        /* opaque detail-panel background (checklist/engine) */
+    --epr-divider: #22385A;           /* row/section dividers, secondary borders */
+    --epr-hover-surface: #12294A;     /* row hover background */
+    --epr-scrollbar: #2C456B;
 }
 
 /* LIGHT THEME - toggled via data-theme="light" on <html>, set by
@@ -49,16 +49,16 @@
    text - on a dark background that's not an issue since text there
    only needs to beat a near-black bg. */
 :root[data-theme="light"] {
-    --epr-bg: #f3f4f6;
+    --epr-bg: #EEF1F5;
     --epr-surface: #ffffff;
     --epr-surface-2: #f7f8fa;
     --epr-surface-3: #eef0f3;
     --epr-border: rgba(15,23,42,.12);
-    --epr-border-strong: rgba(156,122,28,.45);
-    --epr-gold: #9C7A1C;
-    --epr-gold-soft: #8A6D1E;
-    --epr-text: #14181f;
-    --epr-muted: #5b6472;
+    --epr-border-strong: rgba(200,16,46,.45);
+    --epr-gold: #C8102E;
+    --epr-gold-soft: #A50D26;
+    --epr-text: #0B1F3A;
+    --epr-muted: #46566B;
     --epr-green: #157347;
     --epr-red: #DC2626;
     --epr-shadow: 0 12px 32px rgba(15,23,42,.10);
@@ -89,14 +89,14 @@ body {
     background:
         radial-gradient(
             circle at 50% -10%,
-            rgba(212,175,55,.055),
+            rgba(255,107,125,.055),
             transparent 34%
         ),
         linear-gradient(
             180deg,
-            #080b10 0%,
-            #07090d 48%,
-            #05070a 100%
+            #08182E 0%,
+            #061325 48%,
+            #050F1F 100%
         );
     color: var(--epr-text);
     font-family: "Segoe UI", Arial, sans-serif;
@@ -108,7 +108,7 @@ body {
     background:
         radial-gradient(
             circle at 50% -10%,
-            rgba(156,122,28,.06),
+            rgba(200,16,46,.06),
             transparent 34%
         ),
         linear-gradient(
@@ -128,7 +128,7 @@ button {
 }
 
 ::selection {
-    background: rgba(212,175,55,.28);
+    background: rgba(255,107,125,.28);
     color: var(--epr-text);
 }
 
@@ -276,8 +276,8 @@ button {
     transform: translateY(-1px);
 
     color: var(--epr-gold);
-    background: rgba(212,175,55,.08);
-    border-color: rgba(212,175,55,.45);
+    background: rgba(255,107,125,.08);
+    border-color: rgba(255,107,125,.45);
 }
 
 .theme-toggle:focus-visible {
@@ -308,9 +308,9 @@ button {
     padding: 5px 9px;
 
     color: var(--epr-gold);
-    background: rgba(212,175,55,.08);
+    background: rgba(255,107,125,.08);
 
-    border: 1px solid rgba(212,175,55,.45);
+    border: 1px solid rgba(255,107,125,.45);
     border-radius: 7px;
 
     font-size: .68rem;
@@ -400,11 +400,11 @@ button {
     transform: translateY(-1px);
 
     background: var(--epr-surface-3);
-    border-color: rgba(212,175,55,.55);
+    border-color: rgba(255,107,125,.55);
 }
 
 .meeting-card.active {
-    background: rgba(212,175,55,.09);
+    background: rgba(255,107,125,.09);
     border-color: var(--epr-gold);
 }
 
@@ -454,14 +454,14 @@ button {
     background:
         linear-gradient(
             135deg,
-            rgba(212,175,55,.14),
+            rgba(255,107,125,.14),
             rgba(var(--epr-panel-rgb),.9)
         );
 
     border: 1px solid var(--epr-gold);
     border-radius: 10px;
 
-    box-shadow: 0 4px 16px rgba(212,175,55,.1);
+    box-shadow: 0 4px 16px rgba(255,107,125,.1);
 
     transition:
         transform .15s ease,
@@ -470,7 +470,7 @@ button {
 
 .nap-callout:hover {
     transform: translateY(-1px);
-    box-shadow: 0 6px 20px rgba(212,175,55,.16);
+    box-shadow: 0 6px 20px rgba(255,107,125,.16);
 }
 
 .nap-label {
@@ -579,7 +579,7 @@ button {
     background:
         linear-gradient(
             135deg,
-            rgba(212,175,55,.08),
+            rgba(255,107,125,.08),
             rgba(var(--epr-panel-rgb),.96) 45%,
             rgba(10,14,23,.98)
         );
@@ -763,11 +763,11 @@ button {
     transform: translateY(-1px);
 
     background: var(--epr-surface-3);
-    border-color: rgba(212,175,55,.5);
+    border-color: rgba(255,107,125,.5);
 }
 
 .race-card.active {
-    background: rgba(212,175,55,.08);
+    background: rgba(255,107,125,.08);
     border-color: var(--epr-gold);
 }
 
@@ -1132,7 +1132,7 @@ button {
 
 .results-strip-placed {
     color: var(--epr-gold);
-    background: rgba(212,175,55,.15);
+    background: rgba(255,107,125,.15);
     border-color: var(--epr-gold);
 }
 
@@ -1251,7 +1251,7 @@ button {
     padding: 12px 14px;
     background: rgba(var(--epr-panel-rgb),.62);
     border: 1px solid var(--epr-border);
-    border-left: 3px solid rgba(212,175,55,.65);
+    border-left: 3px solid rgba(255,107,125,.65);
     border-radius: 9px;
 }
 
@@ -1320,7 +1320,7 @@ button {
 .runner-card:hover {
     transform: translateY(-1px);
 
-    border-color: rgba(212,175,55,.34);
+    border-color: rgba(255,107,125,.34);
     box-shadow: 0 8px 22px rgba(0,0,0,.22);
 }
 
@@ -1397,7 +1397,7 @@ button {
 
 .runner-draw-good {
     color: var(--epr-gold);
-    background: rgba(212,175,55,.15);
+    background: rgba(255,107,125,.15);
     border: 1px solid var(--epr-gold);
 }
 
@@ -1464,8 +1464,8 @@ button {
         linear-gradient(
             90deg,
             #8B6F20,
-            #D4AF37,
-            #F0D77A
+            #FF6B7D,
+            #FF9AA6
         );
 }
 
@@ -1503,7 +1503,7 @@ button {
 }
 
 .rating-gold {
-    background: linear-gradient(145deg,#D4AF37,#A88720);
+    background: linear-gradient(145deg,#FF6B7D,#A88720);
 }
 
 .rating-green {
@@ -1565,16 +1565,16 @@ button {
 
 .checklist-chip-full {
     color: var(--epr-gold);
-    background: rgba(212,175,55,.15);
+    background: rgba(255,107,125,.15);
     border: 1px solid var(--epr-gold);
 }
 
 .checklist-chip-high-impact {
-    color: #F5D061;
-    background: rgba(212,175,55,.28);
+    color: #FF8A98;
+    background: rgba(255,107,125,.28);
     border: 2px solid var(--epr-gold);
 
-    box-shadow: 0 0 5px rgba(212,175,55,.4);
+    box-shadow: 0 0 5px rgba(255,107,125,.4);
 }
 
 .checklist-chip-partial {
@@ -1607,7 +1607,7 @@ button {
 
 .checklist-toggle:hover {
     color: var(--epr-gold);
-    background: rgba(212,175,55,.07);
+    background: rgba(255,107,125,.07);
     border-color: var(--epr-gold);
 }
 
@@ -1677,7 +1677,7 @@ button {
 
 .engine-toggle:hover {
     color: var(--epr-gold);
-    background: rgba(212,175,55,.07);
+    background: rgba(255,107,125,.07);
     border-color: var(--epr-gold);
 }
 
@@ -1910,7 +1910,7 @@ button {
     margin-top: 12px;
     width: 100%;
 
-    background: rgba(212,175,55,.08);
+    background: rgba(255,107,125,.08);
     border: 1px solid var(--epr-gold);
     border-radius: 12px;
 
@@ -1936,7 +1936,7 @@ button {
 }
 
 .daily-double-pick + .daily-double-pick {
-    border-top: 1px solid rgba(212,175,55,.25);
+    border-top: 1px solid rgba(255,107,125,.25);
 }
 
 .daily-double-rank {
@@ -2419,7 +2419,7 @@ button {
 		margin-left: 8px;
 		padding: 1px 6px;
 
-		background: rgba(212,175,55,.15);
+		background: rgba(255,107,125,.15);
 		border: 1px solid var(--epr-gold);
 		border-radius: 4px;
 
@@ -2657,7 +2657,7 @@ button {
     white-space: nowrap;
 }
 .race-result-pick.won { background: rgba(46,204,113,.18); color: var(--epr-green); }
-.race-result-pick.placed { background: rgba(212,175,55,.18); color: var(--epr-gold); }
+.race-result-pick.placed { background: rgba(255,107,125,.18); color: var(--epr-gold); }
 .race-result-pick.unplaced { background: rgba(220,38,38,.14); color: var(--epr-red); }
 
 .runner-finish-pill {
@@ -2675,7 +2675,7 @@ button {
     background: rgba(var(--epr-overlay-rgb), .1);
     color: var(--epr-text);
 }
-.runner-finish-1 { background: var(--epr-gold); color: #1a1a1a; }
+.runner-finish-1 { background: #D4AF37; color: #1a1a1a; }   /* medal gold for 1st (brand accent is red since the Running Rail rebrand) */
 .runner-finish-2 { background: #c0c7d1; color: #1a1a1a; }
 .runner-finish-3 { background: #c98a52; color: #1a1a1a; }
 
@@ -2801,7 +2801,7 @@ button {
 .glance-row:hover td { background: rgba(var(--epr-overlay-rgb), .06); }
 .glance-off { opacity: .45; }
 .glance-odds { color: var(--epr-muted); font-size: 12px; }
-.glance-yes { color: var(--epr-gold); font-weight: 800; font-size: 11px; }
+.glance-yes { color: var(--epr-text); font-weight: 700; font-size: 11px; }
 .glance-no { color: var(--epr-muted); font-size: 11px; }
 @media (max-width: 520px) {
     .glance { padding: 8px 8px; }
@@ -2873,10 +2873,10 @@ button {
 /* On a phone Coming up would sit above the NAP; Card at a glance has the same races. */
 @media (max-width: 700px) { .coming-up { display: none; } }
 
-/* Meeting and race buttons in their own colours (user 2026-11-05):
-   meetings blue, races gold; the selected one of each filled solid. */
-:root { --epr-meet-rgb: 96,165,250; --epr-meet-solid: #2563EB; --epr-race-rgb: 212,175,55; --epr-race-solid: #B8922A; }
-:root[data-theme="light"] { --epr-meet-rgb: 37,99,235; --epr-meet-solid: #1D4ED8; --epr-race-rgb: 156,122,28; --epr-race-solid: #9C7A1C; }
+/* Meeting and race buttons in their own colours (user 2026-11-05; Running Rail palette 2026-12-18):
+   meetings white-on-navy in the header bar, races navy-tinted; the selected one of each filled rail red. */
+:root { --epr-meet-rgb: 255,255,255; --epr-meet-solid: #C8102E; --epr-race-rgb: 120,150,200; --epr-race-solid: #C8102E; }
+:root[data-theme="light"] { --epr-meet-rgb: 255,255,255; --epr-meet-solid: #C8102E; --epr-race-rgb: 11,31,58; --epr-race-solid: #C8102E; }
 
 .meeting-card { background: rgba(var(--epr-meet-rgb),.12); border-color: rgba(var(--epr-meet-rgb),.45); }
 .meeting-card:hover { background: rgba(var(--epr-meet-rgb),.22); border-color: rgb(var(--epr-meet-rgb)); }

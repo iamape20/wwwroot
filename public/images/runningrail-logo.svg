@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Running Rail">
+  <title>Running Rail</title>
+  <defs>
+    <clipPath id="rr-post"><rect x="25" y="12" width="14" height="42" rx="3"/></clipPath>
+  </defs>
+  <rect width="64" height="64" rx="12" fill="#0B1F3A"/>
+  <!-- the running rail -->
+  <rect x="8" y="22" width="48" height="6" rx="3" fill="#FFFFFF"/>
+  <!-- red and white striped rail post -->
+  <g clip-path="url(#rr-post)">
+    <rect x="25" y="12" width="14" height="42" fill="#FFFFFF"/>
+    <path d="M18 22 L46 8 M18 32 L46 18 M18 42 L46 28 M18 52 L46 38 M18 62 L46 48" stroke="#C8102E" stroke-width="5"/>
+  </g>
+</svg>

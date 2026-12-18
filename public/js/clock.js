@@ -1,6 +1,6 @@
 /*
 ==========================================================
- Overlay
+ Running Rail
  File : js/clock.js
  Version : 1.0.0
 ==========================================================
@@ -117,9 +117,9 @@ function updateClock() {
 				display.style.borderColor = "#DC2626";
 				display.style.color = "#DC2626";
 			} else {
-				display.style.background = "rgba(212, 175, 55, 0.15)";
-				display.style.borderColor = "#D4AF37";
-				display.style.color = "#D4AF37";
+				display.style.background = "rgba(255,107,125, 0.15)";
+				display.style.borderColor = "#FF6B7D";
+				display.style.color = "#FF6B7D";
 			}
 
 			// MOVED HERE - was outside the if(next){...} block, would throw on

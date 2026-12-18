@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Results - Overlay</title>
-<link rel="icon" href="images/overlay-logo.svg?v=2" type="image/svg+xml">
-<link rel="apple-touch-icon" href="images/overlay-180.png?v=2">
+<title>Results - Running Rail</title>
+<link rel="icon" href="images/runningrail-logo.svg?v=1" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/runningrail-180.png?v=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
 <script>
 /* Same theme logic as index.html: saved choice, else the system setting. */
 (function () {
@@ -17,12 +17,12 @@
 </script>
 <style>
 :root {
-    --bg: #07090d; --card: #0d121a; --card2: #111823; --text: #f7f8fa; --muted: #94a0b2; --line: rgba(255,255,255,.1);
-    --gold: #d4af37; --green: #2ecc71; --red: #ef4444; --silver: #c0c7d1; --bronze: #c98a52;
+    --bg: #061325; --card: #0B1F3A; --card2: #102A4C; --text: #f7f8fa; --muted: #94a0b2; --line: rgba(255,255,255,.1);
+    --gold: #FF6B7D; --first: #D4AF37; --green: #2ecc71; --red: #ef4444; --silver: #c0c7d1; --bronze: #c98a52;
 }
 :root[data-theme="light"] {
     --bg: #f6f7f9; --card: #ffffff; --card2: #f1f3f6; --text: #16181d; --muted: #5d6470; --line: #e3e6ea;
-    --gold: #9a7b12; --green: #11743b; --red: #b3261e;
+    --gold: #C8102E; --first: #8A6A0E; --green: #11743b; --red: #b3261e;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
@@ -48,7 +48,7 @@ h1 { font-size: 1.4rem; margin: 4px 0; }
 .pickline { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; margin-top: 4px; }
 .pill { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: .75rem; font-weight: 800; white-space: nowrap; }
 .pill.won { background: rgba(46,204,113,.18); color: var(--green); }
-.pill.placed { background: rgba(212,175,55,.18); color: var(--gold); }
+.pill.placed { background: rgba(255,107,125,.18); color: var(--gold); }
 .pill.unplaced { background: rgba(239,68,68,.15); color: var(--red); }
 .pill.void, .pill.unknown { background: rgba(148,160,178,.18); color: var(--muted); }
 details { margin-top: 4px; }
@@ -56,7 +56,7 @@ summary { cursor: pointer; color: var(--muted); font-size: .82rem; }
 .order { margin: 6px 0 0; padding: 0; list-style: none; display: grid; gap: 2px 18px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); font-size: .88rem; }
 .order li.ours { font-weight: 800; }
 .pos { display: inline-block; min-width: 2.2em; font-weight: 800; }
-.pos.p1 { color: var(--gold); } .pos.p2 { color: var(--silver); } .pos.p3 { color: var(--bronze); }
+.pos.p1 { color: var(--first); } .pos.p2 { color: var(--silver); } .pos.p3 { color: var(--bronze); }
 .sp { color: var(--muted); }
 @media (max-width: 520px) { main { padding: 10px; } .days th:nth-child(5), .days td:nth-child(5) { display: none; } }
 
@@ -77,10 +77,11 @@ summary { cursor: pointer; color: var(--muted); font-size: .82rem; }
 .form-dots { display: inline-flex; gap: 4px; vertical-align: middle; }
 .form-dots span { width: 22px; height: 22px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: .72rem; font-weight: 800; background: var(--card2); border: 1px solid var(--line); }
 .form-dots .w { background: rgba(46,204,113,.2); color: var(--green); border-color: transparent; }
-.form-dots .p { background: rgba(212,175,55,.18); color: var(--gold); border-color: transparent; }
+.form-dots .p { background: rgba(255,107,125,.18); color: var(--gold); border-color: transparent; }
 .honest { border-left: 3px solid var(--gold); padding: 6px 12px; margin: 12px 0; color: var(--muted); font-size: .88rem; }
 
 </style>
+<link rel="stylesheet" href="css/brand.css?v=20261218a">
 </head>
 <body>
 <main>

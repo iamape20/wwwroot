@@ -1,6 +1,6 @@
 /*
 ==========================================================
- Overlay
+ Running Rail
  File : js/theme.js
  Version : 1.0.0
 

@@ -5,7 +5,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="description" content="Overlay — horse racing ratings, with every betting angle tested against the Betfair price.">
+    <meta name="description" content="Running Rail — horse racing ratings, with every betting angle tested against the Betfair price.">
 
     <!-- Sets data-theme before first paint so there's no flash of the
          wrong theme - must run synchronously here, not as a deferred
@@ -25,7 +25,7 @@
         })();
     </script>
 
-    <title>Overlay</title>
+    <title>Running Rail</title>
 
     <!-- ?v= cache-busts CSS/JS on the browser and any CDN in front -
          there's no build step here to hash filenames automatically,
@@ -40,14 +40,15 @@
          browser's module cache treats a different query string as a
          different module and busting the entry point alone does not
          bust what it imports. -->
-    <link rel="stylesheet" href="css/app.css?v=20261210a">
-	<link rel="icon" href="images/overlay-logo.svg?v=2" type="image/svg+xml">
-<link rel="apple-touch-icon" href="images/overlay-180.png?v=2">
+    <link rel="stylesheet" href="css/app.css?v=20261218a">
+	<link rel="icon" href="images/runningrail-logo.svg?v=1" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/runningrail-180.png?v=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
 
-    <script src="js/clock.js?v=20261105a" defer></script>
+    <script src="js/clock.js?v=20261218a" defer></script>
     <script src="js/theme.js?v=20260925" defer></script>
-    <script type="module" src="js/app.js?v=20261210a"></script>
+    <script type="module" src="js/app.js?v=20261218a"></script>
 
+<link rel="stylesheet" href="css/brand.css?v=20261218a">
 </head>
 
 <body>
@@ -55,14 +56,14 @@
 <header class="topbar">
 
     <div class="brand">
-	<img src="images/overlay-logo.svg?v=2"
-		 alt="Overlay"
+	<img src="images/runningrail-logo.svg?v=1"
+		 alt="Running Rail"
 		 class="brand-logo"
 		 width="80"
 		 height="80">
 
         <div class="brand-text">
-            <h1>Overlay</h1>
+            <h1>Running Rail</h1>
             <span>Racing value, tested</span>
         </div>
     </div>
@@ -126,9 +127,15 @@
         </div>
     </section>
 
-    <div id="marketStrip" class="market-strip" style="display:none;"></div>
+    <!-- Today's races (user 2026-12-18: "as well as placings to have each race and our picks"): every race on
+         the card with our pick, the favourite and how our pick finished - open, not a collapsed box. -->
+    <section id="glanceBox" class="glance todays-races" style="display:none;" aria-labelledby="glanceTitle">
+        <h2 id="glanceTitle">Today's races</h2>
+        <div id="glanceSummary" class="todays-races-sub"></div>
+        <div id="glanceBody"></div>
+    </section>
 
-    <details id="glanceBox" class="glance" style="display:none;"><summary id="glanceSummary">Card at a glance</summary><div id="glanceBody"></div></details>
+    <div id="marketStrip" class="market-strip" style="display:none;"></div>
 
     <div id="todaysResultsStrip" class="results-strip" style="display:none;"></div>
 
@@ -153,7 +160,7 @@
 
 <footer>
     <p style="padding-left:20px">
-        Overlay © 2026
+        Running Rail © 2026 · Racing value, tested
     </p>
 </footer>
 

@@ -3178,19 +3178,35 @@ async function loadGlance() {
         if (!races.length) { box.style.display = "none"; return; }
         const now = Date.now();
         const agree = races.filter(x => x.agree).length;
-        document.getElementById("glanceSummary").textContent =
-            "Card at a glance - " + races.length + " races, our pick is also the market favourite in " + agree;
+        // Result column (2026-12-18, "each race and our picks"): how our pick finished, from the same
+        // checkResults feed the race banners use.
+        const details = await getResultDetails();
+        const resultFor = (course, t) => details.find(r => resultKey(r.course) === resultKey(course) && r.time === t) || null;
+        let won = 0, placed = 0, settled = 0;
         const rows = races.map(x => {
             const off = now >= Date.parse(d.date + "T" + x.time + ":00Z");
             const t = toLocalTimeString(x.time);
             const hash = raceHash(x.course, t);
             const favCell = x.agree ? "<span class='glance-yes' title='Our pick is the market favourite'>Same</span>" : x.fav ? escapeHtml(x.fav) + " <span class='glance-odds'>" + escapeHtml(x.favOdds) + "</span>" + (x.jointFav ? " <i>(joint)</i>" : "") : "-";
+            const res = resultFor(x.course, t);
+            let resCell = off ? "<span class='glance-res-lost'>Awaiting result</span>" : "-";
+            if (res) {
+                const pos = Number(res.ourPickPosition) || 0;
+                const winner = res.actualWinner ? "Winner: " + res.actualWinner : "";
+                settled++;
+                if (pos === 1) { won++; resCell = "<span class='glance-res-won' title='" + escapeHtml(winner) + "'>Won</span>"; }
+                else if (res.outcome === "placed") { placed++; resCell = "<span class='glance-res-placed' title='" + escapeHtml(winner) + "'>Placed " + escapeHtml(ordinal(pos)) + "</span>"; }
+                else resCell = "<span class='glance-res-lost' title='" + escapeHtml(winner) + "'>" + (pos ? escapeHtml(ordinal(pos)) : "Unplaced") + "</span>";
+            }
             return "<tr class='glance-row" + (off ? " glance-off" : "") + "' data-hash='" + escapeHtml(hash) + "'>" +
                 "<td>" + escapeHtml(t) + "</td><td>" + escapeHtml(x.course) + "</td>" +
                 "<td>" + (x.pickSilk ? "<img src='" + escapeHtml(x.pickSilk) + "' class='glance-silk' alt='' loading='lazy' onerror=\"this.style.display='none';\">" : "") + "<b>" + escapeHtml(x.pick) + "</b> <span class='glance-odds'>" + escapeHtml(x.pickOdds || "") + "</span></td>" +
-                "<td>" + favCell + "</td></tr>";
+                "<td>" + favCell + "</td><td>" + resCell + "</td></tr>";
         }).join("");
-        body.innerHTML = "<div class='glance-wrap'><table class='glance-table'><thead><tr><th>Time</th><th>Course</th><th>Our pick</th><th>Favourite</th></tr></thead><tbody>" +
+        document.getElementById("glanceSummary").textContent =
+            races.length + " races · our pick is also the favourite in " + agree +
+            (settled ? " · so far our pick has won " + won + " and placed in " + placed + " more of the " + settled + " run" : "");
+        body.innerHTML = "<div class='glance-wrap'><table class='glance-table'><thead><tr><th>Time</th><th>Course</th><th>Our pick</th><th>Favourite</th><th>Result</th></tr></thead><tbody>" +
             rows + "</tbody></table></div><div class='market-note'>Faded rows have already run. Click a row to open that race.</div>";
         body.querySelectorAll("tr.glance-row").forEach(tr => tr.addEventListener("click", () => {
             location.hash = tr.dataset.hash;

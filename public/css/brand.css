@@ -1,0 +1,81 @@
+/* ============================================================
+   RUNNING RAIL - brand layer (2026-12-18)
+   Loaded LAST on every page (after app.css or the page's own
+   <style>), so it can set the fonts and the home header bar
+   without touching each page's layout. Colours themselves were
+   moved to navy/red in app.css and each page's variables.
+   ============================================================ */
+
+body {
+    font-family: Barlow, "Segoe UI", system-ui, -apple-system, sans-serif !important;
+}
+
+h1, h2 {
+    font-family: "Barlow Condensed", Barlow, "Segoe UI", sans-serif;
+    letter-spacing: .01em;
+}
+
+h1 {
+    text-transform: uppercase;
+}
+
+/* Home page header: a navy bar with the red rail line under it,
+   the same in the dark and light themes. The variables are reset
+   inside the bar so everything in it (meeting buttons, links,
+   clock) reads white-on-navy in both themes. */
+.topbar {
+    --epr-text: #FFFFFF;
+    --epr-muted: #C9D3E0;
+    --epr-border: rgba(255,255,255,.2);
+    --epr-gold: #FF8A98;
+    --epr-overlay-rgb: 255,255,255;
+    --epr-panel-rgb: 19,48,90;
+    --epr-surface-3: #1A3D6E;
+
+    background: #0B1F3A;
+    color: #FFFFFF;
+    border-bottom: 4px solid #C8102E !important;
+    border-radius: 0 0 14px 14px;
+    padding: 14px 20px 16px !important;
+}
+
+.brand-logo {
+    box-shadow: none !important;
+}
+
+.brand-text h1 {
+    font-size: 1.9rem;
+    font-weight: 700;
+    letter-spacing: .03em;
+    line-height: 1;
+}
+
+/* Today's races: every race on the card with our pick, always open
+   (was a collapsed "Card at a glance" box, user 18 Dec: "each race and
+   our picks"). */
+.todays-races {
+    margin: 18px 0;
+    padding: 14px 16px 10px;
+}
+
+.todays-races > h2 {
+    margin: 0 0 4px;
+    font-size: 1.35rem;
+    text-transform: uppercase;
+    color: var(--epr-text);
+}
+
+.todays-races-sub {
+    color: var(--epr-muted);
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.todays-races .glance-table td {
+    font-size: 14px;
+    padding: 8px;
+}
+
+.glance-res-won { color: var(--epr-green); font-weight: 800; }
+.glance-res-placed { color: var(--epr-text); font-weight: 700; }
+.glance-res-lost { color: var(--epr-muted); }
