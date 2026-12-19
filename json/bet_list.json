@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:41:24.039Z",
+  "generatedAt": "2026-12-19T14:51:08.903Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-19",
       "course": "Thurles",
       "off": "14:27",
-      "horse": "PELICAN HILL"
-    }
-  ],
-  "recent": [
+      "horse": "PELICAN HILL",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-12-19",
       "course": "Wolverhampton",
@@ -174,21 +179,10 @@
       "bsp": null,
       "pl": 0,
       "settledAt": "lost"
-    },
-    {
-      "date": "2026-12-17",
-      "course": "Punchestown",
-      "off": "12:27",
-      "horse": "RUM TUM TIGER",
-      "phase": "STOPPED",
-      "result": "lost",
-      "bsp": null,
-      "pl": 0,
-      "settledAt": "lost"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-19T14:41:23.919Z",
+    "updatedAt": "2026-12-19T14:51:08.772Z",
     "claude": {
       "races": 38,
       "won": 7,

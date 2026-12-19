@@ -31478,10 +31478,18 @@
       "fav": {
         "horse": "BETTER OFF ALONE",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "85/40",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-19T14:21:31.754Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "6/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-19|Thurles|14:27",
@@ -31497,10 +31505,18 @@
       "fav": {
         "horse": "PELICAN HILL",
         "price": "4/7",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "8/13",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-19T14:21:31.774Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "28/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-19|Haydock|14:38",
@@ -31558,21 +31574,59 @@
       },
       "recordedAt": "2026-12-19T14:41:28.819Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-19|Newcastle|15:05",
+      "date": "2026-12-19",
+      "course": "Newcastle",
+      "time": "15:05",
+      "horse": "WICKSEY",
+      "price": "10/1",
+      "runners": 8,
+      "liveHorse": "SUDDENLY I SEE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SUDDENLY I SEE",
+        "price": "3/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-19T14:51:13.127Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-19|Thurles|15:00",
+      "date": "2026-12-19",
+      "course": "Thurles",
+      "time": "15:00",
+      "horse": "ZAMBEZI MOON",
+      "price": "5/1",
+      "runners": 10,
+      "liveHorse": "THISAIN'TTHAT",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "THISAIN'TTHAT",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-19T14:51:13.148Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1148,
+    "recorded": 1150,
     "pick": {
-      "settled": 1136,
+      "settled": 1138,
       "won": 236,
-      "pl": -182.99,
-      "roi": -16.1
+      "pl": -184.99,
+      "roi": -16.3
     },
     "favourite": {
-      "settled": 1136,
+      "settled": 1138,
       "won": 386,
-      "pl": -60.23,
-      "roi": -5.3
+      "pl": -62.23,
+      "roi": -5.5
     },
     "agree": {
       "settled": 342,
@@ -31581,10 +31635,10 @@
       "roi": -1.9
     },
     "disagree": {
-      "settled": 794,
+      "settled": 796,
       "won": 101,
-      "pl": -176.5,
-      "roi": -22.2
+      "pl": -178.5,
+      "roi": -22.4
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
