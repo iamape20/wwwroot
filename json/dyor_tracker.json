@@ -31058,10 +31058,18 @@
       "fav": {
         "horse": "I LOVE YOU SIVOLA",
         "price": "9/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "10/3",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-19T12:11:35.264Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "10/3",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-19|Ascot|12:35",
@@ -31100,27 +31108,46 @@
       },
       "recordedAt": "2026-12-19T12:33:58.761Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-19|Haydock|12:50",
+      "date": "2026-12-19",
+      "course": "Haydock",
+      "time": "12:50",
+      "horse": "SALIGO BAY",
+      "price": "18/1",
+      "runners": 8,
+      "liveHorse": "JAPETUS",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "JAPETUS",
+        "price": "13/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-19T12:42:29.530Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1130,
+    "recorded": 1131,
     "pick": {
-      "settled": 1123,
+      "settled": 1124,
       "won": 236,
-      "pl": -169.99,
-      "roi": -15.1
+      "pl": -170.99,
+      "roi": -15.2
     },
     "favourite": {
-      "settled": 1123,
+      "settled": 1124,
       "won": 386,
-      "pl": -47.23,
-      "roi": -4.2
+      "pl": -48.23,
+      "roi": -4.3
     },
     "agree": {
-      "settled": 340,
+      "settled": 341,
       "won": 135,
-      "pl": -4.49,
-      "roi": -1.3
+      "pl": -5.49,
+      "roi": -1.6
     },
     "disagree": {
       "settled": 783,
