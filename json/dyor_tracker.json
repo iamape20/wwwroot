@@ -31532,10 +31532,18 @@
       "fav": {
         "horse": "CHASINGOUTTHEBLUES",
         "price": "9/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-19T14:31:15.111Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-19|Ascot|14:55",
@@ -31570,10 +31578,18 @@
       "fav": {
         "horse": "METHGAL",
         "price": "3/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/2",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-19T14:41:28.819Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "17/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-19|Newcastle|15:05",
@@ -31612,33 +31628,71 @@
       },
       "recordedAt": "2026-12-19T14:51:13.148Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-19|Haydock|15:15",
+      "date": "2026-12-19",
+      "course": "Haydock",
+      "time": "15:15",
+      "horse": "BLUE CARPET",
+      "price": "6/1",
+      "runners": 7,
+      "liveHorse": "WESTERN MONKEY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "WESTERN MONKEY",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-19T15:01:20.207Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-19|Hereford|15:10",
+      "date": "2026-12-19",
+      "course": "Hereford",
+      "time": "15:10",
+      "horse": "LADY LOKI",
+      "price": "4/1",
+      "runners": 12,
+      "liveHorse": "WAVERLEY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "WAVERLEY",
+        "price": "3/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-19T15:01:20.228Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1150,
+    "recorded": 1152,
     "pick": {
-      "settled": 1138,
+      "settled": 1140,
       "won": 236,
-      "pl": -184.99,
-      "roi": -16.3
+      "pl": -186.99,
+      "roi": -16.4
     },
     "favourite": {
-      "settled": 1138,
+      "settled": 1140,
       "won": 386,
-      "pl": -62.23,
-      "roi": -5.5
+      "pl": -64.23,
+      "roi": -5.6
     },
     "agree": {
-      "settled": 342,
+      "settled": 343,
       "won": 135,
-      "pl": -6.49,
-      "roi": -1.9
+      "pl": -7.49,
+      "roi": -2.2
     },
     "disagree": {
-      "settled": 796,
+      "settled": 797,
       "won": 101,
-      "pl": -178.5,
-      "roi": -22.4
+      "pl": -179.5,
+      "roi": -22.5
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
