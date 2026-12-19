@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:22:09.997Z",
+  "generatedAt": "2026-12-19T12:33:45.407Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-19",
       "course": "Haydock",
       "off": "12:15",
-      "horse": "UBATUBA"
-    }
-  ],
-  "recent": [
+      "horse": "UBATUBA",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-12-18",
       "course": "Dundalk",
@@ -174,21 +179,10 @@
       "bsp": 1.97588902,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-16",
-      "course": "Dundalk",
-      "off": "19:00",
-      "horse": "CELESTIAL ORDER",
-      "phase": "STOPPED",
-      "result": "lost",
-      "bsp": null,
-      "pl": 0,
-      "settledAt": "lost"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-19T12:22:09.828Z",
+    "updatedAt": "2026-12-19T12:33:45.219Z",
     "claude": {
       "races": 38,
       "won": 7,
