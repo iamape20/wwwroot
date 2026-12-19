@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:50:59.744Z",
+  "generatedAt": "2026-12-19T16:01:21.108Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-19",
       "course": "Newcastle",
       "off": "15:40",
-      "horse": "ON A BOAT THAT DAY"
-    }
-  ],
-  "recent": [
+      "horse": "ON A BOAT THAT DAY",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-12-19",
       "course": "Thurles",
@@ -174,21 +179,10 @@
       "bsp": 2.27735124,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-17",
-      "course": "Catterick",
-      "off": "12:34",
-      "horse": "CENTRAL COMMAND",
-      "phase": "STOPPED",
-      "result": "lost",
-      "bsp": null,
-      "pl": 0,
-      "settledAt": "lost"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-19T15:50:59.607Z",
+    "updatedAt": "2026-12-19T16:01:20.894Z",
     "claude": {
       "races": 38,
       "won": 7,
