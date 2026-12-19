@@ -31946,10 +31946,16 @@
       "fav": {
         "horse": "SPENT ALL ME MONEY",
         "price": "11/10",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "6/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-19T17:01:07.999Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "13/8"
     },
     {
       "id": "2026-12-19|Wolverhampton|17:30",
@@ -31969,10 +31975,29 @@
       },
       "recordedAt": "2026-12-19T17:21:05.752Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-19|Newcastle|17:45",
+      "date": "2026-12-19",
+      "course": "Newcastle",
+      "time": "17:45",
+      "horse": "LIQUID COOLED",
+      "price": "11/4",
+      "runners": 10,
+      "liveHorse": "LITTLE ROY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "LITTLE ROY",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-19T17:31:06.787Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1163,
+    "recorded": 1164,
     "pick": {
       "settled": 1151,
       "won": 236,
@@ -31980,10 +32005,10 @@
       "roi": -17.2
     },
     "favourite": {
-      "settled": 1148,
+      "settled": 1149,
       "won": 386,
-      "pl": -72.23,
-      "roi": -6.3
+      "pl": -73.23,
+      "roi": -6.4
     },
     "agree": {
       "settled": 344,
