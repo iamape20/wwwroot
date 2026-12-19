@@ -31898,10 +31898,14 @@
       "fav": {
         "horse": "FULLY STOCKED",
         "price": "4/5",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "10/11"
       },
       "recordedAt": "2026-12-19T16:31:28.349Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "10/11"
     },
     {
       "id": "2026-12-19|Wolverhampton|17:00",
@@ -31921,10 +31925,29 @@
       },
       "recordedAt": "2026-12-19T16:51:09.728Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-19|Newcastle|17:15",
+      "date": "2026-12-19",
+      "course": "Newcastle",
+      "time": "17:15",
+      "horse": "DRAGONFLAME",
+      "price": "11/4",
+      "runners": 7,
+      "liveHorse": "SPENT ALL ME MONEY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SPENT ALL ME MONEY",
+        "price": "11/10",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-19T17:01:07.999Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1161,
+    "recorded": 1162,
     "pick": {
       "settled": 1150,
       "won": 236,
