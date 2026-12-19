@@ -1,8 +1,77 @@
 {
-  "date": "2026-12-18",
-  "builtAt": "2026-12-18T09:01:06.103Z",
+  "date": "2026-12-19",
+  "builtAt": "2026-12-19T02:36:07.846Z",
   "strong": [],
-  "moderate": [],
-  "dailyDouble": [],
-  "pickMode": "none"
+  "moderate": [
+    {
+      "horse": "SOBER GLORY",
+      "course": "Ascot",
+      "time": "13:45",
+      "rating": "90.9",
+      "margin": "14.6",
+      "marginValue": 14.600000000000009,
+      "confidence": 86,
+      "meetingId": "122979",
+      "raceIndex": 2,
+      "pickLead": 14.600000000000009,
+      "topRatedName": "CALLISTO DU NORD"
+    },
+    {
+      "horse": "MAILLOCHE",
+      "course": "Thurles",
+      "time": "13:52",
+      "rating": "74.3",
+      "margin": "22.0",
+      "marginValue": 22,
+      "confidence": 74,
+      "meetingId": "123246",
+      "raceIndex": 4,
+      "pickLead": 22,
+      "topRatedName": "FORTHILL"
+    },
+    {
+      "horse": "ENCHANTED LILY",
+      "course": "Wolverhampton",
+      "time": "14:09",
+      "rating": "68.0",
+      "margin": "16.5",
+      "marginValue": 16.5,
+      "confidence": 53,
+      "meetingId": "123232",
+      "raceIndex": 1,
+      "pickLead": 16.5,
+      "topRatedName": "DIABLESA"
+    }
+  ],
+  "dailyDouble": [
+    {
+      "horse": "MAILLOCHE",
+      "course": "Thurles",
+      "time": "13:52",
+      "rating": "74.3",
+      "margin": "22.0",
+      "marginValue": 22,
+      "confidence": 74,
+      "meetingId": "123246",
+      "raceIndex": 4,
+      "pickLead": 22,
+      "topRatedName": "FORTHILL",
+      "tier": "Moderate"
+    },
+    {
+      "horse": "ENCHANTED LILY",
+      "course": "Wolverhampton",
+      "time": "14:09",
+      "rating": "68.0",
+      "margin": "16.5",
+      "marginValue": 16.5,
+      "confidence": 53,
+      "meetingId": "123232",
+      "raceIndex": 1,
+      "pickLead": 16.5,
+      "topRatedName": "DIABLESA",
+      "tier": "Moderate"
+    }
+  ],
+  "pickMode": "double"
 }
