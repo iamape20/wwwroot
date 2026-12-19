@@ -31666,10 +31666,29 @@
       },
       "recordedAt": "2026-12-19T15:01:20.228Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-19|Wolverhampton|15:19",
+      "date": "2026-12-19",
+      "course": "Wolverhampton",
+      "time": "15:19",
+      "horse": "SOUTH SHORE",
+      "price": "6/5",
+      "runners": 8,
+      "liveHorse": "SOUTH SHORE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "SOUTH SHORE",
+        "price": "6/5",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-19T15:11:03.846Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1152,
+    "recorded": 1153,
     "pick": {
       "settled": 1140,
       "won": 236,
@@ -31696,5 +31715,5 @@
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
-  "lastBackfill": 1797681737403
+  "lastBackfill": 1797693063865
 }
