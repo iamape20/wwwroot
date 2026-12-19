@@ -32104,18 +32104,24 @@
       "fav": {
         "horse": "UNCLE SAM",
         "price": "11/8",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "7/4"
       },
       "recordedAt": "2026-12-19T19:01:02.380Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "15/2",
+      "pl": -1,
+      "settledAt": "lost"
     }
   ],
   "stats": {
     "recorded": 1168,
     "pick": {
-      "settled": 1156,
+      "settled": 1157,
       "won": 236,
-      "pl": -202.99,
+      "pl": -203.99,
       "roi": -17.6
     },
     "favourite": {
@@ -32131,9 +32137,9 @@
       "roi": -2.5
     },
     "disagree": {
-      "settled": 812,
+      "settled": 813,
       "won": 101,
-      "pl": -194.5,
+      "pl": -195.5,
       "roi": -24
     }
   },
