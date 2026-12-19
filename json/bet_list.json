@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:11:20.011Z",
+  "generatedAt": "2026-12-19T14:21:27.419Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-19",
       "course": "Wolverhampton",
       "off": "14:09",
-      "horse": "ENCHANTED LILY"
-    }
-  ],
-  "recent": [
+      "horse": "ENCHANTED LILY",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-12-19",
       "course": "Thurles",
@@ -174,21 +179,10 @@
       "bsp": null,
       "pl": 0,
       "settledAt": "lost"
-    },
-    {
-      "date": "2026-12-17",
-      "course": "Lingfield",
-      "off": "12:10",
-      "horse": "CARRY YOU HOME",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 2.14,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-19T14:11:19.883Z",
+    "updatedAt": "2026-12-19T14:21:27.301Z",
     "claude": {
       "races": 38,
       "won": 7,

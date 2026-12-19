@@ -31374,10 +31374,16 @@
       "fav": {
         "horse": "SWITCH FROM DIESEL",
         "price": "13/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "13/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-19T13:51:30.248Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "11/4"
     },
     {
       "id": "2026-12-19|Hereford|14:03",
@@ -31393,10 +31399,16 @@
       "fav": {
         "horse": "WATAMU",
         "price": "5/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "11/8"
       },
       "recordedAt": "2026-12-19T13:51:30.273Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-19|Wolverhampton|14:09",
@@ -31412,10 +31424,18 @@
       "fav": {
         "horse": "ENCHANTED LILY",
         "price": "8/11",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/6",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-19T14:02:18.590Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-19|Ascot|14:20",
@@ -31435,21 +31455,59 @@
       },
       "recordedAt": "2026-12-19T14:11:24.805Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-19|Hereford|14:33",
+      "date": "2026-12-19",
+      "course": "Hereford",
+      "time": "14:33",
+      "horse": "MUMFORD'S MAGIC",
+      "price": "5/1",
+      "runners": 5,
+      "liveHorse": "BETTER OFF ALONE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "BETTER OFF ALONE",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-19T14:21:31.754Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-19|Thurles|14:27",
+      "date": "2026-12-19",
+      "course": "Thurles",
+      "time": "14:27",
+      "horse": "BLUE JOHNL",
+      "price": "28/1",
+      "runners": 15,
+      "liveHorse": "PELICAN HILL",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "PELICAN HILL",
+        "price": "4/7",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-19T14:21:31.774Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1143,
+    "recorded": 1145,
     "pick": {
-      "settled": 1133,
+      "settled": 1135,
       "won": 236,
-      "pl": -179.99,
-      "roi": -15.9
+      "pl": -181.99,
+      "roi": -16
     },
     "favourite": {
-      "settled": 1133,
+      "settled": 1135,
       "won": 386,
-      "pl": -57.23,
-      "roi": -5.1
+      "pl": -59.23,
+      "roi": -5.2
     },
     "agree": {
       "settled": 342,
@@ -31458,10 +31516,10 @@
       "roi": -1.9
     },
     "disagree": {
-      "settled": 791,
+      "settled": 793,
       "won": 101,
-      "pl": -173.5,
-      "roi": -21.9
+      "pl": -175.5,
+      "roi": -22.1
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
