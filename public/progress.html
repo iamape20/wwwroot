@@ -56,6 +56,16 @@ a { color: var(--series); }
 <body>
 <main>
     <h1>Forward Test Progress</h1>
+
+    <h2>£499 Betfair fund: whole real-money account</h2>
+    <div class="card" id="fundCard">
+        <div class="row" id="fundText">Loading...</div>
+        <div class="progress"><div id="fundBar" style="width:0"></div></div>
+        <div class="muted" id="fundPace"></div>
+        <div class="stats" id="fundStats" style="margin-top:8px"></div>
+        <p class="muted" style="margin:8px 0 0">Every real bet on Matchbook since live betting began on 21 November, at the amounts Matchbook actually paid. When this reaches £499 the Betfair key is paid for out of winnings.</p>
+    </div>
+
     <div id="banner" class="banner">Loading...</div>
     <p class="muted" id="updated"></p>
 
@@ -315,7 +325,23 @@ async function load() {
         b.path.slice().reverse().map(p => `<tr><td>${p.n}</td><td>${esc(p.date)}</td><td>${ukTime(p.date, p.time)} ${esc(p.course)}</td><td>${esc(p.horse)}</td>` +
             `<td class="num">${p.price ? p.price.toFixed(2) : "–"}</td><td class="${p.result}">${esc(p.result)}</td><td class="num">${units(p.pl)}${p.provisional ? "*" : ""}</td><td class="num">${units(p.total)}</td></tr>`).join("");
 }
+// £499 Betfair fund (user 19 Dec) - data/fund.json from js/fund499.js.
+async function loadFund() {
+    let f;
+    try { const r = await fetch(`data/fund.json?t=${Date.now()}`, { cache: "no-store" }); f = await r.json(); if (f.target == null) throw 0; }
+    catch { $("fundText").textContent = "Fund figures are not available right now."; return; }
+    const gbp = v => (v < 0 ? "−£" : "£") + Math.abs(v).toFixed(2);
+    const when = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { month: "long", year: "numeric" });
+    $("fundText").innerHTML = `<b>${gbp(f.total)}</b> of £${f.target} · ${f.reached ? "<b>reached</b>" : gbp(f.left) + " to go"} · ${f.bets} real bets`;
+    $("fundBar").style.width = Math.max(0, Math.min(100, 100 * f.total / f.target)) + "%";
+    $("fundPace").textContent = f.reached ? "£499 earned: the Betfair key is paid for." :
+        `Place value (the only real-money bets since 16 Dec) is making ${gbp(f.placeValuePerDay28)} a day over the last 28 days` +
+        (f.placeValueEta ? `: at that pace £499 is reached around ${when(f.placeValueEta)}.` : ", so there is no date yet.");
+    $("fundStats").innerHTML = Object.entries(f.bySource).map(([k, v]) => stat(k, gbp(v.pl), `${v.bets} bets`)).join("");
+}
+
 load();
+loadFund();
 </script>
 </body>
 </html>
