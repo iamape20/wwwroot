@@ -377,8 +377,12 @@ function renderNapCallout(nap) {
         napEl.style.display = "";
         // "Once the 9am prices are in" only while that is still to come; it can also
         // be a Moderate race whose pick fails a NAP check (trainer out of form).
-        const beforeNine = Number(new Date().toLocaleString("en-GB", { timeZone: "Europe/London", hour: "2-digit", hourCycle: "h23" })) < 9;
-        const emptyHtml = `<div class="nap-label">Today's NAP</div><div class="daily-double-empty-text">No NAP today: no Strong or Moderate pick qualifies${beforeNine ? " yet. It can appear once the 9am prices are in." : "."}</div>`;
+        // 2026-12-20 (user "should todays NAP come from one of todays races list"): the NAP is the Place NAP -
+        // the day's first place-value bet, from today's UK/Irish races in the list, scanned 07:05-11:00.
+        const ukHour = Number(new Date().toLocaleString("en-GB", { timeZone: "Europe/London", hour: "2-digit", hourCycle: "h23" }));
+        const emptyHtml = `<div class="nap-label">Today's NAP</div><div class="daily-double-empty-text">${ukHour < 11
+            ? "No NAP yet. The NAP is the first horse in today's races that shows place value; the prices are checked every few minutes until 11:00."
+            : "No NAP today: none of today's races showed place value by 11:00."}</div>`;
         // Only rewrite when the text changes, so the Angle NAP shown below is not
         // flashed away on every refresh.
         if (!napEl.querySelector(".nap-name") || napEl.dataset.angle !== "1") napEl.innerHTML = emptyHtml;
