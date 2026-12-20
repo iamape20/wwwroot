@@ -32572,25 +32572,33 @@
       "fav": {
         "horse": "OPPENHEIMER",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "6/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-20T15:20:57.403Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "40/1",
+      "pl": -1,
+      "settledAt": "lost"
     }
   ],
   "stats": {
     "recorded": 1184,
     "pick": {
-      "settled": 1176,
+      "settled": 1177,
       "won": 244,
-      "pl": -191.05,
-      "roi": -16.2
+      "pl": -192.05,
+      "roi": -16.3
     },
     "favourite": {
-      "settled": 1173,
+      "settled": 1174,
       "won": 398,
-      "pl": -57.88,
-      "roi": -4.9
+      "pl": -58.88,
+      "roi": -5
     },
     "agree": {
       "settled": 349,
@@ -32599,9 +32607,9 @@
       "roi": -0.6
     },
     "disagree": {
-      "settled": 827,
+      "settled": 828,
       "won": 105,
-      "pl": -188.97,
+      "pl": -189.97,
       "roi": -22.9
     }
   },
