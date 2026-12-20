@@ -585,6 +585,7 @@ function raceMarginTier(runners, raceTitle) {
         };
     }
 
+    let gate = null;   // why a clear lead was still made Open: "handicap" | "market"
     let tier =
         (
             relativeMargin >= TIER_STRONG_CUT &&
@@ -609,6 +610,7 @@ function raceMarginTier(runners, raceTitle) {
 
             if (gapRatio < 1.5) {
                 tier = "Open";
+                gate = "market";   // 2026-12-20: say why, not "no clear top pick" beside a big lead
             }
 
         }
@@ -619,6 +621,7 @@ function raceMarginTier(runners, raceTitle) {
             /handicap|nursery/i.test(raceTitle)
         ) {
             tier = "Open";
+            gate = "handicap";
         }
 
     }
@@ -626,7 +629,8 @@ function raceMarginTier(runners, raceTitle) {
     return {
         tier,
         margin,
-        relativeMargin
+        relativeMargin,
+        gate
     };
 }
 
@@ -1845,10 +1849,15 @@ async function loadRace(
 			"Open"
 		) {
 
+			// 2026-12-20 (card audit): a race with a big ratings lead that is Open only because it is a
+			// handicap, or because the market's top two are close, said "NO CLEAR TOP PICK · 15.0 pts ahead".
 			selectionStatus = {
-				label: "NO CLEAR TOP PICK",
+				label: marginTier.gate === "handicap" ? "HANDICAP - NO BET"
+					: marginTier.gate === "market" ? "MARKET TOO CLOSE - NO BET"
+					: "NO CLEAR TOP PICK",
 				className:
-					"selection-void"
+					"selection-void",
+				gate: marginTier.gate || null
 			};
 		}
 
@@ -1861,7 +1870,7 @@ async function loadRace(
             selectionStatus
                 ? `<span class="race-info-dot">•</span>` +
                   `<span class="race-info-item ${selectionStatus.className}" ` +
-                  `title="${selectionStatus.className === 'selection-safe' ? 'Our top rating is well clear of the rest of the field.' : selectionStatus.className === 'selection-caution' ? 'Our top rating has a modest lead - less certain than a clear top pick.' : 'The ratings cannot separate the leading runners, so we treat this race as open and do not suggest a bet.'}">` +
+                  `title="${selectionStatus.className === 'selection-safe' ? 'Our top rating is well clear of the rest of the field.' : selectionStatus.className === 'selection-caution' ? 'Our top rating has a modest lead - less certain than a clear top pick.' : (selectionStatus.gate === 'handicap' ? 'Our top rating leads, but handicaps are weighted to level the field, so a ratings lead is not treated as a bet.' : selectionStatus.gate === 'market' ? 'Our top rating leads, but the market can barely split its top two, so we do not suggest a bet.' : 'The ratings cannot separate the leading runners, so we treat this race as open and do not suggest a bet.')}">` +
                   `${selectionStatus.label}` +
                   `${
                       selectionStatus.value
@@ -2242,6 +2251,7 @@ async function loadRace(
 
                                 </div>
 
+                                ${runner.elite.rating != null && runner.elite.rating === Math.max(...runners.map(x => x?.elite?.rating).filter(v => typeof v === "number")) ? `
                                 <div class="confidence-bar">
 
                                     <div
@@ -2251,10 +2261,10 @@ async function loadRace(
 
                                 </div>
 
-                                <div class="confidence-text">
-                                    Confidence
+                                <div class="confidence-text" title="How sure we are of the top pick: its lead over the second, the field size and the data on it. Shown for the top-rated runner only - for the others it was the same leftover figure every time (2026-12-20).">
+                                    Top-pick confidence
                                     ${confidence.toFixed(1)}%
-                                </div>
+                                </div>` : ""}
 
                                 ${buildChecklistSummary(
                                     runner.elite.checklistBreakdown
