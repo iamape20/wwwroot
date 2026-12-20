@@ -32493,10 +32493,18 @@
       "fav": {
         "horse": "THE FOLKES TIARA",
         "price": "13/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "6/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-20T14:31:08.717Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "15/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-20|Lingfield|15:03",
@@ -32516,21 +32524,40 @@
       },
       "recordedAt": "2026-12-20T14:51:05.888Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-20|Fakenham|15:15",
+      "date": "2026-12-20",
+      "course": "Fakenham",
+      "time": "15:15",
+      "horse": "APIECEOVFORTUNE",
+      "price": "2/1",
+      "runners": 4,
+      "liveHorse": "BREEZETHROUGHLIFE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "BREEZETHROUGHLIFE",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-20T15:01:08.191Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1182,
+    "recorded": 1183,
     "pick": {
-      "settled": 1174,
+      "settled": 1175,
       "won": 244,
-      "pl": -189.05,
-      "roi": -16.1
+      "pl": -190.05,
+      "roi": -16.2
     },
     "favourite": {
-      "settled": 1170,
+      "settled": 1171,
       "won": 398,
-      "pl": -54.88,
-      "roi": -4.7
+      "pl": -55.88,
+      "roi": -4.8
     },
     "agree": {
       "settled": 349,
@@ -32539,10 +32566,10 @@
       "roi": -0.6
     },
     "disagree": {
-      "settled": 825,
+      "settled": 826,
       "won": 105,
-      "pl": -186.97,
-      "roi": -22.7
+      "pl": -187.97,
+      "roi": -22.8
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
