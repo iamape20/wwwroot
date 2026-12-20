@@ -32218,10 +32218,29 @@
       },
       "recordedAt": "2026-12-20T11:51:02.800Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-20|Fakenham|12:15",
+      "date": "2026-12-20",
+      "course": "Fakenham",
+      "time": "12:15",
+      "horse": "ALIBEY",
+      "price": "7/1",
+      "runners": 6,
+      "liveHorse": "GORDON GREY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "GORDON GREY",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-20T12:01:29.976Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1170,
+    "recorded": 1171,
     "pick": {
       "settled": 1166,
       "won": 244,
@@ -32248,5 +32267,5 @@
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
-  "lastBackfill": 1797750111408
+  "lastBackfill": 1797768090004
 }
