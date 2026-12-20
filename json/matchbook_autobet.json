@@ -5006,8 +5006,86 @@
       "pl": 4.16,
       "potAfter": 87.3,
       "settledAt": "2026-12-19T16:41:51.689Z"
+    },
+    {
+      "id": "2026-12-20|Fakenham|12:45|TRIP|AMBERELLI",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-12-20",
+      "course": "Fakenham",
+      "time": "12:45",
+      "horse": "AMBERELLI",
+      "decidedAt": "2026-12-20T12:30:53.786Z",
+      "minutesBeforeOff": 14,
+      "potBefore": 87.3,
+      "claude": {
+        "action": "half",
+        "reason": "Two trip bets fall in the same six-runner race, so at least one must lose; halving both keeps the race to one normal stake of risk."
+      },
+      "eventId": "35163629225301023",
+      "marketId": "35163629273600023",
+      "runnerId": "35163629274802023",
+      "price": 3.1,
+      "available": 293.68,
+      "lay": 3.15,
+      "depth": [
+        [
+          3.1,
+          293.68
+        ],
+        [
+          3.05,
+          223.73
+        ],
+        [
+          3,
+          322.36
+        ]
+      ],
+      "status": "placed",
+      "stake": 1.09,
+      "matched": 1.09
+    },
+    {
+      "id": "2026-12-20|Fakenham|12:45|TRIP|ZARAQUELLE",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-12-20",
+      "course": "Fakenham",
+      "time": "12:45",
+      "horse": "ZARAQUELLE",
+      "decidedAt": "2026-12-20T12:30:53.788Z",
+      "minutesBeforeOff": 14,
+      "potBefore": 87.3,
+      "claude": {
+        "action": "half",
+        "reason": "Same race as Amberelli, so both are halved; she is consistent but a maiden over hurdles after six runs."
+      },
+      "eventId": "35163629225301023",
+      "marketId": "35163629273600023",
+      "runnerId": "35163629274605023",
+      "price": 3.05,
+      "available": 72.65,
+      "lay": 3.1,
+      "depth": [
+        [
+          3.05,
+          72.65
+        ],
+        [
+          3,
+          411.09
+        ],
+        [
+          2.98,
+          723.33
+        ]
+      ],
+      "status": "placed",
+      "stake": 1.09,
+      "matched": 1.09
     }
   ],
-  "updatedAt": "2026-12-20T12:20:54.408Z",
+  "updatedAt": "2026-12-20T12:30:53.788Z",
   "bankPeak": 109.65222
 }
