@@ -146,6 +146,11 @@ module.exports = (req, res) => {
                     else if (d === favDec) favCount++;
                 }
 
+                // Form pick (trial from 20 Dec, user "a true prediction would be across the card"): highest
+                // form_chance - the form-only model, which never sees the odds. Same rule as js/formPickTrial.js.
+                const byForm = active.filter(r => Number(r.form_chance) > 0).sort((a, b) => b.form_chance - a.form_chance);
+                const form = byForm.length && !(byForm[1] && byForm[1].form_chance === byForm[0].form_chance) ? byForm[0] : null;
+
                 races.push({
                     course: meeting.name,
                     time: race.time,
@@ -156,7 +161,11 @@ module.exports = (req, res) => {
                     fav: fav ? fav.name : null,
                     favOdds: fav ? fav.current_odds : null,
                     jointFav: favCount > 1,
-                    agree: !!fav && favCount === 1 && fav.name === pick.name
+                    agree: !!fav && favCount === 1 && fav.name === pick.name,
+                    formPick: form ? form.name : null,
+                    formOdds: form ? form.current_odds || null : null,
+                    formSilk: form ? form.silk_url || null : null,
+                    formIsFav: !!form && !!fav && favCount === 1 && fav.name === form.name
                 });
             }
         }
