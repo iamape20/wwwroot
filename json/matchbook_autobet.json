@@ -5092,8 +5092,47 @@
       "pl": -1.09,
       "potAfter": 88.45,
       "settledAt": "2026-12-20T13:00:58.022Z"
+    },
+    {
+      "id": "2026-12-20|Lingfield|13:33|TRIP|POKETHEBEAR",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-12-20",
+      "course": "Lingfield",
+      "time": "13:33",
+      "horse": "POKE THE BEAR",
+      "decidedAt": "2026-12-20T13:20:50.805Z",
+      "minutesBeforeOff": 12,
+      "potBefore": 88.45,
+      "claude": {
+        "action": "half",
+        "reason": "Was slowly away in his last two runs and is drawn 13 of 14 at a short price, a specific start risk the ratings ignore."
+      },
+      "eventId": "35163635801701023",
+      "marketId": "35163635888904002",
+      "runnerId": "35163635889911002",
+      "price": 3.65,
+      "available": 5.54,
+      "lay": 3.7,
+      "depth": [
+        [
+          3.65,
+          5.54
+        ],
+        [
+          3.6,
+          422.63
+        ],
+        [
+          3.55,
+          312.4
+        ]
+      ],
+      "status": "placed",
+      "stake": 1.1,
+      "matched": 1.1
     }
   ],
-  "updatedAt": "2026-12-20T13:10:47.305Z",
+  "updatedAt": "2026-12-20T13:20:50.805Z",
   "bankPeak": 109.65222
 }

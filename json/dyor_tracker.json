@@ -32314,10 +32314,14 @@
       "fav": {
         "horse": "FORCE OF LIGHT",
         "price": "4/11",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "2/9"
       },
       "recordedAt": "2026-12-20T12:50:50.056Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "2/9"
     },
     {
       "id": "2026-12-20|Fakenham|13:15",
@@ -32337,10 +32341,29 @@
       },
       "recordedAt": "2026-12-20T13:00:59.571Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-20|Lingfield|13:33",
+      "date": "2026-12-20",
+      "course": "Lingfield",
+      "time": "13:33",
+      "horse": "REAL GOLD",
+      "price": "28/1",
+      "runners": 14,
+      "liveHorse": "POKE THE BEAR",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "POKE THE BEAR",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-20T13:20:52.220Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1175,
+    "recorded": 1176,
     "pick": {
       "settled": 1168,
       "won": 244,
