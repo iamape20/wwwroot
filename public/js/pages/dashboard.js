@@ -3192,21 +3192,6 @@ async function loadGlance() {
         // checkResults feed the race banners use.
         const details = await getResultDetails();
         const resultFor = (course, t) => details.find(r => resultKey(r.course) === resultKey(course) && r.time === t) || null;
-        // Form pick trial (2026-12-20): data/form-pick.json holds each settled form pick (times are UTC, as in glance.json).
-        let fp = null;
-        try { const q = await fetch(`data/form-pick.json?t=${Date.now()}`, { cache: "no-store" }); if (q.ok) fp = await q.json(); } catch { /* column still shows */ }
-        const formRes = x => (fp && fp.date === d.date && (fp.races || []).find(r => resultKey(r.course) === resultKey(x.course) && r.time === x.time)) || null;
-        const formCell = (x, off) => {
-            if (!x.formPick) return "-";
-            const r = formRes(x);
-            let tag = "";
-            if (r && r.void) tag = " <span class='glance-res-lost'>non-runner</span>";
-            else if (r && r.pos != null) tag = r.won ? " <span class='glance-res-won'>Won</span>" : " <span class='glance-res-lost' title='" + escapeHtml(r.winner ? "Winner: " + r.winner : "") + "'>" + (r.pos ? escapeHtml(ordinal(r.pos)) : "Unplaced") + "</span>";
-            else if (off) tag = " <span class='glance-res-lost'>Awaiting</span>";
-            if (x.formIsFav) return "<span class='glance-yes' title='The form pick is the market favourite'>Favourite</span>" + tag;
-            return (x.formSilk ? "<img src='" + escapeHtml(x.formSilk) + "' class='glance-silk' alt='' loading='lazy' onerror=\"this.style.display='none';\">" : "") +
-                "<b>" + escapeHtml(x.formPick) + "</b> <span class='glance-odds'>" + escapeHtml(x.formOdds || "") + "</span>" + tag;
-        };
         let won = 0, placed = 0, settled = 0;
         const rows = races.map(x => {
             const off = now >= Date.parse(d.date + "T" + x.time + ":00Z");
@@ -3226,22 +3211,13 @@ async function loadGlance() {
             return "<tr class='glance-row" + (off ? " glance-off" : "") + "' data-hash='" + escapeHtml(hash) + "'>" +
                 "<td>" + escapeHtml(t) + "</td><td>" + escapeHtml(x.course) + "</td>" +
                 "<td>" + (x.pickSilk ? "<img src='" + escapeHtml(x.pickSilk) + "' class='glance-silk' alt='' loading='lazy' onerror=\"this.style.display='none';\">" : "") + "<b>" + escapeHtml(x.pick) + "</b> <span class='glance-odds'>" + escapeHtml(x.pickOdds || "") + "</span></td>" +
-                "<td>" + favCell + "</td><td>" + resCell + "</td><td>" + formCell(x, off) + "</td></tr>";
+                "<td>" + favCell + "</td><td>" + resCell + "</td></tr>";
         }).join("");
-        const differ = races.filter(x => x.formPick && !x.formIsFav).length;
         document.getElementById("glanceSummary").textContent =
             races.length + " races · our pick is also the favourite in " + agree +
-            (settled ? " · so far our pick has won " + won + " and placed in " + placed + " more of the " + settled + " run" : "") +
-            " · the form pick differs from the favourite in " + differ;
-        const s = fp && fp.summary;
-        const trial = s && s.races
-            ? "Form pick trial since " + s.from + ", " + s.races + " races: " + [["form pick", s.formPick], ["our pick", s.ourPick], ["favourite", s.favourite]]
-                .filter(([, v]) => v).map(([k, v]) => k + " won " + v.won + " (" + v.winPct + "%, " + (v.roiPct >= 0 ? "+" : "") + v.roiPct + "% at SP)").join(" · ") + "."
-            : "Form pick trial started 20 Dec 2026: no races settled yet.";
-        body.innerHTML = "<div class='glance-wrap'><table class='glance-table'><thead><tr><th>Time</th><th>Course</th><th>Our pick</th><th>Favourite</th><th>Result</th><th title='Highest chance from form alone - this model never sees the odds'>Form pick (trial)</th></tr></thead><tbody>" +
-            rows + "</tbody></table></div><div class='market-note'>Faded rows have already run. Click a row to open that race.</div>" +
-            "<div class='market-note'><b>Form pick</b> is the horse our form model rates most likely to win without looking at the odds. " + escapeHtml(trial) +
-            " Before the trial, on our cards Aug-Dec 2026: form pick won 24.8% (-11.7% at SP), our pick 25.4% (-19.0%), favourite 34.4% (-12.2%). No money is bet on it.</div>";
+            (settled ? " · so far our pick has won " + won + " and placed in " + placed + " more of the " + settled + " run" : "");
+        body.innerHTML = "<div class='glance-wrap'><table class='glance-table'><thead><tr><th>Time</th><th>Course</th><th>Our pick</th><th>Favourite</th><th>Result</th></tr></thead><tbody>" +
+            rows + "</tbody></table></div><div class='market-note'>Faded rows have already run. Click a row to open that race.</div>";
         body.querySelectorAll("tr.glance-row").forEach(tr => tr.addEventListener("click", () => {
             location.hash = tr.dataset.hash;
             location.reload();
