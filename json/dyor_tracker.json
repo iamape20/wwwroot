@@ -32441,10 +32441,18 @@
       "fav": {
         "horse": "BROTHER BORIS",
         "price": "9/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-20T14:01:32.026Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-20|Lingfield|14:33",
@@ -32464,27 +32472,46 @@
       },
       "recordedAt": "2026-12-20T14:21:17.137Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-20|Fakenham|14:45",
+      "date": "2026-12-20",
+      "course": "Fakenham",
+      "time": "14:45",
+      "horse": "NO BUT I WILL",
+      "price": "8/1",
+      "runners": 5,
+      "liveHorse": "THE FOLKES TIARA",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "THE FOLKES TIARA",
+        "price": "13/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-20T14:31:08.717Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1180,
+    "recorded": 1181,
     "pick": {
-      "settled": 1172,
+      "settled": 1173,
       "won": 244,
-      "pl": -187.05,
+      "pl": -188.05,
       "roi": -16
     },
     "favourite": {
-      "settled": 1169,
+      "settled": 1170,
       "won": 398,
-      "pl": -53.88,
-      "roi": -4.6
+      "pl": -54.88,
+      "roi": -4.7
     },
     "agree": {
-      "settled": 348,
+      "settled": 349,
       "won": 139,
-      "pl": -1.08,
-      "roi": -0.3
+      "pl": -2.08,
+      "roi": -0.6
     },
     "disagree": {
       "settled": 824,
