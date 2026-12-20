@@ -3225,12 +3225,13 @@ async function loadGlance() {
             " · the form pick differs from the favourite in " + differ;
         const s = fp && fp.summary;
         const trial = s && s.races
-            ? "Form pick trial since " + s.from + ": " + s.races + " races, form pick won " + s.formPick.won + " (" + s.formPick.winPct + "%, " + (s.formPick.roiPct >= 0 ? "+" : "") + s.formPick.roiPct + "% at SP) v favourite " + s.favourite.won + " (" + s.favourite.winPct + "%, " + (s.favourite.roiPct >= 0 ? "+" : "") + s.favourite.roiPct + "% at SP)."
+            ? "Form pick trial since " + s.from + ", " + s.races + " races: " + [["form pick", s.formPick], ["our pick", s.ourPick], ["favourite", s.favourite]]
+                .filter(([, v]) => v).map(([k, v]) => k + " won " + v.won + " (" + v.winPct + "%, " + (v.roiPct >= 0 ? "+" : "") + v.roiPct + "% at SP)").join(" · ") + "."
             : "Form pick trial started 20 Dec 2026: no races settled yet.";
         body.innerHTML = "<div class='glance-wrap'><table class='glance-table'><thead><tr><th>Time</th><th>Course</th><th>Our pick</th><th>Favourite</th><th>Result</th><th title='Highest chance from form alone - this model never sees the odds'>Form pick (trial)</th></tr></thead><tbody>" +
             rows + "</tbody></table></div><div class='market-note'>Faded rows have already run. Click a row to open that race.</div>" +
             "<div class='market-note'><b>Form pick</b> is the horse our form model rates most likely to win without looking at the odds. " + escapeHtml(trial) +
-            " Before the trial, on our cards Aug-Dec 2026: form pick won 24.8% (-11.7% at SP), favourite 34.4% (-12.2%). No money is bet on it.</div>";
+            " Before the trial, on our cards Aug-Dec 2026: form pick won 24.8% (-11.7% at SP), our pick 25.4% (-19.0%), favourite 34.4% (-12.2%). No money is bet on it.</div>";
         body.querySelectorAll("tr.glance-row").forEach(tr => tr.addEventListener("click", () => {
             location.hash = tr.dataset.hash;
             location.reload();
