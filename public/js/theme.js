@@ -1,6 +1,6 @@
 /*
 ==========================================================
- Running Rail
+ Placed
  File : js/theme.js
  Version : 1.0.0
 

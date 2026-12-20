@@ -1,40 +1,27 @@
 /* ============================================================
-   RUNNING RAIL - brand layer (2026-12-18)
-   Loaded LAST on every page (after app.css or the page's own
-   <style>), so it can set the fonts and the home header bar
-   without touching each page's layout. Colours themselves were
-   moved to navy/red in app.css and each page's variables.
+   PLACED - brand layer (2026-12-20, replaces Running Rail)
+   Loaded LAST on every page. Direction A from the rebrand canvas:
+   green #0F7B4F, ink #0F1A14, amber #B7791F, ground #F7F8F6;
+   Space Grotesk headings, Inter body; podium logo. Colours live
+   in app.css and each page's variables (--epr-gold = brand green).
    ============================================================ */
 
 body {
-    font-family: Barlow, "Segoe UI", system-ui, -apple-system, sans-serif !important;
+    font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif !important;
 }
 
 h1, h2 {
-    font-family: "Barlow Condensed", Barlow, "Segoe UI", sans-serif;
-    letter-spacing: .01em;
+    font-family: "Space Grotesk", Inter, "Segoe UI", sans-serif;
+    letter-spacing: -.01em;
 }
 
-h1 {
-    text-transform: uppercase;
-}
+:root[data-theme="light"] { --epr-bg: #F7F8F6; }
 
-/* Home page header: a navy bar with the red rail line under it,
-   the same in the dark and light themes. The variables are reset
-   inside the bar so everything in it (meeting buttons, links,
-   clock) reads white-on-navy in both themes. */
+/* Home page header: a clean card with the brand-green line under it. */
 .topbar {
-    --epr-text: #FFFFFF;
-    --epr-muted: #C9D3E0;
-    --epr-border: rgba(255,255,255,.2);
-    --epr-gold: #FF8A98;
-    --epr-overlay-rgb: 255,255,255;
-    --epr-panel-rgb: 19,48,90;
-    --epr-surface-3: #1A3D6E;
-
-    background: #0B1F3A;
-    color: #FFFFFF;
-    border-bottom: 4px solid #C8102E !important;
+    background: var(--epr-surface);
+    border: 1px solid var(--epr-border);
+    border-bottom: 3px solid var(--epr-gold) !important;
     border-radius: 0 0 14px 14px;
     padding: 14px 20px 16px !important;
 }
@@ -46,7 +33,7 @@ h1 {
 .brand-text h1 {
     font-size: 1.9rem;
     font-weight: 700;
-    letter-spacing: .03em;
+    letter-spacing: -.02em;
     line-height: 1;
 }
 
@@ -61,7 +48,6 @@ h1 {
 .todays-races > h2 {
     margin: 0 0 4px;
     font-size: 1.35rem;
-    text-transform: uppercase;
     color: var(--epr-text);
 }
 

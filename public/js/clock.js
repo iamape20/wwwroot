@@ -1,6 +1,6 @@
 /*
 ==========================================================
- Running Rail
+ Placed
  File : js/clock.js
  Version : 1.0.0
 ==========================================================
@@ -117,9 +117,9 @@ function updateClock() {
 				display.style.borderColor = "#DC2626";
 				display.style.color = "#DC2626";
 			} else {
-				display.style.background = "rgba(255,107,125, 0.15)";
-				display.style.borderColor = "#FF6B7D";
-				display.style.color = "#FF6B7D";
+				display.style.background = "rgba(62,201,138, 0.15)";
+				display.style.borderColor = "#3EC98A";
+				display.style.color = "#3EC98A";
 			}
 
 			// MOVED HERE - was outside the if(next){...} block, would throw on
