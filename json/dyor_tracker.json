@@ -32266,10 +32266,16 @@
       "fav": {
         "horse": "HEART OF GLASS",
         "price": "6/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "3/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-20T12:20:56.063Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "10/11"
     },
     {
       "id": "2026-12-20|Fakenham|12:45",
@@ -32289,10 +32295,29 @@
       },
       "recordedAt": "2026-12-20T12:30:55.252Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-20|Lingfield|13:03",
+      "date": "2026-12-20",
+      "course": "Lingfield",
+      "time": "13:03",
+      "horse": "FORCE OF LIGHT",
+      "price": "4/11",
+      "runners": 9,
+      "liveHorse": "FORCE OF LIGHT",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "FORCE OF LIGHT",
+        "price": "4/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-20T12:50:50.056Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1173,
+    "recorded": 1174,
     "pick": {
       "settled": 1168,
       "won": 244,
@@ -32300,9 +32325,9 @@
       "roi": -15.7
     },
     "favourite": {
-      "settled": 1166,
+      "settled": 1167,
       "won": 398,
-      "pl": -50.88,
+      "pl": -51.88,
       "roi": -4.4
     },
     "agree": {
