@@ -15,12 +15,12 @@ const CHECKLIST_LABELS = {
     tripChange: "Trip Change",
     course: "Course",
     distance: "Distance",
-    recentForm: "Recent Form",
+    recentForm: "Last Run",   // scores the last run only (2026-12-20: was "Recent Form", read as clashing with "% on form")
     speed: "Speed",
     going: "Going",
-    draw: "Draw",
+    draw: "Badly Drawn?",   // the checklist asks a question: Yes = badly drawn = 0 points (2026-12-20)
     fitness: "Fitness",
-    firstTimeAids: "First-time Aids",
+    firstTimeAids: "First-time Blinkers/Visor?",   // Yes = first time today = 0 points; No = 1 (2026-12-20)
     jockey: "Jockey",
     jockeyForm: "Jockey Form",
     trainer: "Trainer",
@@ -478,7 +478,7 @@ function formLineHtml(runner) {
     const last = f.lastPos == null ? "debut" : f.lastPos === "DNF" ? "last time did not finish" : `last time ${f.lastPos}${f.lastRunners ? `/${f.lastRunners}` : ""}`;
     const cls = f.lastClass && f.todayClass ? (f.todayClass > f.lastClass ? " &middot; down in class" : f.todayClass < f.lastClass ? " &middot; up in class" : "") : "";
     const hit = ([w]) => w > 0 ? " form-hit" : "";
-    return `<div class="runner-form-line" title="Chance of winning on form alone - class, course, distance, going, recent runs. No price in it.">
+    return `<div class="runner-form-line" title="Form pick model: chance of winning on form alone - its last 4 runs measured against today's rivals, plus class, course, distance and going wins. No price in it. The Last Run check below scores only the last run.">
         <span class="form-chance"><b>${Math.round(100 * c)}%</b> on form</span>
         <span class="form-fact${hit(f.course)}" title="${tip("This course", f.course)}">C ${rec(f.course)}</span>
         <span class="form-fact${hit(f.dist)}" title="${tip("This trip (within 10%)", f.dist)}">D ${rec(f.dist)}</span>
@@ -984,7 +984,7 @@ function buildEngineBreakdownPanel(engineDetails, starsPart = null) {
                         : "N/A";
 
                 const confidenceText =
-                    data?.confidence || "";
+                    data?.confidence ? `${data.confidence} confidence` : "";   // how sure the engine is of this part, not its level (2026-12-20)
 
                 const reasonsText =
                     (data?.reasons || []).join("; ") ||
