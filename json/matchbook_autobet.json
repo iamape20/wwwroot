@@ -2,7 +2,7 @@
   "mode": "DRY RUN",
   "startedAt": "2026-10-29T08:35:35.463Z",
   "startPot": 100,
-  "pot": 87.3,
+  "pot": 88.45,
   "bets": [
     {
       "id": "2026-10-30|Uttoxeter|13:07",
@@ -5044,7 +5044,11 @@
       ],
       "status": "placed",
       "stake": 1.09,
-      "matched": 1.09
+      "matched": 1.09,
+      "result": "won",
+      "pl": 2.24,
+      "potAfter": 89.54,
+      "settledAt": "2026-12-20T13:00:58.017Z"
     },
     {
       "id": "2026-12-20|Fakenham|12:45|TRIP|ZARAQUELLE",
@@ -5083,9 +5087,13 @@
       ],
       "status": "placed",
       "stake": 1.09,
-      "matched": 1.09
+      "matched": 1.09,
+      "result": "lost",
+      "pl": -1.09,
+      "potAfter": 88.45,
+      "settledAt": "2026-12-20T13:00:58.022Z"
     }
   ],
-  "updatedAt": "2026-12-20T12:50:48.611Z",
+  "updatedAt": "2026-12-20T13:00:58.148Z",
   "bankPeak": 109.65222
 }

@@ -32291,10 +32291,14 @@
       "fav": {
         "horse": "AMBERELLI",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "15/8"
       },
       "recordedAt": "2026-12-20T12:30:55.252Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "15/8"
     },
     {
       "id": "2026-12-20|Lingfield|13:03",
@@ -32314,10 +32318,29 @@
       },
       "recordedAt": "2026-12-20T12:50:50.056Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-20|Fakenham|13:15",
+      "date": "2026-12-20",
+      "course": "Fakenham",
+      "time": "13:15",
+      "horse": "BEST WOMEN",
+      "price": "6/1",
+      "runners": 4,
+      "liveHorse": "LISNAMURRICAN",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "LISNAMURRICAN",
+        "price": "10/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-20T13:00:59.571Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1174,
+    "recorded": 1175,
     "pick": {
       "settled": 1168,
       "won": 244,
