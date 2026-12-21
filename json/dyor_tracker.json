@@ -32940,10 +32940,18 @@
       "fav": {
         "horse": "ALWAYS BUSY",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "2/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-21T14:01:46.767Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "3/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-21|Huntingdon|14:20",
@@ -32959,10 +32967,18 @@
       "fav": {
         "horse": "COTTON SOCKS",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "6/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-21T14:11:01.865Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-21|Taunton|14:30",
@@ -33001,21 +33017,40 @@
       },
       "recordedAt": "2026-12-21T14:31:08.678Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-21|Huntingdon|14:50",
+      "date": "2026-12-21",
+      "course": "Huntingdon",
+      "time": "14:50",
+      "horse": "KALLY DES BRUYERES",
+      "price": "2/1",
+      "runners": 8,
+      "liveHorse": "KALLY DES BRUYERES",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "KALLY DES BRUYERES",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-21T14:41:03.102Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1200,
+    "recorded": 1201,
     "pick": {
-      "settled": 1189,
+      "settled": 1191,
       "won": 248,
-      "pl": -194.62,
-      "roi": -16.4
+      "pl": -196.62,
+      "roi": -16.5
     },
     "favourite": {
-      "settled": 1189,
+      "settled": 1191,
       "won": 405,
-      "pl": -58.46,
-      "roi": -4.9
+      "pl": -60.46,
+      "roi": -5.1
     },
     "agree": {
       "settled": 353,
@@ -33024,10 +33059,10 @@
       "roi": -0.5
     },
     "disagree": {
-      "settled": 836,
+      "settled": 838,
       "won": 107,
-      "pl": -192.77,
-      "roi": -23.1
+      "pl": -194.77,
+      "roi": -23.2
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
