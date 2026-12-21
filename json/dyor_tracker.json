@@ -32659,10 +32659,18 @@
       "fav": {
         "horse": "LHEUR DE GLOIRE",
         "price": "7/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "15/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-21T12:11:11.403Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-21|Taunton|12:30",
@@ -32701,20 +32709,39 @@
       },
       "recordedAt": "2026-12-21T12:31:23.948Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-21|Huntingdon|12:50",
+      "date": "2026-12-21",
+      "course": "Huntingdon",
+      "time": "12:50",
+      "horse": "BELLADABALL",
+      "price": "9/4",
+      "runners": 14,
+      "liveHorse": "BELLADABALL",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "BELLADABALL",
+        "price": "9/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-21T12:41:23.850Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1188,
+    "recorded": 1189,
     "pick": {
-      "settled": 1182,
+      "settled": 1183,
       "won": 248,
-      "pl": -187.62,
+      "pl": -188.62,
       "roi": -15.9
     },
     "favourite": {
-      "settled": 1182,
+      "settled": 1183,
       "won": 405,
-      "pl": -51.46,
+      "pl": -52.46,
       "roi": -4.4
     },
     "agree": {
@@ -32724,10 +32751,10 @@
       "roi": 0
     },
     "disagree": {
-      "settled": 831,
+      "settled": 832,
       "won": 107,
-      "pl": -187.77,
-      "roi": -22.6
+      "pl": -188.77,
+      "roi": -22.7
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
