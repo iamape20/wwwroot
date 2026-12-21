@@ -32994,10 +32994,16 @@
       "fav": {
         "horse": "BERTIE WOOSTER",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-21T14:21:04.699Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "13/2"
     },
     {
       "id": "2026-12-21|Musselburgh|14:40",
@@ -33036,10 +33042,29 @@
       },
       "recordedAt": "2026-12-21T14:41:03.102Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-21|Taunton|15:00",
+      "date": "2026-12-21",
+      "course": "Taunton",
+      "time": "15:00",
+      "horse": "DUBLINOFFICECALLIN",
+      "price": "11/8",
+      "runners": 6,
+      "liveHorse": "DUBLINOFFICECALLIN",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "DUBLINOFFICECALLIN",
+        "price": "11/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-21T14:51:04.422Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1201,
+    "recorded": 1202,
     "pick": {
       "settled": 1191,
       "won": 248,
@@ -33047,10 +33072,10 @@
       "roi": -16.5
     },
     "favourite": {
-      "settled": 1191,
+      "settled": 1192,
       "won": 405,
-      "pl": -60.46,
-      "roi": -5.1
+      "pl": -61.46,
+      "roi": -5.2
     },
     "agree": {
       "settled": 353,
