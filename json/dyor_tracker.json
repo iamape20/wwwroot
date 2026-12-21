@@ -32811,10 +32811,14 @@
       "fav": {
         "horse": "ANNIES PASS",
         "price": "4/9",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "2/5"
       },
       "recordedAt": "2026-12-21T13:11:16.303Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "2/5"
     },
     {
       "id": "2026-12-21|Taunton|13:30",
@@ -32853,10 +32857,29 @@
       },
       "recordedAt": "2026-12-21T13:31:07.405Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-21|Huntingdon|13:50",
+      "date": "2026-12-21",
+      "course": "Huntingdon",
+      "time": "13:50",
+      "horse": "KALHANDRION",
+      "price": "3/1",
+      "runners": 7,
+      "liveHorse": "KALHANDRION",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "KALHANDRION",
+        "price": "3/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-21T13:41:30.773Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1194,
+    "recorded": 1195,
     "pick": {
       "settled": 1186,
       "won": 248,

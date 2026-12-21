@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:31:03.692Z",
+  "generatedAt": "2026-12-21T13:41:26.200Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-21",
       "course": "Huntingdon",
       "off": "13:20",
-      "horse": "ANNIES PASS"
-    }
-  ],
-  "recent": [
+      "horse": "ANNIES PASS",
+      "phase": "STOPPED",
+      "result": "won",
+      "bsp": null,
+      "pl": null,
+      "settledAt": null
+    },
     {
       "date": "2026-12-19",
       "course": "Newcastle",
@@ -174,21 +179,10 @@
       "bsp": 2.44,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-17",
-      "course": "Lingfield",
-      "off": "13:10",
-      "horse": "RAW SPEED",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 2.27735124,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-21T13:31:03.559Z",
+    "updatedAt": "2026-12-21T13:41:26.028Z",
     "claude": {
       "races": 38,
       "won": 7,
