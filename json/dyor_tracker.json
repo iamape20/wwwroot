@@ -33019,10 +33019,14 @@
       "fav": {
         "horse": "EVALUATION",
         "price": "6/5",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/4"
       },
       "recordedAt": "2026-12-21T14:31:08.678Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "5/4"
     },
     {
       "id": "2026-12-21|Huntingdon|14:50",
@@ -33061,10 +33065,29 @@
       },
       "recordedAt": "2026-12-21T14:51:04.422Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-21|Musselburgh|15:10",
+      "date": "2026-12-21",
+      "course": "Musselburgh",
+      "time": "15:10",
+      "horse": "JIMMY THE JET",
+      "price": "5/1",
+      "runners": 9,
+      "liveHorse": "DESERT BOY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "DESERT BOY",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-21T15:01:00.450Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1202,
+    "recorded": 1203,
     "pick": {
       "settled": 1191,
       "won": 248,
