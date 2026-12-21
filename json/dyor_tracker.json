@@ -32740,10 +32740,14 @@
       "fav": {
         "horse": "BELLADABALL",
         "price": "9/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "3/1"
       },
       "recordedAt": "2026-12-21T12:41:23.850Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "3/1"
     },
     {
       "id": "2026-12-21|Taunton|13:00",
@@ -32782,10 +32786,29 @@
       },
       "recordedAt": "2026-12-21T13:01:09.605Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-21|Huntingdon|13:20",
+      "date": "2026-12-21",
+      "course": "Huntingdon",
+      "time": "13:20",
+      "horse": "ANNIES PASS",
+      "price": "4/9",
+      "runners": 6,
+      "liveHorse": "ANNIES PASS",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "ANNIES PASS",
+        "price": "4/9",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-21T13:11:16.303Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1191,
+    "recorded": 1192,
     "pick": {
       "settled": 1185,
       "won": 248,
