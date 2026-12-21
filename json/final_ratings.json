@@ -30,7 +30,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "13/8",
+            "current_odds": "6/4",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -326,13 +326,13 @@
                 "confidence": "High",
                 "reasons": [
                   "Market Rank 1",
-                  "Odds 13/8",
+                  "Odds 6/4",
                   "Current favourite"
                 ],
                 "metrics": {
                   "rank": 1,
-                  "odds": "13/8",
-                  "decimal_odds": 2.625,
+                  "odds": "6/4",
+                  "decimal_odds": 2.5,
                   "favourite": true,
                   "runners_with_prices": 12
                 }
@@ -460,7 +460,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Steady",
-                "evidence": "13/8 → 13/8 (20 snapshots)"
+                "evidence": "13/8 → 6/4 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -962,7 +962,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "10/3 → 9/2 (20 snapshots)"
+                "evidence": "10/3 → 9/2 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -997,7 +997,7 @@
             "checklist_points": "3.6/16.5",
             "checklist_earned_points": 3.6,
             "stat_rating": 7.71,
-            "meta_rating": 15.25,
+            "meta_rating": 16.83,
             "trainer_trend": "flat",
             "form_chance": 0.094,
             "form_facts": {
@@ -1394,7 +1394,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Steady",
-                "evidence": "11/4 → 11/4 (20 snapshots)"
+                "evidence": "11/4 → 11/4 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -1476,7 +1476,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "7/1",
+            "current_odds": "15/2",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -1652,12 +1652,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 5",
-                  "Odds 7/1"
+                  "Odds 15/2"
                 ],
                 "metrics": {
                   "rank": 5,
-                  "odds": "7/1",
-                  "decimal_odds": 8,
+                  "odds": "15/2",
+                  "decimal_odds": 8.5,
                   "favourite": false,
                   "runners_with_prices": 12
                 }
@@ -1790,7 +1790,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Steady",
-                "evidence": "15/2 → 7/1 (20 snapshots)"
+                "evidence": "15/2 → 15/2 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -2772,7 +2772,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "17/2 → 28/1 (20 snapshots)"
+                "evidence": "17/2 → 28/1 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -2827,436 +2827,6 @@
               "going": [
                 0,
                 6
-              ],
-              "cd": false,
-              "type": "Hurdle",
-              "typeWins": 0,
-              "lastClass": 4,
-              "todayClass": 4,
-              "or": null
-            }
-          },
-          {
-            "name": "ARTABAN",
-            "id": 1218630,
-            "formsummary": "3-0",
-            "official_no": 1,
-            "draw": "",
-            "weight": "11-4",
-            "age": 5,
-            "foaled": "2021-02-06",
-            "sex": "g",
-            "trainer": "P F Nicholls",
-            "trainer_id": 115,
-            "jockey": "Sam Twiston-Davies",
-            "jockey_id": 693,
-            "jockey_claim": 0,
-            "current_class": "4",
-            "ride_status": "RUNNER",
-            "current_odds": "9/2",
-            "historical_odds": [],
-            "race_history_stats": [],
-            "horse_lifetime_stats": [],
-            "medication": [],
-            "insights": [],
-            "past_results": [
-              {
-                "date": "2026-11-19",
-                "pos": 11,
-                "win": false,
-                "place": false,
-                "runners": 15,
-                "course": "Warwick",
-                "course_code": "WAR",
-                "dist": "2m",
-                "distance_furlongs": 16,
-                "class": 4,
-                "weight": 158,
-                "weight_st": "11-4",
-                "going": "Soft (Good to Soft in places)",
-                "odds": "33/1",
-                "draw": null,
-                "official_rating": "null",
-                "bha": "null",
-                "trainer": "P F Nicholls",
-                "trainer_id": 115,
-                "jockey": "Sam Twiston-Davies",
-                "jockey_id": 693,
-                "ride_description": "Mid-division, pushed along after 4th, no response",
-                "beaten_lengths": "1/2 length",
-                "beaten_to_winner": 39.35,
-                "race_id": 949226,
-                "race_name": "Olly Murphy Proudly Sponsored By Betano 'National Hunt' Maiden Hurdle (GBB Race) (Div 1)",
-                "position_in_market": 7,
-                "favourite": false,
-                "race_type": "Hurdle",
-                "handicap": false,
-                "novice": false,
-                "mares": false,
-                "prize": 5446,
-                "days_since_previous_run": 240
-              },
-              {
-                "date": "2026-03-24",
-                "pos": 3,
-                "win": false,
-                "place": true,
-                "runners": 6,
-                "course": "Taunton",
-                "course_code": "TAU",
-                "dist": "2m",
-                "distance_furlongs": 16,
-                "class": 5,
-                "weight": 156,
-                "weight_st": "11-2",
-                "going": "Good",
-                "odds": "7/4",
-                "draw": null,
-                "official_rating": "null",
-                "bha": "null",
-                "trainer": "P F Nicholls",
-                "trainer_id": 115,
-                "jockey": "Harry Cobden",
-                "jockey_id": 711,
-                "ride_description": "Chased leader, raced in third tracking leaders after 3f, ridden and outpaced over 2f out, plugged on from over 1f out, not match for first two",
-                "beaten_lengths": "7 1/2l",
-                "beaten_to_winner": 11.25,
-                "race_id": 908680,
-                "race_name": "South West Rail Solutions Open NH Flat Race (GBB Race)",
-                "position_in_market": 2,
-                "favourite": false,
-                "race_type": "NH Flat",
-                "handicap": false,
-                "novice": false,
-                "mares": false,
-                "prize": 2722,
-                "days_since_previous_run": null
-              }
-            ],
-            "is_unexposed": true,
-            "silk_url": "https://www.sportinglife.com/images/silks/20261221tau123001.png",
-            "headgear": [],
-            "race_course": "Taunton",
-            "race_going": "Good",
-            "race_distance": "2m 104y",
-            "race_time": "12:30",
-            "race_class": "4",
-            "race_id": 954374,
-            "non_runner": false,
-            "timeform_stars": 2,
-            "historical_runs": 2,
-            "days_since_run": 32,
-            "last_run_date_used": "2026-11-19",
-            "history": {
-              "averageOR": null,
-              "wins": 0,
-              "places": 1,
-              "averageFinish": 7,
-              "daysSinceRun": 32
-            },
-            "form": {
-              "raw": "3-0",
-              "runs": 2,
-              "wins": 0,
-              "places": 1,
-              "strikeRate": 0,
-              "placeRate": 50,
-              "nonFinishers": 0,
-              "lastRun": 10,
-              "trend": "Stable",
-              "momentum": 32,
-              "consistency": 2,
-              "positions": [
-                10,
-                3
-              ]
-            },
-            "speed_figure": 94,
-            "horse_profile": {
-              "running_style": "PROMINENT",
-              "running_style_confidence": 57,
-              "style_scores": {
-                "LEADER": 0,
-                "PROMINENT": 4,
-                "MIDFIELD": 3,
-                "HELD_UP": 0,
-                "UNKNOWN": 0
-              },
-              "style_distribution": {
-                "LEADER": 0,
-                "PROMINENT": 57,
-                "MIDFIELD": 43,
-                "HELD_UP": 0
-              },
-              "sample_size": 2
-            },
-            "v2_score": 35.3,
-            "power_rating": 35.3,
-            "confidence": 28,
-            "confidence_grade": "CAUTIOUS",
-            "rating_breakdown": {
-              "form": {
-                "score": 15,
-                "weight": 0.3,
-                "weighted": 4.5
-              },
-              "context": {
-                "score": 24,
-                "weight": 0.15,
-                "weighted": 3.6
-              },
-              "market": {
-                "score": 86,
-                "weight": 0.2,
-                "weighted": 17.2
-              },
-              "verdict": {
-                "score": 40,
-                "weight": 0.35,
-                "weighted": 14
-              },
-              "stars": {
-                "score": 40,
-                "weight": 4,
-                "weighted": -4,
-                "stars": 2
-              }
-            },
-            "engine_details": {
-              "form": {
-                "engine": "form",
-                "score": 15,
-                "confidence": "Low",
-                "reasons": [
-                  "Recent form: 3-0"
-                ],
-                "metrics": {
-                  "runs": 2,
-                  "wins": 0,
-                  "places": 1,
-                  "strikeRate": 0,
-                  "placeRate": 50,
-                  "trend": "Stable",
-                  "momentum": 32,
-                  "consistency": 2,
-                  "nonFinishers": 0
-                }
-              },
-              "context": {
-                "engine": "context",
-                "score": 24,
-                "confidence": "Low",
-                "reasons": [
-                  "1 place",
-                  "Ran 32 days ago",
-                  "Trainer hot form: 8/22 placed last 14 days"
-                ],
-                "metrics": {
-                  "averageOR": 0,
-                  "wins": 0,
-                  "places": 1,
-                  "averageFinish": 7,
-                  "daysSinceRun": 32,
-                  "trainerFormPoints": 7,
-                  "jockeyOnDebutantPoints": 0,
-                  "jockeyWonOutsiderPoints": 0
-                }
-              },
-              "market": {
-                "engine": "market",
-                "score": 86,
-                "confidence": "High",
-                "reasons": [
-                  "Market Rank 3",
-                  "Odds 9/2"
-                ],
-                "metrics": {
-                  "rank": 3,
-                  "odds": "9/2",
-                  "decimal_odds": 5.5,
-                  "favourite": false,
-                  "runners_with_prices": 12
-                }
-              },
-              "verdict": {
-                "engine": "verdict",
-                "score": 40,
-                "confidence": "Low",
-                "reasons": [],
-                "metrics": {
-                  "mentioned": false,
-                  "analystRank": 0
-                }
-              }
-            },
-            "checklist_rating": 38.7,
-            "checklist_breakdown": {
-              "class": {
-                "points": 0,
-                "max": 3,
-                "answer": "Neither",
-                "evidence": null
-              },
-              "classChange": {
-                "points": 0,
-                "max": 0.25,
-                "answer": "Same",
-                "evidence": "11th, 19/11/2026, Class 4 both times"
-              },
-              "tripChange": {
-                "points": 0,
-                "max": 0,
-                "answer": "Same",
-                "evidence": "Same trip as last run (16.5f)"
-              },
-              "recentForm": {
-                "points": 0,
-                "max": 3,
-                "answer": "Well beaten",
-                "evidence": "11th, 19/11/2026, finished 11th last time"
-              },
-              "speed": {
-                "points": 2,
-                "max": 2,
-                "answer": "Yes",
-                "evidence": "Speed figure 94 vs best in race 103 (9lb behind)"
-              },
-              "classDropRatingEdge": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "No official rating available for comparison"
-              },
-              "draw": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null
-              },
-              "fitness": {
-                "points": 1,
-                "max": 1,
-                "answer": "Yes",
-                "evidence": "32 days since last run (19/11/2026)"
-              },
-              "firstTimeAids": {
-                "points": 1,
-                "max": 1,
-                "answer": "No",
-                "evidence": null
-              },
-              "jockey": {
-                "points": 0,
-                "max": 1,
-                "answer": "No",
-                "evidence": "11th, 19/11/2026, Sam Twiston-Davies"
-              },
-              "jockeyForm": {
-                "points": 1,
-                "max": 1,
-                "answer": "Yes",
-                "evidence": "13 of 39 rides placed in the last 14 days"
-              },
-              "trainer": {
-                "points": 1,
-                "max": 1,
-                "answer": "Yes",
-                "evidence": "8 of 22 runners placed in the last 14 days"
-              },
-              "weightChange": {
-                "points": 0,
-                "max": 0.25,
-                "answer": "Same",
-                "evidence": "11th, 19/11/2026, Same weight as last time"
-              },
-              "trainerCourse": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "Fewer than 10 runs at this course on record"
-              },
-              "jockeyCourse": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "Fewer than 10 runs at this course on record"
-              },
-              "jockeyTrainerCombo": {
-                "points": 0,
-                "max": 1,
-                "answer": "No",
-                "evidence": "19.2% with this jockey (26 runs) vs 18% overall for this trainer"
-              },
-              "jockeyOnDebutant": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "Not a debutant - see jockey/jockeyForm instead"
-              },
-              "marketMove": {
-                "points": 0,
-                "max": 1,
-                "answer": "Steady",
-                "evidence": "4/1 → 9/2 (20 snapshots)"
-              },
-              "winningMark": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null
-              },
-              "runningStyle": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "Not enough classifiable running commentary"
-              },
-              "beatenFavourite": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null
-              }
-            },
-            "rated_weight_advantage": {
-              "runnerOR": null,
-              "medianOR": null,
-              "declaredWeight": 158,
-              "jockeyClaim": 0,
-              "effectiveWeight": 158,
-              "medianEffectiveWeight": 158,
-              "orAdvantage": null,
-              "weightAdvantage": 0,
-              "combined": null
-            },
-            "checklist_points": "6/15.5",
-            "checklist_earned_points": 6,
-            "stat_rating": 8.04,
-            "meta_rating": 14.65,
-            "trainer_trend": "flat",
-            "form_chance": 0.115,
-            "form_facts": {
-              "runs": 2,
-              "wins": 0,
-              "lastPos": 11,
-              "lastRunners": 15,
-              "daysOff": 32,
-              "course": [
-                0,
-                1
-              ],
-              "dist": [
-                0,
-                2
-              ],
-              "going": [
-                0,
-                1
               ],
               "cd": false,
               "type": "Hurdle",
@@ -3597,7 +3167,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Steady",
-                "evidence": "100/1 → 100/1 (20 snapshots)"
+                "evidence": "100/1 → 100/1 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -3649,6 +3219,436 @@
               "dist": [
                 0,
                 1
+              ],
+              "going": [
+                0,
+                1
+              ],
+              "cd": false,
+              "type": "Hurdle",
+              "typeWins": 0,
+              "lastClass": 4,
+              "todayClass": 4,
+              "or": null
+            }
+          },
+          {
+            "name": "ARTABAN",
+            "id": 1218630,
+            "formsummary": "3-0",
+            "official_no": 1,
+            "draw": "",
+            "weight": "11-4",
+            "age": 5,
+            "foaled": "2021-02-06",
+            "sex": "g",
+            "trainer": "P F Nicholls",
+            "trainer_id": 115,
+            "jockey": "Sam Twiston-Davies",
+            "jockey_id": 693,
+            "jockey_claim": 0,
+            "current_class": "4",
+            "ride_status": "RUNNER",
+            "current_odds": "5/1",
+            "historical_odds": [],
+            "race_history_stats": [],
+            "horse_lifetime_stats": [],
+            "medication": [],
+            "insights": [],
+            "past_results": [
+              {
+                "date": "2026-11-19",
+                "pos": 11,
+                "win": false,
+                "place": false,
+                "runners": 15,
+                "course": "Warwick",
+                "course_code": "WAR",
+                "dist": "2m",
+                "distance_furlongs": 16,
+                "class": 4,
+                "weight": 158,
+                "weight_st": "11-4",
+                "going": "Soft (Good to Soft in places)",
+                "odds": "33/1",
+                "draw": null,
+                "official_rating": "null",
+                "bha": "null",
+                "trainer": "P F Nicholls",
+                "trainer_id": 115,
+                "jockey": "Sam Twiston-Davies",
+                "jockey_id": 693,
+                "ride_description": "Mid-division, pushed along after 4th, no response",
+                "beaten_lengths": "1/2 length",
+                "beaten_to_winner": 39.35,
+                "race_id": 949226,
+                "race_name": "Olly Murphy Proudly Sponsored By Betano 'National Hunt' Maiden Hurdle (GBB Race) (Div 1)",
+                "position_in_market": 7,
+                "favourite": false,
+                "race_type": "Hurdle",
+                "handicap": false,
+                "novice": false,
+                "mares": false,
+                "prize": 5446,
+                "days_since_previous_run": 240
+              },
+              {
+                "date": "2026-03-24",
+                "pos": 3,
+                "win": false,
+                "place": true,
+                "runners": 6,
+                "course": "Taunton",
+                "course_code": "TAU",
+                "dist": "2m",
+                "distance_furlongs": 16,
+                "class": 5,
+                "weight": 156,
+                "weight_st": "11-2",
+                "going": "Good",
+                "odds": "7/4",
+                "draw": null,
+                "official_rating": "null",
+                "bha": "null",
+                "trainer": "P F Nicholls",
+                "trainer_id": 115,
+                "jockey": "Harry Cobden",
+                "jockey_id": 711,
+                "ride_description": "Chased leader, raced in third tracking leaders after 3f, ridden and outpaced over 2f out, plugged on from over 1f out, not match for first two",
+                "beaten_lengths": "7 1/2l",
+                "beaten_to_winner": 11.25,
+                "race_id": 908680,
+                "race_name": "South West Rail Solutions Open NH Flat Race (GBB Race)",
+                "position_in_market": 2,
+                "favourite": false,
+                "race_type": "NH Flat",
+                "handicap": false,
+                "novice": false,
+                "mares": false,
+                "prize": 2722,
+                "days_since_previous_run": null
+              }
+            ],
+            "is_unexposed": true,
+            "silk_url": "https://www.sportinglife.com/images/silks/20261221tau123001.png",
+            "headgear": [],
+            "race_course": "Taunton",
+            "race_going": "Good",
+            "race_distance": "2m 104y",
+            "race_time": "12:30",
+            "race_class": "4",
+            "race_id": 954374,
+            "non_runner": false,
+            "timeform_stars": 2,
+            "historical_runs": 2,
+            "days_since_run": 32,
+            "last_run_date_used": "2026-11-19",
+            "history": {
+              "averageOR": null,
+              "wins": 0,
+              "places": 1,
+              "averageFinish": 7,
+              "daysSinceRun": 32
+            },
+            "form": {
+              "raw": "3-0",
+              "runs": 2,
+              "wins": 0,
+              "places": 1,
+              "strikeRate": 0,
+              "placeRate": 50,
+              "nonFinishers": 0,
+              "lastRun": 10,
+              "trend": "Stable",
+              "momentum": 32,
+              "consistency": 2,
+              "positions": [
+                10,
+                3
+              ]
+            },
+            "speed_figure": 94,
+            "horse_profile": {
+              "running_style": "PROMINENT",
+              "running_style_confidence": 57,
+              "style_scores": {
+                "LEADER": 0,
+                "PROMINENT": 4,
+                "MIDFIELD": 3,
+                "HELD_UP": 0,
+                "UNKNOWN": 0
+              },
+              "style_distribution": {
+                "LEADER": 0,
+                "PROMINENT": 57,
+                "MIDFIELD": 43,
+                "HELD_UP": 0
+              },
+              "sample_size": 2
+            },
+            "v2_score": 34.1,
+            "power_rating": 34.1,
+            "confidence": 28,
+            "confidence_grade": "CAUTIOUS",
+            "rating_breakdown": {
+              "form": {
+                "score": 15,
+                "weight": 0.3,
+                "weighted": 4.5
+              },
+              "context": {
+                "score": 24,
+                "weight": 0.15,
+                "weighted": 3.6
+              },
+              "market": {
+                "score": 80,
+                "weight": 0.2,
+                "weighted": 16
+              },
+              "verdict": {
+                "score": 40,
+                "weight": 0.35,
+                "weighted": 14
+              },
+              "stars": {
+                "score": 40,
+                "weight": 4,
+                "weighted": -4,
+                "stars": 2
+              }
+            },
+            "engine_details": {
+              "form": {
+                "engine": "form",
+                "score": 15,
+                "confidence": "Low",
+                "reasons": [
+                  "Recent form: 3-0"
+                ],
+                "metrics": {
+                  "runs": 2,
+                  "wins": 0,
+                  "places": 1,
+                  "strikeRate": 0,
+                  "placeRate": 50,
+                  "trend": "Stable",
+                  "momentum": 32,
+                  "consistency": 2,
+                  "nonFinishers": 0
+                }
+              },
+              "context": {
+                "engine": "context",
+                "score": 24,
+                "confidence": "Low",
+                "reasons": [
+                  "1 place",
+                  "Ran 32 days ago",
+                  "Trainer hot form: 8/22 placed last 14 days"
+                ],
+                "metrics": {
+                  "averageOR": 0,
+                  "wins": 0,
+                  "places": 1,
+                  "averageFinish": 7,
+                  "daysSinceRun": 32,
+                  "trainerFormPoints": 7,
+                  "jockeyOnDebutantPoints": 0,
+                  "jockeyWonOutsiderPoints": 0
+                }
+              },
+              "market": {
+                "engine": "market",
+                "score": 80,
+                "confidence": "Medium",
+                "reasons": [
+                  "Market Rank 4",
+                  "Odds 5/1"
+                ],
+                "metrics": {
+                  "rank": 4,
+                  "odds": "5/1",
+                  "decimal_odds": 6,
+                  "favourite": false,
+                  "runners_with_prices": 12
+                }
+              },
+              "verdict": {
+                "engine": "verdict",
+                "score": 40,
+                "confidence": "Low",
+                "reasons": [],
+                "metrics": {
+                  "mentioned": false,
+                  "analystRank": 0
+                }
+              }
+            },
+            "checklist_rating": 38.7,
+            "checklist_breakdown": {
+              "class": {
+                "points": 0,
+                "max": 3,
+                "answer": "Neither",
+                "evidence": null
+              },
+              "classChange": {
+                "points": 0,
+                "max": 0.25,
+                "answer": "Same",
+                "evidence": "11th, 19/11/2026, Class 4 both times"
+              },
+              "tripChange": {
+                "points": 0,
+                "max": 0,
+                "answer": "Same",
+                "evidence": "Same trip as last run (16.5f)"
+              },
+              "recentForm": {
+                "points": 0,
+                "max": 3,
+                "answer": "Well beaten",
+                "evidence": "11th, 19/11/2026, finished 11th last time"
+              },
+              "speed": {
+                "points": 2,
+                "max": 2,
+                "answer": "Yes",
+                "evidence": "Speed figure 94 vs best in race 103 (9lb behind)"
+              },
+              "classDropRatingEdge": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "No official rating available for comparison"
+              },
+              "draw": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null
+              },
+              "fitness": {
+                "points": 1,
+                "max": 1,
+                "answer": "Yes",
+                "evidence": "32 days since last run (19/11/2026)"
+              },
+              "firstTimeAids": {
+                "points": 1,
+                "max": 1,
+                "answer": "No",
+                "evidence": null
+              },
+              "jockey": {
+                "points": 0,
+                "max": 1,
+                "answer": "No",
+                "evidence": "11th, 19/11/2026, Sam Twiston-Davies"
+              },
+              "jockeyForm": {
+                "points": 1,
+                "max": 1,
+                "answer": "Yes",
+                "evidence": "13 of 39 rides placed in the last 14 days"
+              },
+              "trainer": {
+                "points": 1,
+                "max": 1,
+                "answer": "Yes",
+                "evidence": "8 of 22 runners placed in the last 14 days"
+              },
+              "weightChange": {
+                "points": 0,
+                "max": 0.25,
+                "answer": "Same",
+                "evidence": "11th, 19/11/2026, Same weight as last time"
+              },
+              "trainerCourse": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "Fewer than 10 runs at this course on record"
+              },
+              "jockeyCourse": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "Fewer than 10 runs at this course on record"
+              },
+              "jockeyTrainerCombo": {
+                "points": 0,
+                "max": 1,
+                "answer": "No",
+                "evidence": "19.2% with this jockey (26 runs) vs 18% overall for this trainer"
+              },
+              "jockeyOnDebutant": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "Not a debutant - see jockey/jockeyForm instead"
+              },
+              "marketMove": {
+                "points": 0,
+                "max": 1,
+                "answer": "Drifter",
+                "evidence": "4/1 → 5/1 (21 snapshots)"
+              },
+              "winningMark": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null
+              },
+              "runningStyle": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "Not enough classifiable running commentary"
+              },
+              "beatenFavourite": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null
+              }
+            },
+            "rated_weight_advantage": {
+              "runnerOR": null,
+              "medianOR": null,
+              "declaredWeight": 158,
+              "jockeyClaim": 0,
+              "effectiveWeight": 158,
+              "medianEffectiveWeight": 158,
+              "orAdvantage": null,
+              "weightAdvantage": 0,
+              "combined": null
+            },
+            "checklist_points": "6/15.5",
+            "checklist_earned_points": 6,
+            "stat_rating": 8.04,
+            "meta_rating": 13.25,
+            "trainer_trend": "flat",
+            "form_chance": 0.115,
+            "form_facts": {
+              "runs": 2,
+              "wins": 0,
+              "lastPos": 11,
+              "lastRunners": 15,
+              "daysOff": 32,
+              "course": [
+                0,
+                1
+              ],
+              "dist": [
+                0,
+                2
               ],
               "going": [
                 0,
@@ -4027,7 +4027,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "80/1 → 100/1 (20 snapshots)"
+                "evidence": "80/1 → 100/1 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -4382,7 +4382,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "50/1 → 66/1 (20 snapshots)"
+                "evidence": "50/1 → 66/1 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -4776,7 +4776,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "50/1 → 66/1 (20 snapshots)"
+                "evidence": "50/1 → 66/1 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -5285,7 +5285,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "40/1 → 100/1 (20 snapshots)"
+                "evidence": "40/1 → 100/1 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -5971,7 +5971,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Steamer",
-                "evidence": "80/1 → 33/1 (20 snapshots)"
+                "evidence": "80/1 → 33/1 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -9674,7 +9674,7 @@
             "jockey_claim": 5,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "9/2",
+            "current_odds": "4/1",
             "historical_odds": [],
             "race_history_stats": [
               {
@@ -10841,12 +10841,12 @@
                 "confidence": "High",
                 "reasons": [
                   "Market Rank 2",
-                  "Odds 9/2"
+                  "Odds 4/1"
                 ],
                 "metrics": {
                   "rank": 2,
-                  "odds": "9/2",
-                  "decimal_odds": 5.5,
+                  "odds": "4/1",
+                  "decimal_odds": 5,
                   "favourite": false,
                   "runners_with_prices": 10
                 }
@@ -10974,7 +10974,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Steamer",
-                "evidence": "11/2 → 9/2 (21 snapshots)"
+                "evidence": "11/2 → 4/1 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -13017,7 +13017,7 @@
             "jockey_claim": 10,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "25/1",
+            "current_odds": "33/1",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -14648,12 +14648,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 10",
-                  "Odds 25/1"
+                  "Odds 33/1"
                 ],
                 "metrics": {
                   "rank": 10,
-                  "odds": "25/1",
-                  "decimal_odds": 26,
+                  "odds": "33/1",
+                  "decimal_odds": 34,
                   "favourite": false,
                   "runners_with_prices": 10
                 }
@@ -14782,7 +14782,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "20/1 → 25/1 (21 snapshots)"
+                "evidence": "20/1 → 33/1 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -28980,8 +28980,8 @@
               },
               "sample_size": 8
             },
-            "v2_score": 39.2,
-            "power_rating": 39.2,
+            "v2_score": 38,
+            "power_rating": 38,
             "confidence": 47,
             "confidence_grade": "MODERATE",
             "rating_breakdown": {
@@ -28996,9 +28996,9 @@
                 "weighted": 7.8
               },
               "market": {
-                "score": 56,
+                "score": 50,
                 "weight": 0.2,
-                "weighted": 11.2
+                "weighted": 10
               },
               "verdict": {
                 "score": 40,
@@ -29054,14 +29054,14 @@
               },
               "market": {
                 "engine": "market",
-                "score": 56,
+                "score": 50,
                 "confidence": "Medium",
                 "reasons": [
-                  "Market Rank 8",
+                  "Market Rank 9",
                   "Odds 20/1"
                 ],
                 "metrics": {
-                  "rank": 8,
+                  "rank": 9,
                   "odds": "20/1",
                   "decimal_odds": 21,
                   "favourite": false,
@@ -29228,7 +29228,7 @@
             "checklist_points": "4.25/13.5",
             "checklist_earned_points": 4.25,
             "stat_rating": 8.71,
-            "meta_rating": 6.69,
+            "meta_rating": 6.05,
             "trainer_trend": "hot",
             "form_chance": 0.049,
             "form_facts": {
@@ -29274,7 +29274,7 @@
             "jockey_claim": 7,
             "current_class": "5",
             "ride_status": "RUNNER",
-            "current_odds": "33/1",
+            "current_odds": "25/1",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -31225,12 +31225,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 10",
-                  "Odds 33/1"
+                  "Odds 25/1"
                 ],
                 "metrics": {
                   "rank": 10,
-                  "odds": "33/1",
-                  "decimal_odds": 34,
+                  "odds": "25/1",
+                  "decimal_odds": 26,
                   "favourite": false,
                   "runners_with_prices": 13
                 }
@@ -31357,8 +31357,8 @@
               "marketMove": {
                 "points": 0,
                 "max": 1,
-                "answer": "Drifter",
-                "evidence": "25/1 → 33/1 (21 snapshots)"
+                "answer": "Steady",
+                "evidence": "25/1 → 25/1 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -31394,7 +31394,7 @@
             "checklist_points": "3.75/14.5",
             "checklist_earned_points": 3.75,
             "stat_rating": 7.8,
-            "meta_rating": 4.03,
+            "meta_rating": 4.95,
             "trainer_trend": null,
             "form_chance": 0.152,
             "form_facts": {
@@ -32198,11 +32198,11 @@
                 "score": 45,
                 "confidence": "Medium",
                 "reasons": [
-                  "Market Rank 10",
+                  "Market Rank 11",
                   "Odds 33/1"
                 ],
                 "metrics": {
-                  "rank": 10,
+                  "rank": 11,
                   "odds": "33/1",
                   "decimal_odds": 34,
                   "favourite": false,
@@ -32369,7 +32369,7 @@
             "checklist_points": "1/15.25",
             "checklist_earned_points": 1,
             "stat_rating": 8.84,
-            "meta_rating": 3.88,
+            "meta_rating": 3.5,
             "trainer_trend": null,
             "form_chance": 0.027,
             "form_facts": {
@@ -32399,509 +32399,6 @@
             }
           },
           {
-            "name": "KNOWSTONE",
-            "id": 1206947,
-            "formsummary": "55-77",
-            "official_no": 9,
-            "draw": "",
-            "weight": "10-5",
-            "age": 4,
-            "foaled": "2022-01-28",
-            "sex": "f",
-            "trainer": "N J Hawke",
-            "trainer_id": 443,
-            "jockey": "David Noonan",
-            "jockey_id": 752,
-            "jockey_claim": 0,
-            "current_class": "5",
-            "ride_status": "RUNNER",
-            "current_odds": "33/1",
-            "historical_odds": [],
-            "race_history_stats": [],
-            "horse_lifetime_stats": [],
-            "medication": [],
-            "insights": [],
-            "past_results": [
-              {
-                "date": "2026-12-04",
-                "pos": 7,
-                "win": false,
-                "place": false,
-                "runners": 9,
-                "course": "Uttoxeter",
-                "course_code": "UTT",
-                "dist": "2m 3f 207y",
-                "distance_furlongs": 19.94,
-                "class": 5,
-                "weight": 143,
-                "weight_st": "10-3",
-                "going": "Good to Soft (Good in places)",
-                "odds": "50/1",
-                "draw": null,
-                "official_rating": 80,
-                "bha": 80,
-                "trainer": "N J Hawke",
-                "trainer_id": 443,
-                "jockey": "James Best",
-                "jockey_id": 733,
-                "ride_description": "Always towards rear",
-                "beaten_lengths": "14l",
-                "beaten_to_winner": 42.25,
-                "race_id": 951749,
-                "race_name": "Moorland Contract Group Novices' Handicap Hurdle",
-                "position_in_market": 8,
-                "favourite": false,
-                "race_type": "Hurdle",
-                "handicap": true,
-                "novice": true,
-                "mares": false,
-                "prize": 3248,
-                "days_since_previous_run": 44
-              },
-              {
-                "date": "2026-10-21",
-                "pos": 7,
-                "win": false,
-                "place": false,
-                "runners": 10,
-                "course": "Worcester",
-                "course_code": "WOR",
-                "dist": "2m",
-                "distance_furlongs": 16,
-                "class": 4,
-                "weight": 153,
-                "weight_st": "10-13",
-                "going": "Good to Soft",
-                "odds": "150/1",
-                "draw": null,
-                "official_rating": "null",
-                "bha": "null",
-                "trainer": "N J Hawke",
-                "trainer_id": 443,
-                "jockey": "David Noonan",
-                "jockey_id": 752,
-                "ride_description": "Midfield, outpaced approaching 3 out, soon lost touch",
-                "beaten_lengths": "15l",
-                "beaten_to_winner": 38.75,
-                "race_id": 944578,
-                "race_name": "Richard And Ann Hitchings Memorial Mares' Novices' Hurdle (GBB Race) (Div 2)",
-                "position_in_market": 7,
-                "favourite": false,
-                "race_type": "Hurdle",
-                "handicap": false,
-                "novice": true,
-                "mares": true,
-                "prize": 5446,
-                "days_since_previous_run": 314
-              },
-              {
-                "date": "2025-12-11",
-                "pos": 5,
-                "win": false,
-                "place": false,
-                "runners": 6,
-                "course": "Taunton",
-                "course_code": "TAU",
-                "dist": "2m",
-                "distance_furlongs": 16,
-                "class": 4,
-                "weight": 147,
-                "weight_st": "10-7",
-                "going": "Good (Good to Soft in places)",
-                "odds": "80/1",
-                "draw": null,
-                "official_rating": "null",
-                "bha": "null",
-                "trainer": "N J Hawke",
-                "trainer_id": 443,
-                "jockey": "James Davies",
-                "jockey_id": 746,
-                "ride_description": "In touch with leaders, lost place after 3 out, weakening when mistake 2 out",
-                "beaten_lengths": "15l",
-                "beaten_to_winner": 27.3,
-                "race_id": 893318,
-                "race_name": "Kings College Taunton EBF Junior 'National Hunt' Hurdle (GBB Race)",
-                "position_in_market": 6,
-                "favourite": false,
-                "race_type": "Hurdle",
-                "handicap": false,
-                "novice": false,
-                "mares": false,
-                "prize": 4955,
-                "days_since_previous_run": 11
-              },
-              {
-                "date": "2025-11-30",
-                "pos": 5,
-                "win": false,
-                "place": false,
-                "runners": 5,
-                "course": "Leicester",
-                "course_code": "LEI",
-                "dist": "1m 7f 113y",
-                "distance_furlongs": 15.51,
-                "class": 4,
-                "weight": 154,
-                "weight_st": "11-0",
-                "going": "Soft",
-                "odds": "20/1",
-                "draw": null,
-                "official_rating": "null",
-                "bha": "null",
-                "trainer": "N J Hawke",
-                "trainer_id": 443,
-                "jockey": "James Davies",
-                "jockey_id": 746,
-                "ride_description": "Raced in last, asked for effort after 3 out, no impression",
-                "beaten_lengths": "10l",
-                "beaten_to_winner": 18.5,
-                "race_id": 891823,
-                "race_name": "British EBF Fillies' Junior 'National Hunt' Hurdle (GBB Race)",
-                "position_in_market": 3,
-                "favourite": false,
-                "race_type": "Hurdle",
-                "handicap": false,
-                "novice": false,
-                "mares": false,
-                "prize": 4901,
-                "days_since_previous_run": null
-              }
-            ],
-            "is_unexposed": false,
-            "silk_url": "https://www.sportinglife.com/images/silks/20261221tau140009.png",
-            "headgear": [],
-            "race_course": "Taunton",
-            "race_going": "Good",
-            "race_distance": "2m 104y",
-            "race_time": "14:00",
-            "race_class": "5",
-            "race_id": 954377,
-            "non_runner": false,
-            "timeform_stars": 2,
-            "historical_runs": 4,
-            "days_since_run": 17,
-            "last_run_date_used": "2026-12-04",
-            "history": {
-              "averageOR": 80,
-              "wins": 0,
-              "places": 0,
-              "averageFinish": 6,
-              "daysSinceRun": 17
-            },
-            "form": {
-              "raw": "55-77",
-              "runs": 4,
-              "wins": 0,
-              "places": 0,
-              "strikeRate": 0,
-              "placeRate": 0,
-              "nonFinishers": 0,
-              "lastRun": 7,
-              "trend": "Declining",
-              "momentum": 22,
-              "consistency": 92,
-              "positions": [
-                7,
-                7,
-                5,
-                5
-              ]
-            },
-            "speed_figure": 95,
-            "horse_profile": {
-              "running_style": "HELD_UP",
-              "running_style_confidence": 67,
-              "style_scores": {
-                "LEADER": 0,
-                "PROMINENT": 0,
-                "MIDFIELD": 5,
-                "HELD_UP": 10,
-                "UNKNOWN": 0
-              },
-              "style_distribution": {
-                "LEADER": 0,
-                "PROMINENT": 0,
-                "MIDFIELD": 33,
-                "HELD_UP": 67
-              },
-              "sample_size": 4
-            },
-            "v2_score": 33.1,
-            "power_rating": 33.1,
-            "confidence": 41,
-            "confidence_grade": "CAUTIOUS",
-            "rating_breakdown": {
-              "form": {
-                "score": 31,
-                "weight": 0.3,
-                "weighted": 9.3
-              },
-              "context": {
-                "score": 32,
-                "weight": 0.15,
-                "weighted": 4.8
-              },
-              "market": {
-                "score": 45,
-                "weight": 0.2,
-                "weighted": 9
-              },
-              "verdict": {
-                "score": 40,
-                "weight": 0.35,
-                "weighted": 14
-              },
-              "stars": {
-                "score": 40,
-                "weight": 4,
-                "weighted": -4,
-                "stars": 2
-              }
-            },
-            "engine_details": {
-              "form": {
-                "engine": "form",
-                "score": 31,
-                "confidence": "Medium",
-                "reasons": [
-                  "Recent form: 55-77"
-                ],
-                "metrics": {
-                  "runs": 4,
-                  "wins": 0,
-                  "places": 0,
-                  "strikeRate": 0,
-                  "placeRate": 0,
-                  "trend": "Declining",
-                  "momentum": 22,
-                  "consistency": 92,
-                  "nonFinishers": 0
-                }
-              },
-              "context": {
-                "engine": "context",
-                "score": 32,
-                "confidence": "Low",
-                "reasons": [
-                  "Average OR 80",
-                  "Ran 17 days ago",
-                  "Trainer hot form: 5/11 placed last 14 days"
-                ],
-                "metrics": {
-                  "averageOR": 80,
-                  "wins": 0,
-                  "places": 0,
-                  "averageFinish": 6,
-                  "daysSinceRun": 17,
-                  "trainerFormPoints": 7,
-                  "jockeyOnDebutantPoints": 0,
-                  "jockeyWonOutsiderPoints": 0
-                }
-              },
-              "market": {
-                "engine": "market",
-                "score": 45,
-                "confidence": "Medium",
-                "reasons": [
-                  "Market Rank 10",
-                  "Odds 33/1"
-                ],
-                "metrics": {
-                  "rank": 10,
-                  "odds": "33/1",
-                  "decimal_odds": 34,
-                  "favourite": false,
-                  "runners_with_prices": 13
-                }
-              },
-              "verdict": {
-                "engine": "verdict",
-                "score": 40,
-                "confidence": "Low",
-                "reasons": [],
-                "metrics": {
-                  "mentioned": false,
-                  "analystRank": 0
-                }
-              }
-            },
-            "checklist_rating": 22.9,
-            "checklist_breakdown": {
-              "class": {
-                "points": 0,
-                "max": 3,
-                "answer": "Neither",
-                "evidence": null
-              },
-              "classChange": {
-                "points": 0,
-                "max": 0.25,
-                "answer": "Same",
-                "evidence": "7th, 04/12/2026, Class 5 both times"
-              },
-              "tripChange": {
-                "points": 0,
-                "max": 0,
-                "answer": "Down",
-                "evidence": "-3.5f vs last run (19.9f → 16.5f)"
-              },
-              "recentForm": {
-                "points": 0,
-                "max": 3,
-                "answer": "Well beaten",
-                "evidence": "7th, 04/12/2026, finished 7th last time"
-              },
-              "speed": {
-                "points": 0,
-                "max": 2,
-                "answer": "No",
-                "evidence": "Speed figure 95 vs best in race 113 (18lb behind)"
-              },
-              "classDropRatingEdge": {
-                "points": 0,
-                "max": 1,
-                "answer": "No",
-                "evidence": "OR 80 vs highest in race 102 - not the field's top rating"
-              },
-              "draw": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null
-              },
-              "fitness": {
-                "points": 1,
-                "max": 1,
-                "answer": "Yes",
-                "evidence": "17 days since last run (04/12/2026)"
-              },
-              "firstTimeAids": {
-                "points": 1,
-                "max": 1,
-                "answer": "No",
-                "evidence": null
-              },
-              "jockey": {
-                "points": 0,
-                "max": 1,
-                "answer": "No",
-                "evidence": "7th, 21/10/2026, David Noonan"
-              },
-              "jockeyForm": {
-                "points": 1,
-                "max": 1,
-                "answer": "Yes",
-                "evidence": "5 of 24 rides placed in the last 14 days"
-              },
-              "trainer": {
-                "points": 1,
-                "max": 1,
-                "answer": "Yes",
-                "evidence": "5 of 11 runners placed in the last 14 days"
-              },
-              "weightChange": {
-                "points": 0,
-                "max": 0.25,
-                "answer": "Up",
-                "evidence": "7th, 04/12/2026, 2lb more than last time"
-              },
-              "trainerCourse": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "Fewer than 10 runs at this course on record"
-              },
-              "jockeyCourse": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "Fewer than 10 runs at this course on record"
-              },
-              "jockeyTrainerCombo": {
-                "points": 0,
-                "max": 1,
-                "answer": "No",
-                "evidence": "0% with this jockey (19 runs) vs 8% overall for this trainer"
-              },
-              "jockeyOnDebutant": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "Not a debutant - see jockey/jockeyForm instead"
-              },
-              "marketMove": {
-                "points": 0,
-                "max": 1,
-                "answer": "Steady",
-                "evidence": "33/1 → 33/1 (21 snapshots)"
-              },
-              "winningMark": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "No past wins with a recorded rating"
-              },
-              "runningStyle": {
-                "points": 0,
-                "max": 1,
-                "answer": "Fades",
-                "evidence": "0 stayed-on, 2 faded, of last 2 classifiable runs"
-              },
-              "beatenFavourite": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null
-              }
-            },
-            "rated_weight_advantage": {
-              "runnerOR": 80,
-              "medianOR": 80,
-              "declaredWeight": 145,
-              "jockeyClaim": 0,
-              "effectiveWeight": 145,
-              "medianEffectiveWeight": 153,
-              "orAdvantage": 0,
-              "weightAdvantage": 8,
-              "combined": 8
-            },
-            "checklist_points": "4/17.5",
-            "checklist_earned_points": 4,
-            "stat_rating": 7,
-            "meta_rating": 3.72,
-            "trainer_trend": "hot",
-            "form_chance": 0.026,
-            "form_facts": {
-              "runs": 4,
-              "wins": 0,
-              "lastPos": 7,
-              "lastRunners": 9,
-              "daysOff": 17,
-              "course": [
-                0,
-                1
-              ],
-              "dist": [
-                0,
-                3
-              ],
-              "going": [
-                0,
-                3
-              ],
-              "cd": false,
-              "type": "Hurdle",
-              "typeWins": 0,
-              "lastClass": 5,
-              "todayClass": 5,
-              "or": 80
-            }
-          },
-          {
             "name": "FREDDIE FLEETFOOT",
             "id": 1058201,
             "formsummary": "22-P7P6",
@@ -32918,7 +32415,7 @@
             "jockey_claim": 7,
             "current_class": "5",
             "ride_status": "RUNNER",
-            "current_odds": "25/1",
+            "current_odds": "16/1",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -33705,8 +33202,8 @@
               },
               "sample_size": 20
             },
-            "v2_score": 32.5,
-            "power_rating": 32.5,
+            "v2_score": 33.6,
+            "power_rating": 33.6,
             "confidence": 47,
             "confidence_grade": "MODERATE",
             "rating_breakdown": {
@@ -33721,9 +33218,9 @@
                 "weighted": 2.85
               },
               "market": {
-                "score": 50,
+                "score": 56,
                 "weight": 0.2,
-                "weighted": 10
+                "weighted": 11.2
               },
               "verdict": {
                 "score": 40,
@@ -33778,16 +33275,16 @@
               },
               "market": {
                 "engine": "market",
-                "score": 50,
+                "score": 56,
                 "confidence": "Medium",
                 "reasons": [
-                  "Market Rank 9",
-                  "Odds 25/1"
+                  "Market Rank 8",
+                  "Odds 16/1"
                 ],
                 "metrics": {
-                  "rank": 9,
-                  "odds": "25/1",
-                  "decimal_odds": 26,
+                  "rank": 8,
+                  "odds": "16/1",
+                  "decimal_odds": 17,
                   "favourite": false,
                   "runners_with_prices": 13
                 }
@@ -33914,7 +33411,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Steamer",
-                "evidence": "35/1 → 25/1 (21 snapshots)"
+                "evidence": "35/1 → 16/1 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -33950,7 +33447,7 @@
             "checklist_points": "3/17.5",
             "checklist_earned_points": 3,
             "stat_rating": 10.11,
-            "meta_rating": 3.98,
+            "meta_rating": 4.75,
             "trainer_trend": null,
             "form_chance": 0.059,
             "form_facts": {
@@ -33977,6 +33474,509 @@
               "lastClass": 5,
               "todayClass": 5,
               "or": 69
+            }
+          },
+          {
+            "name": "KNOWSTONE",
+            "id": 1206947,
+            "formsummary": "55-77",
+            "official_no": 9,
+            "draw": "",
+            "weight": "10-5",
+            "age": 4,
+            "foaled": "2022-01-28",
+            "sex": "f",
+            "trainer": "N J Hawke",
+            "trainer_id": 443,
+            "jockey": "David Noonan",
+            "jockey_id": 752,
+            "jockey_claim": 0,
+            "current_class": "5",
+            "ride_status": "RUNNER",
+            "current_odds": "33/1",
+            "historical_odds": [],
+            "race_history_stats": [],
+            "horse_lifetime_stats": [],
+            "medication": [],
+            "insights": [],
+            "past_results": [
+              {
+                "date": "2026-12-04",
+                "pos": 7,
+                "win": false,
+                "place": false,
+                "runners": 9,
+                "course": "Uttoxeter",
+                "course_code": "UTT",
+                "dist": "2m 3f 207y",
+                "distance_furlongs": 19.94,
+                "class": 5,
+                "weight": 143,
+                "weight_st": "10-3",
+                "going": "Good to Soft (Good in places)",
+                "odds": "50/1",
+                "draw": null,
+                "official_rating": 80,
+                "bha": 80,
+                "trainer": "N J Hawke",
+                "trainer_id": 443,
+                "jockey": "James Best",
+                "jockey_id": 733,
+                "ride_description": "Always towards rear",
+                "beaten_lengths": "14l",
+                "beaten_to_winner": 42.25,
+                "race_id": 951749,
+                "race_name": "Moorland Contract Group Novices' Handicap Hurdle",
+                "position_in_market": 8,
+                "favourite": false,
+                "race_type": "Hurdle",
+                "handicap": true,
+                "novice": true,
+                "mares": false,
+                "prize": 3248,
+                "days_since_previous_run": 44
+              },
+              {
+                "date": "2026-10-21",
+                "pos": 7,
+                "win": false,
+                "place": false,
+                "runners": 10,
+                "course": "Worcester",
+                "course_code": "WOR",
+                "dist": "2m",
+                "distance_furlongs": 16,
+                "class": 4,
+                "weight": 153,
+                "weight_st": "10-13",
+                "going": "Good to Soft",
+                "odds": "150/1",
+                "draw": null,
+                "official_rating": "null",
+                "bha": "null",
+                "trainer": "N J Hawke",
+                "trainer_id": 443,
+                "jockey": "David Noonan",
+                "jockey_id": 752,
+                "ride_description": "Midfield, outpaced approaching 3 out, soon lost touch",
+                "beaten_lengths": "15l",
+                "beaten_to_winner": 38.75,
+                "race_id": 944578,
+                "race_name": "Richard And Ann Hitchings Memorial Mares' Novices' Hurdle (GBB Race) (Div 2)",
+                "position_in_market": 7,
+                "favourite": false,
+                "race_type": "Hurdle",
+                "handicap": false,
+                "novice": true,
+                "mares": true,
+                "prize": 5446,
+                "days_since_previous_run": 314
+              },
+              {
+                "date": "2025-12-11",
+                "pos": 5,
+                "win": false,
+                "place": false,
+                "runners": 6,
+                "course": "Taunton",
+                "course_code": "TAU",
+                "dist": "2m",
+                "distance_furlongs": 16,
+                "class": 4,
+                "weight": 147,
+                "weight_st": "10-7",
+                "going": "Good (Good to Soft in places)",
+                "odds": "80/1",
+                "draw": null,
+                "official_rating": "null",
+                "bha": "null",
+                "trainer": "N J Hawke",
+                "trainer_id": 443,
+                "jockey": "James Davies",
+                "jockey_id": 746,
+                "ride_description": "In touch with leaders, lost place after 3 out, weakening when mistake 2 out",
+                "beaten_lengths": "15l",
+                "beaten_to_winner": 27.3,
+                "race_id": 893318,
+                "race_name": "Kings College Taunton EBF Junior 'National Hunt' Hurdle (GBB Race)",
+                "position_in_market": 6,
+                "favourite": false,
+                "race_type": "Hurdle",
+                "handicap": false,
+                "novice": false,
+                "mares": false,
+                "prize": 4955,
+                "days_since_previous_run": 11
+              },
+              {
+                "date": "2025-11-30",
+                "pos": 5,
+                "win": false,
+                "place": false,
+                "runners": 5,
+                "course": "Leicester",
+                "course_code": "LEI",
+                "dist": "1m 7f 113y",
+                "distance_furlongs": 15.51,
+                "class": 4,
+                "weight": 154,
+                "weight_st": "11-0",
+                "going": "Soft",
+                "odds": "20/1",
+                "draw": null,
+                "official_rating": "null",
+                "bha": "null",
+                "trainer": "N J Hawke",
+                "trainer_id": 443,
+                "jockey": "James Davies",
+                "jockey_id": 746,
+                "ride_description": "Raced in last, asked for effort after 3 out, no impression",
+                "beaten_lengths": "10l",
+                "beaten_to_winner": 18.5,
+                "race_id": 891823,
+                "race_name": "British EBF Fillies' Junior 'National Hunt' Hurdle (GBB Race)",
+                "position_in_market": 3,
+                "favourite": false,
+                "race_type": "Hurdle",
+                "handicap": false,
+                "novice": false,
+                "mares": false,
+                "prize": 4901,
+                "days_since_previous_run": null
+              }
+            ],
+            "is_unexposed": false,
+            "silk_url": "https://www.sportinglife.com/images/silks/20261221tau140009.png",
+            "headgear": [],
+            "race_course": "Taunton",
+            "race_going": "Good",
+            "race_distance": "2m 104y",
+            "race_time": "14:00",
+            "race_class": "5",
+            "race_id": 954377,
+            "non_runner": false,
+            "timeform_stars": 2,
+            "historical_runs": 4,
+            "days_since_run": 17,
+            "last_run_date_used": "2026-12-04",
+            "history": {
+              "averageOR": 80,
+              "wins": 0,
+              "places": 0,
+              "averageFinish": 6,
+              "daysSinceRun": 17
+            },
+            "form": {
+              "raw": "55-77",
+              "runs": 4,
+              "wins": 0,
+              "places": 0,
+              "strikeRate": 0,
+              "placeRate": 0,
+              "nonFinishers": 0,
+              "lastRun": 7,
+              "trend": "Declining",
+              "momentum": 22,
+              "consistency": 92,
+              "positions": [
+                7,
+                7,
+                5,
+                5
+              ]
+            },
+            "speed_figure": 95,
+            "horse_profile": {
+              "running_style": "HELD_UP",
+              "running_style_confidence": 67,
+              "style_scores": {
+                "LEADER": 0,
+                "PROMINENT": 0,
+                "MIDFIELD": 5,
+                "HELD_UP": 10,
+                "UNKNOWN": 0
+              },
+              "style_distribution": {
+                "LEADER": 0,
+                "PROMINENT": 0,
+                "MIDFIELD": 33,
+                "HELD_UP": 67
+              },
+              "sample_size": 4
+            },
+            "v2_score": 33.1,
+            "power_rating": 33.1,
+            "confidence": 41,
+            "confidence_grade": "CAUTIOUS",
+            "rating_breakdown": {
+              "form": {
+                "score": 31,
+                "weight": 0.3,
+                "weighted": 9.3
+              },
+              "context": {
+                "score": 32,
+                "weight": 0.15,
+                "weighted": 4.8
+              },
+              "market": {
+                "score": 45,
+                "weight": 0.2,
+                "weighted": 9
+              },
+              "verdict": {
+                "score": 40,
+                "weight": 0.35,
+                "weighted": 14
+              },
+              "stars": {
+                "score": 40,
+                "weight": 4,
+                "weighted": -4,
+                "stars": 2
+              }
+            },
+            "engine_details": {
+              "form": {
+                "engine": "form",
+                "score": 31,
+                "confidence": "Medium",
+                "reasons": [
+                  "Recent form: 55-77"
+                ],
+                "metrics": {
+                  "runs": 4,
+                  "wins": 0,
+                  "places": 0,
+                  "strikeRate": 0,
+                  "placeRate": 0,
+                  "trend": "Declining",
+                  "momentum": 22,
+                  "consistency": 92,
+                  "nonFinishers": 0
+                }
+              },
+              "context": {
+                "engine": "context",
+                "score": 32,
+                "confidence": "Low",
+                "reasons": [
+                  "Average OR 80",
+                  "Ran 17 days ago",
+                  "Trainer hot form: 5/11 placed last 14 days"
+                ],
+                "metrics": {
+                  "averageOR": 80,
+                  "wins": 0,
+                  "places": 0,
+                  "averageFinish": 6,
+                  "daysSinceRun": 17,
+                  "trainerFormPoints": 7,
+                  "jockeyOnDebutantPoints": 0,
+                  "jockeyWonOutsiderPoints": 0
+                }
+              },
+              "market": {
+                "engine": "market",
+                "score": 45,
+                "confidence": "Medium",
+                "reasons": [
+                  "Market Rank 11",
+                  "Odds 33/1"
+                ],
+                "metrics": {
+                  "rank": 11,
+                  "odds": "33/1",
+                  "decimal_odds": 34,
+                  "favourite": false,
+                  "runners_with_prices": 13
+                }
+              },
+              "verdict": {
+                "engine": "verdict",
+                "score": 40,
+                "confidence": "Low",
+                "reasons": [],
+                "metrics": {
+                  "mentioned": false,
+                  "analystRank": 0
+                }
+              }
+            },
+            "checklist_rating": 22.9,
+            "checklist_breakdown": {
+              "class": {
+                "points": 0,
+                "max": 3,
+                "answer": "Neither",
+                "evidence": null
+              },
+              "classChange": {
+                "points": 0,
+                "max": 0.25,
+                "answer": "Same",
+                "evidence": "7th, 04/12/2026, Class 5 both times"
+              },
+              "tripChange": {
+                "points": 0,
+                "max": 0,
+                "answer": "Down",
+                "evidence": "-3.5f vs last run (19.9f → 16.5f)"
+              },
+              "recentForm": {
+                "points": 0,
+                "max": 3,
+                "answer": "Well beaten",
+                "evidence": "7th, 04/12/2026, finished 7th last time"
+              },
+              "speed": {
+                "points": 0,
+                "max": 2,
+                "answer": "No",
+                "evidence": "Speed figure 95 vs best in race 113 (18lb behind)"
+              },
+              "classDropRatingEdge": {
+                "points": 0,
+                "max": 1,
+                "answer": "No",
+                "evidence": "OR 80 vs highest in race 102 - not the field's top rating"
+              },
+              "draw": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null
+              },
+              "fitness": {
+                "points": 1,
+                "max": 1,
+                "answer": "Yes",
+                "evidence": "17 days since last run (04/12/2026)"
+              },
+              "firstTimeAids": {
+                "points": 1,
+                "max": 1,
+                "answer": "No",
+                "evidence": null
+              },
+              "jockey": {
+                "points": 0,
+                "max": 1,
+                "answer": "No",
+                "evidence": "7th, 21/10/2026, David Noonan"
+              },
+              "jockeyForm": {
+                "points": 1,
+                "max": 1,
+                "answer": "Yes",
+                "evidence": "5 of 24 rides placed in the last 14 days"
+              },
+              "trainer": {
+                "points": 1,
+                "max": 1,
+                "answer": "Yes",
+                "evidence": "5 of 11 runners placed in the last 14 days"
+              },
+              "weightChange": {
+                "points": 0,
+                "max": 0.25,
+                "answer": "Up",
+                "evidence": "7th, 04/12/2026, 2lb more than last time"
+              },
+              "trainerCourse": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "Fewer than 10 runs at this course on record"
+              },
+              "jockeyCourse": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "Fewer than 10 runs at this course on record"
+              },
+              "jockeyTrainerCombo": {
+                "points": 0,
+                "max": 1,
+                "answer": "No",
+                "evidence": "0% with this jockey (19 runs) vs 8% overall for this trainer"
+              },
+              "jockeyOnDebutant": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "Not a debutant - see jockey/jockeyForm instead"
+              },
+              "marketMove": {
+                "points": 0,
+                "max": 1,
+                "answer": "Steady",
+                "evidence": "33/1 → 33/1 (21 snapshots)"
+              },
+              "winningMark": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "No past wins with a recorded rating"
+              },
+              "runningStyle": {
+                "points": 0,
+                "max": 1,
+                "answer": "Fades",
+                "evidence": "0 stayed-on, 2 faded, of last 2 classifiable runs"
+              },
+              "beatenFavourite": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null
+              }
+            },
+            "rated_weight_advantage": {
+              "runnerOR": 80,
+              "medianOR": 80,
+              "declaredWeight": 145,
+              "jockeyClaim": 0,
+              "effectiveWeight": 145,
+              "medianEffectiveWeight": 153,
+              "orAdvantage": 0,
+              "weightAdvantage": 8,
+              "combined": 8
+            },
+            "checklist_points": "4/17.5",
+            "checklist_earned_points": 4,
+            "stat_rating": 7,
+            "meta_rating": 3.11,
+            "trainer_trend": "hot",
+            "form_chance": 0.026,
+            "form_facts": {
+              "runs": 4,
+              "wins": 0,
+              "lastPos": 7,
+              "lastRunners": 9,
+              "daysOff": 17,
+              "course": [
+                0,
+                1
+              ],
+              "dist": [
+                0,
+                3
+              ],
+              "going": [
+                0,
+                3
+              ],
+              "cd": false,
+              "type": "Hurdle",
+              "typeWins": 0,
+              "lastClass": 5,
+              "todayClass": 5,
+              "or": 80
             }
           },
           {
@@ -51578,7 +51578,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "5/2",
+            "current_odds": "11/4",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -51758,12 +51758,12 @@
                 "confidence": "High",
                 "reasons": [
                   "Market Rank 2",
-                  "Odds 5/2"
+                  "Odds 11/4"
                 ],
                 "metrics": {
                   "rank": 2,
-                  "odds": "5/2",
-                  "decimal_odds": 3.5,
+                  "odds": "11/4",
+                  "decimal_odds": 3.75,
                   "favourite": false,
                   "runners_with_prices": 10
                 }
@@ -51897,7 +51897,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "2/1 → 5/2 (21 snapshots)"
+                "evidence": "2/1 → 11/4 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -51979,7 +51979,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "13/2",
+            "current_odds": "7/1",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -52379,12 +52379,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 5",
-                  "Odds 13/2"
+                  "Odds 7/1"
                 ],
                 "metrics": {
                   "rank": 5,
-                  "odds": "13/2",
-                  "decimal_odds": 7.5,
+                  "odds": "7/1",
+                  "decimal_odds": 8,
                   "favourite": false,
                   "runners_with_prices": 10
                 }
@@ -52513,7 +52513,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "9/2 → 13/2 (21 snapshots)"
+                "evidence": "9/2 → 7/1 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -52549,7 +52549,7 @@
             "checklist_points": "5.8/17.5",
             "checklist_earned_points": 5.8,
             "stat_rating": 11.85,
-            "meta_rating": 12.45,
+            "meta_rating": 10.97,
             "trainer_trend": "flat",
             "form_chance": 0.241,
             "form_facts": {
@@ -52595,7 +52595,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "11/2",
+            "current_odds": "9/2",
             "historical_odds": [],
             "race_history_stats": [
               {
@@ -52733,12 +52733,12 @@
                 "confidence": "High",
                 "reasons": [
                   "Market Rank 3",
-                  "Odds 11/2"
+                  "Odds 9/2"
                 ],
                 "metrics": {
                   "rank": 3,
-                  "odds": "11/2",
-                  "decimal_odds": 6.5,
+                  "odds": "9/2",
+                  "decimal_odds": 5.5,
                   "favourite": false,
                   "runners_with_prices": 10
                 }
@@ -52868,7 +52868,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Steamer",
-                "evidence": "7/1 → 11/2 (21 snapshots)"
+                "evidence": "7/1 → 9/2 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -52929,6 +52929,473 @@
               "type": "Hurdle",
               "typeWins": 0,
               "lastClass": null,
+              "todayClass": 4,
+              "or": null
+            }
+          },
+          {
+            "name": "ARM'S OF AN ANGEL",
+            "id": 1221307,
+            "formsummary": "PP/C5-43",
+            "official_no": 7,
+            "draw": "",
+            "weight": "10-11",
+            "age": 5,
+            "foaled": "2021-03-01",
+            "sex": "m",
+            "trainer": "D Killahena & G McPherson",
+            "trainer_id": 168,
+            "jockey": "Sean Quinlan",
+            "jockey_id": 729,
+            "jockey_claim": 0,
+            "current_class": "4",
+            "ride_status": "RUNNER",
+            "current_odds": "7/1",
+            "historical_odds": [],
+            "race_history_stats": [],
+            "horse_lifetime_stats": [],
+            "medication": [],
+            "insights": [],
+            "past_results": [
+              {
+                "date": "2026-11-28",
+                "pos": 3,
+                "win": false,
+                "place": true,
+                "runners": 6,
+                "course": "Doncaster",
+                "course_code": "DON",
+                "dist": "2m",
+                "distance_furlongs": 16,
+                "class": 4,
+                "weight": 147,
+                "weight_st": "10-7",
+                "going": "Good",
+                "odds": "5/1",
+                "draw": null,
+                "official_rating": "null",
+                "bha": "null",
+                "trainer": "D Killahena & G McPherson",
+                "trainer_id": 168,
+                "jockey": "Kielan Woods",
+                "jockey_id": 755,
+                "ride_description": "Midfield, headway to press winner and ridden after 2 out, kept on to briefly challenge winner after last, no extra final 110yds",
+                "beaten_lengths": "3 1/2l",
+                "beaten_to_winner": 5,
+                "race_id": 950765,
+                "race_name": "Howcroft Group Novices' Hurdle (GBB Race)",
+                "position_in_market": 4,
+                "favourite": false,
+                "race_type": "Hurdle",
+                "handicap": false,
+                "novice": true,
+                "mares": false,
+                "prize": 5446,
+                "days_since_previous_run": 31
+              },
+              {
+                "date": "2026-10-28",
+                "pos": 4,
+                "win": false,
+                "place": false,
+                "runners": 9,
+                "course": "Huntingdon",
+                "course_code": "HUN",
+                "dist": "1m 7f 171y",
+                "distance_furlongs": 15.78,
+                "class": 5,
+                "weight": 149,
+                "weight_st": "10-9",
+                "going": "Good",
+                "odds": "7/2",
+                "draw": null,
+                "official_rating": "null",
+                "bha": "null",
+                "trainer": "D Killahena & G McPherson",
+                "trainer_id": 168,
+                "jockey": "Kielan Woods",
+                "jockey_id": 755,
+                "ride_description": "Prominent, ridden 2f out, soon switched left, no extra and lost third inside final 110yds",
+                "beaten_lengths": "3/4 length",
+                "beaten_to_winner": 4.55,
+                "race_id": 945764,
+                "race_name": "Advertise At Huntingdon Racecourse Open NH Flat Race (GBB Race)",
+                "position_in_market": 3,
+                "favourite": false,
+                "race_type": "NH Flat",
+                "handicap": false,
+                "novice": false,
+                "mares": false,
+                "prize": 2178,
+                "days_since_previous_run": 189
+              },
+              {
+                "date": "2026-04-22",
+                "pos": 5,
+                "win": false,
+                "place": false,
+                "runners": 14,
+                "course": "Ludlow",
+                "course_code": "LUD",
+                "dist": "1m 7f 169y",
+                "distance_furlongs": 15.77,
+                "class": 4,
+                "weight": 156,
+                "weight_st": "11-2",
+                "going": "Good",
+                "odds": "6/1",
+                "draw": null,
+                "official_rating": "null",
+                "bha": "null",
+                "trainer": "D Killahena & G McPherson",
+                "trainer_id": 168,
+                "jockey": "David Bass",
+                "jockey_id": 714,
+                "ride_description": "Held up in rear, headway over 3f out, soon ridden, kept on over 1f out, no extra and dropped to fifth near finish",
+                "beaten_lengths": "1/2 length",
+                "beaten_to_winner": 4.1,
+                "race_id": 913280,
+                "race_name": "Powell & Company Construction Agricultural Buildings Mares' Open Maiden NH Flat Race (GBB Race)",
+                "position_in_market": 4,
+                "favourite": false,
+                "race_type": "NH Flat",
+                "handicap": false,
+                "novice": false,
+                "mares": true,
+                "prize": 3268,
+                "days_since_previous_run": null
+              }
+            ],
+            "is_unexposed": false,
+            "silk_url": "https://www.sportinglife.com/images/silks/20261221mus121007.png",
+            "headgear": [],
+            "race_course": "Musselburgh",
+            "race_going": "Soft (Good to Soft in places)",
+            "race_distance": "2m 3f 171y",
+            "race_time": "12:10",
+            "race_class": "4",
+            "race_id": 954380,
+            "non_runner": false,
+            "timeform_stars": 3,
+            "historical_runs": 3,
+            "days_since_run": 23,
+            "last_run_date_used": "2026-11-28",
+            "history": {
+              "averageOR": null,
+              "wins": 0,
+              "places": 1,
+              "averageFinish": 4,
+              "daysSinceRun": 23
+            },
+            "form": {
+              "raw": "PP/C5-43",
+              "runs": 5,
+              "wins": 0,
+              "places": 1,
+              "strikeRate": 0,
+              "placeRate": 20,
+              "nonFinishers": 2,
+              "lastRun": 3,
+              "trend": "Improving",
+              "momentum": 57,
+              "consistency": 95,
+              "positions": [
+                3,
+                4,
+                5
+              ]
+            },
+            "speed_figure": 93,
+            "horse_profile": {
+              "running_style": "HELD_UP",
+              "running_style_confidence": 65,
+              "style_scores": {
+                "LEADER": 0,
+                "PROMINENT": 3,
+                "MIDFIELD": 3,
+                "HELD_UP": 11,
+                "UNKNOWN": 0
+              },
+              "style_distribution": {
+                "LEADER": 0,
+                "PROMINENT": 18,
+                "MIDFIELD": 18,
+                "HELD_UP": 65
+              },
+              "sample_size": 3
+            },
+            "v2_score": 47.9,
+            "power_rating": 47.9,
+            "confidence": 37,
+            "confidence_grade": "CAUTIOUS",
+            "rating_breakdown": {
+              "form": {
+                "score": 55,
+                "weight": 0.3,
+                "weighted": 16.5
+              },
+              "context": {
+                "score": 17,
+                "weight": 0.15,
+                "weighted": 2.55
+              },
+              "market": {
+                "score": 74,
+                "weight": 0.2,
+                "weighted": 14.8
+              },
+              "verdict": {
+                "score": 40,
+                "weight": 0.35,
+                "weighted": 14
+              },
+              "stars": {
+                "score": 60,
+                "weight": 4,
+                "weighted": 0,
+                "stars": 3
+              }
+            },
+            "engine_details": {
+              "form": {
+                "engine": "form",
+                "score": 55,
+                "confidence": "Low",
+                "reasons": [
+                  "Recent form: PP/C5-43"
+                ],
+                "metrics": {
+                  "runs": 5,
+                  "wins": 0,
+                  "places": 1,
+                  "strikeRate": 0,
+                  "placeRate": 20,
+                  "trend": "Improving",
+                  "momentum": 57,
+                  "consistency": 95,
+                  "nonFinishers": 2
+                }
+              },
+              "context": {
+                "engine": "context",
+                "score": 17,
+                "confidence": "Low",
+                "reasons": [
+                  "1 place",
+                  "Ran 23 days ago"
+                ],
+                "metrics": {
+                  "averageOR": 0,
+                  "wins": 0,
+                  "places": 1,
+                  "averageFinish": 4,
+                  "daysSinceRun": 23,
+                  "trainerFormPoints": 0,
+                  "jockeyOnDebutantPoints": 0,
+                  "jockeyWonOutsiderPoints": 0
+                }
+              },
+              "market": {
+                "engine": "market",
+                "score": 74,
+                "confidence": "Medium",
+                "reasons": [
+                  "Market Rank 5",
+                  "Odds 7/1"
+                ],
+                "metrics": {
+                  "rank": 5,
+                  "odds": "7/1",
+                  "decimal_odds": 8,
+                  "favourite": false,
+                  "runners_with_prices": 10
+                }
+              },
+              "verdict": {
+                "engine": "verdict",
+                "score": 40,
+                "confidence": "Low",
+                "reasons": [],
+                "metrics": {
+                  "mentioned": false,
+                  "analystRank": 0
+                }
+              }
+            },
+            "checklist_rating": 33.1,
+            "checklist_breakdown": {
+              "class": {
+                "points": 0,
+                "max": 3,
+                "answer": "Neither",
+                "evidence": null
+              },
+              "classChange": {
+                "points": 0,
+                "max": 0.25,
+                "answer": "Same",
+                "evidence": "3rd, 28/11/2026, Class 4 both times"
+              },
+              "tripChange": {
+                "points": 0,
+                "max": 0,
+                "answer": "Up",
+                "evidence": "+3.8f vs last run (16.0f → 19.8f)"
+              },
+              "recentForm": {
+                "points": 1.8,
+                "max": 3,
+                "answer": "Placed",
+                "evidence": "3rd, 28/11/2026, finished 3rd last time"
+              },
+              "speed": {
+                "points": 0,
+                "max": 2,
+                "answer": "No",
+                "evidence": "Speed figure 93 vs best in race 119 (26lb behind)"
+              },
+              "classDropRatingEdge": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "No official rating available for comparison"
+              },
+              "draw": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null
+              },
+              "fitness": {
+                "points": 1,
+                "max": 1,
+                "answer": "Yes",
+                "evidence": "23 days since last run (28/11/2026)"
+              },
+              "firstTimeAids": {
+                "points": 1,
+                "max": 1,
+                "answer": "No",
+                "evidence": null
+              },
+              "jockey": {
+                "points": 0,
+                "max": 1,
+                "answer": "No",
+                "evidence": null
+              },
+              "jockeyForm": {
+                "points": 1,
+                "max": 1,
+                "answer": "Yes",
+                "evidence": "13 of 32 rides placed in the last 14 days"
+              },
+              "trainer": {
+                "points": 0,
+                "max": 1,
+                "answer": "No",
+                "evidence": "2 of 9 runners placed in the last 14 days"
+              },
+              "weightChange": {
+                "points": 0,
+                "max": 0.25,
+                "answer": "Up",
+                "evidence": "3rd, 28/11/2026, 4lb more than last time"
+              },
+              "trainerCourse": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "Fewer than 10 runs at this course on record"
+              },
+              "jockeyCourse": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "Fewer than 10 runs at this course on record"
+              },
+              "jockeyTrainerCombo": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "Fewer than 10 runs recorded for this trainer-jockey pairing"
+              },
+              "jockeyOnDebutant": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "Not a debutant - see jockey/jockeyForm instead"
+              },
+              "marketMove": {
+                "points": 0,
+                "max": 1,
+                "answer": "Drifter",
+                "evidence": "4/1 → 7/1 (21 snapshots)"
+              },
+              "winningMark": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null
+              },
+              "runningStyle": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "Not enough classifiable running commentary"
+              },
+              "beatenFavourite": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null
+              }
+            },
+            "rated_weight_advantage": {
+              "runnerOR": null,
+              "medianOR": 97,
+              "declaredWeight": 151,
+              "jockeyClaim": 0,
+              "effectiveWeight": 151,
+              "medianEffectiveWeight": 158,
+              "orAdvantage": null,
+              "weightAdvantage": 7,
+              "combined": null
+            },
+            "checklist_points": "4.8/14.5",
+            "checklist_earned_points": 4.8,
+            "stat_rating": 11.28,
+            "meta_rating": 9.94,
+            "trainer_trend": "flat",
+            "form_chance": 0.122,
+            "form_facts": {
+              "runs": 3,
+              "wins": 0,
+              "lastPos": 3,
+              "lastRunners": 6,
+              "daysOff": 23,
+              "course": [
+                0,
+                0
+              ],
+              "dist": [
+                0,
+                0
+              ],
+              "going": [
+                0,
+                0
+              ],
+              "cd": false,
+              "type": "Hurdle",
+              "typeWins": 0,
+              "lastClass": 4,
               "todayClass": 4,
               "or": null
             }
@@ -53254,7 +53721,7 @@
             "checklist_points": "2/7",
             "checklist_earned_points": 2,
             "stat_rating": 22.93,
-            "meta_rating": 9.64,
+            "meta_rating": 8.77,
             "trainer_trend": "flat",
             "form_chance": 0.069,
             "form_facts": {
@@ -53279,473 +53746,6 @@
               "type": "Hurdle",
               "typeWins": 0,
               "lastClass": null,
-              "todayClass": 4,
-              "or": null
-            }
-          },
-          {
-            "name": "ARM'S OF AN ANGEL",
-            "id": 1221307,
-            "formsummary": "PP/C5-43",
-            "official_no": 7,
-            "draw": "",
-            "weight": "10-11",
-            "age": 5,
-            "foaled": "2021-03-01",
-            "sex": "m",
-            "trainer": "D Killahena & G McPherson",
-            "trainer_id": 168,
-            "jockey": "Sean Quinlan",
-            "jockey_id": 729,
-            "jockey_claim": 0,
-            "current_class": "4",
-            "ride_status": "RUNNER",
-            "current_odds": "15/2",
-            "historical_odds": [],
-            "race_history_stats": [],
-            "horse_lifetime_stats": [],
-            "medication": [],
-            "insights": [],
-            "past_results": [
-              {
-                "date": "2026-11-28",
-                "pos": 3,
-                "win": false,
-                "place": true,
-                "runners": 6,
-                "course": "Doncaster",
-                "course_code": "DON",
-                "dist": "2m",
-                "distance_furlongs": 16,
-                "class": 4,
-                "weight": 147,
-                "weight_st": "10-7",
-                "going": "Good",
-                "odds": "5/1",
-                "draw": null,
-                "official_rating": "null",
-                "bha": "null",
-                "trainer": "D Killahena & G McPherson",
-                "trainer_id": 168,
-                "jockey": "Kielan Woods",
-                "jockey_id": 755,
-                "ride_description": "Midfield, headway to press winner and ridden after 2 out, kept on to briefly challenge winner after last, no extra final 110yds",
-                "beaten_lengths": "3 1/2l",
-                "beaten_to_winner": 5,
-                "race_id": 950765,
-                "race_name": "Howcroft Group Novices' Hurdle (GBB Race)",
-                "position_in_market": 4,
-                "favourite": false,
-                "race_type": "Hurdle",
-                "handicap": false,
-                "novice": true,
-                "mares": false,
-                "prize": 5446,
-                "days_since_previous_run": 31
-              },
-              {
-                "date": "2026-10-28",
-                "pos": 4,
-                "win": false,
-                "place": false,
-                "runners": 9,
-                "course": "Huntingdon",
-                "course_code": "HUN",
-                "dist": "1m 7f 171y",
-                "distance_furlongs": 15.78,
-                "class": 5,
-                "weight": 149,
-                "weight_st": "10-9",
-                "going": "Good",
-                "odds": "7/2",
-                "draw": null,
-                "official_rating": "null",
-                "bha": "null",
-                "trainer": "D Killahena & G McPherson",
-                "trainer_id": 168,
-                "jockey": "Kielan Woods",
-                "jockey_id": 755,
-                "ride_description": "Prominent, ridden 2f out, soon switched left, no extra and lost third inside final 110yds",
-                "beaten_lengths": "3/4 length",
-                "beaten_to_winner": 4.55,
-                "race_id": 945764,
-                "race_name": "Advertise At Huntingdon Racecourse Open NH Flat Race (GBB Race)",
-                "position_in_market": 3,
-                "favourite": false,
-                "race_type": "NH Flat",
-                "handicap": false,
-                "novice": false,
-                "mares": false,
-                "prize": 2178,
-                "days_since_previous_run": 189
-              },
-              {
-                "date": "2026-04-22",
-                "pos": 5,
-                "win": false,
-                "place": false,
-                "runners": 14,
-                "course": "Ludlow",
-                "course_code": "LUD",
-                "dist": "1m 7f 169y",
-                "distance_furlongs": 15.77,
-                "class": 4,
-                "weight": 156,
-                "weight_st": "11-2",
-                "going": "Good",
-                "odds": "6/1",
-                "draw": null,
-                "official_rating": "null",
-                "bha": "null",
-                "trainer": "D Killahena & G McPherson",
-                "trainer_id": 168,
-                "jockey": "David Bass",
-                "jockey_id": 714,
-                "ride_description": "Held up in rear, headway over 3f out, soon ridden, kept on over 1f out, no extra and dropped to fifth near finish",
-                "beaten_lengths": "1/2 length",
-                "beaten_to_winner": 4.1,
-                "race_id": 913280,
-                "race_name": "Powell & Company Construction Agricultural Buildings Mares' Open Maiden NH Flat Race (GBB Race)",
-                "position_in_market": 4,
-                "favourite": false,
-                "race_type": "NH Flat",
-                "handicap": false,
-                "novice": false,
-                "mares": true,
-                "prize": 3268,
-                "days_since_previous_run": null
-              }
-            ],
-            "is_unexposed": false,
-            "silk_url": "https://www.sportinglife.com/images/silks/20261221mus121007.png",
-            "headgear": [],
-            "race_course": "Musselburgh",
-            "race_going": "Soft (Good to Soft in places)",
-            "race_distance": "2m 3f 171y",
-            "race_time": "12:10",
-            "race_class": "4",
-            "race_id": 954380,
-            "non_runner": false,
-            "timeform_stars": 3,
-            "historical_runs": 3,
-            "days_since_run": 23,
-            "last_run_date_used": "2026-11-28",
-            "history": {
-              "averageOR": null,
-              "wins": 0,
-              "places": 1,
-              "averageFinish": 4,
-              "daysSinceRun": 23
-            },
-            "form": {
-              "raw": "PP/C5-43",
-              "runs": 5,
-              "wins": 0,
-              "places": 1,
-              "strikeRate": 0,
-              "placeRate": 20,
-              "nonFinishers": 2,
-              "lastRun": 3,
-              "trend": "Improving",
-              "momentum": 57,
-              "consistency": 95,
-              "positions": [
-                3,
-                4,
-                5
-              ]
-            },
-            "speed_figure": 93,
-            "horse_profile": {
-              "running_style": "HELD_UP",
-              "running_style_confidence": 65,
-              "style_scores": {
-                "LEADER": 0,
-                "PROMINENT": 3,
-                "MIDFIELD": 3,
-                "HELD_UP": 11,
-                "UNKNOWN": 0
-              },
-              "style_distribution": {
-                "LEADER": 0,
-                "PROMINENT": 18,
-                "MIDFIELD": 18,
-                "HELD_UP": 65
-              },
-              "sample_size": 3
-            },
-            "v2_score": 46.7,
-            "power_rating": 46.7,
-            "confidence": 37,
-            "confidence_grade": "CAUTIOUS",
-            "rating_breakdown": {
-              "form": {
-                "score": 55,
-                "weight": 0.3,
-                "weighted": 16.5
-              },
-              "context": {
-                "score": 17,
-                "weight": 0.15,
-                "weighted": 2.55
-              },
-              "market": {
-                "score": 68,
-                "weight": 0.2,
-                "weighted": 13.6
-              },
-              "verdict": {
-                "score": 40,
-                "weight": 0.35,
-                "weighted": 14
-              },
-              "stars": {
-                "score": 60,
-                "weight": 4,
-                "weighted": 0,
-                "stars": 3
-              }
-            },
-            "engine_details": {
-              "form": {
-                "engine": "form",
-                "score": 55,
-                "confidence": "Low",
-                "reasons": [
-                  "Recent form: PP/C5-43"
-                ],
-                "metrics": {
-                  "runs": 5,
-                  "wins": 0,
-                  "places": 1,
-                  "strikeRate": 0,
-                  "placeRate": 20,
-                  "trend": "Improving",
-                  "momentum": 57,
-                  "consistency": 95,
-                  "nonFinishers": 2
-                }
-              },
-              "context": {
-                "engine": "context",
-                "score": 17,
-                "confidence": "Low",
-                "reasons": [
-                  "1 place",
-                  "Ran 23 days ago"
-                ],
-                "metrics": {
-                  "averageOR": 0,
-                  "wins": 0,
-                  "places": 1,
-                  "averageFinish": 4,
-                  "daysSinceRun": 23,
-                  "trainerFormPoints": 0,
-                  "jockeyOnDebutantPoints": 0,
-                  "jockeyWonOutsiderPoints": 0
-                }
-              },
-              "market": {
-                "engine": "market",
-                "score": 68,
-                "confidence": "Medium",
-                "reasons": [
-                  "Market Rank 6",
-                  "Odds 15/2"
-                ],
-                "metrics": {
-                  "rank": 6,
-                  "odds": "15/2",
-                  "decimal_odds": 8.5,
-                  "favourite": false,
-                  "runners_with_prices": 10
-                }
-              },
-              "verdict": {
-                "engine": "verdict",
-                "score": 40,
-                "confidence": "Low",
-                "reasons": [],
-                "metrics": {
-                  "mentioned": false,
-                  "analystRank": 0
-                }
-              }
-            },
-            "checklist_rating": 33.1,
-            "checklist_breakdown": {
-              "class": {
-                "points": 0,
-                "max": 3,
-                "answer": "Neither",
-                "evidence": null
-              },
-              "classChange": {
-                "points": 0,
-                "max": 0.25,
-                "answer": "Same",
-                "evidence": "3rd, 28/11/2026, Class 4 both times"
-              },
-              "tripChange": {
-                "points": 0,
-                "max": 0,
-                "answer": "Up",
-                "evidence": "+3.8f vs last run (16.0f → 19.8f)"
-              },
-              "recentForm": {
-                "points": 1.8,
-                "max": 3,
-                "answer": "Placed",
-                "evidence": "3rd, 28/11/2026, finished 3rd last time"
-              },
-              "speed": {
-                "points": 0,
-                "max": 2,
-                "answer": "No",
-                "evidence": "Speed figure 93 vs best in race 119 (26lb behind)"
-              },
-              "classDropRatingEdge": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "No official rating available for comparison"
-              },
-              "draw": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null
-              },
-              "fitness": {
-                "points": 1,
-                "max": 1,
-                "answer": "Yes",
-                "evidence": "23 days since last run (28/11/2026)"
-              },
-              "firstTimeAids": {
-                "points": 1,
-                "max": 1,
-                "answer": "No",
-                "evidence": null
-              },
-              "jockey": {
-                "points": 0,
-                "max": 1,
-                "answer": "No",
-                "evidence": null
-              },
-              "jockeyForm": {
-                "points": 1,
-                "max": 1,
-                "answer": "Yes",
-                "evidence": "13 of 32 rides placed in the last 14 days"
-              },
-              "trainer": {
-                "points": 0,
-                "max": 1,
-                "answer": "No",
-                "evidence": "2 of 9 runners placed in the last 14 days"
-              },
-              "weightChange": {
-                "points": 0,
-                "max": 0.25,
-                "answer": "Up",
-                "evidence": "3rd, 28/11/2026, 4lb more than last time"
-              },
-              "trainerCourse": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "Fewer than 10 runs at this course on record"
-              },
-              "jockeyCourse": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "Fewer than 10 runs at this course on record"
-              },
-              "jockeyTrainerCombo": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "Fewer than 10 runs recorded for this trainer-jockey pairing"
-              },
-              "jockeyOnDebutant": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "Not a debutant - see jockey/jockeyForm instead"
-              },
-              "marketMove": {
-                "points": 0,
-                "max": 1,
-                "answer": "Drifter",
-                "evidence": "4/1 → 15/2 (21 snapshots)"
-              },
-              "winningMark": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null
-              },
-              "runningStyle": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "Not enough classifiable running commentary"
-              },
-              "beatenFavourite": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null
-              }
-            },
-            "rated_weight_advantage": {
-              "runnerOR": null,
-              "medianOR": 97,
-              "declaredWeight": 151,
-              "jockeyClaim": 0,
-              "effectiveWeight": 151,
-              "medianEffectiveWeight": 158,
-              "orAdvantage": null,
-              "weightAdvantage": 7,
-              "combined": null
-            },
-            "checklist_points": "4.8/14.5",
-            "checklist_earned_points": 4.8,
-            "stat_rating": 11.28,
-            "meta_rating": 7.94,
-            "trainer_trend": "flat",
-            "form_chance": 0.122,
-            "form_facts": {
-              "runs": 3,
-              "wins": 0,
-              "lastPos": 3,
-              "lastRunners": 6,
-              "daysOff": 23,
-              "course": [
-                0,
-                0
-              ],
-              "dist": [
-                0,
-                0
-              ],
-              "going": [
-                0,
-                0
-              ],
-              "cd": false,
-              "type": "Hurdle",
-              "typeWins": 0,
-              "lastClass": 4,
               "todayClass": 4,
               "or": null
             }
@@ -65367,7 +65367,7 @@
             "jockey_claim": 0,
             "current_class": "5",
             "ride_status": "RUNNER",
-            "current_odds": "5/1",
+            "current_odds": "9/2",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -65696,8 +65696,8 @@
               },
               "sample_size": 7
             },
-            "v2_score": 68.9,
-            "power_rating": 68.9,
+            "v2_score": 70.1,
+            "power_rating": 70.1,
             "confidence": 64,
             "confidence_grade": "GOOD",
             "rating_breakdown": {
@@ -65712,9 +65712,9 @@
                 "weighted": 4.8
               },
               "market": {
-                "score": 86,
+                "score": 92,
                 "weight": 0.2,
-                "weighted": 17.2
+                "weighted": 18.4
               },
               "verdict": {
                 "score": 70,
@@ -65770,16 +65770,16 @@
               },
               "market": {
                 "engine": "market",
-                "score": 86,
+                "score": 92,
                 "confidence": "High",
                 "reasons": [
-                  "Market Rank 3",
-                  "Odds 5/1"
+                  "Market Rank 2",
+                  "Odds 9/2"
                 ],
                 "metrics": {
-                  "rank": 3,
-                  "odds": "5/1",
-                  "decimal_odds": 6,
+                  "rank": 2,
+                  "odds": "9/2",
+                  "decimal_odds": 5.5,
                   "favourite": false,
                   "runners_with_prices": 7
                 }
@@ -65909,7 +65909,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Steady",
-                "evidence": "5/1 → 5/1 (21 snapshots)"
+                "evidence": "5/1 → 9/2 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -68347,8 +68347,8 @@
               },
               "sample_size": 33
             },
-            "v2_score": 48.3,
-            "power_rating": 48.3,
+            "v2_score": 47.1,
+            "power_rating": 47.1,
             "confidence": 54,
             "confidence_grade": "MODERATE",
             "rating_breakdown": {
@@ -68363,9 +68363,9 @@
                 "weighted": 9
               },
               "market": {
-                "score": 86,
+                "score": 80,
                 "weight": 0.2,
-                "weighted": 17.2
+                "weighted": 16
               },
               "verdict": {
                 "score": 40,
@@ -68423,14 +68423,14 @@
               },
               "market": {
                 "engine": "market",
-                "score": 86,
-                "confidence": "High",
+                "score": 80,
+                "confidence": "Medium",
                 "reasons": [
-                  "Market Rank 3",
+                  "Market Rank 4",
                   "Odds 5/1"
                 ],
                 "metrics": {
-                  "rank": 3,
+                  "rank": 4,
                   "odds": "5/1",
                   "decimal_odds": 6,
                   "favourite": false,
@@ -91254,7 +91254,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Steady",
-                "evidence": "10/11 → 5/6 (19 snapshots)"
+                "evidence": "10/11 → 5/6 (20 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -92158,7 +92158,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Steady",
-                "evidence": "4/1 → 9/2 (19 snapshots)"
+                "evidence": "4/1 → 9/2 (20 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -93641,7 +93641,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Steady",
-                "evidence": "7/1 → 8/1 (19 snapshots)"
+                "evidence": "7/1 → 8/1 (20 snapshots)"
               },
               "winningMark": {
                 "points": 1,
@@ -94228,7 +94228,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Steady",
-                "evidence": "4/1 → 7/2 (19 snapshots)"
+                "evidence": "4/1 → 7/2 (20 snapshots)"
               },
               "winningMark": {
                 "points": 1,
@@ -95070,7 +95070,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Steady",
-                "evidence": "18/1 → 16/1 (19 snapshots)"
+                "evidence": "18/1 → 16/1 (20 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -96007,7 +96007,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "18/1 → 22/1 (19 snapshots)"
+                "evidence": "18/1 → 22/1 (20 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -97060,7 +97060,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Steady",
-                "evidence": "70/1 → 66/1 (19 snapshots)"
+                "evidence": "70/1 → 66/1 (20 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -97463,7 +97463,7 @@
             "checklist_points": "3/7",
             "checklist_earned_points": 3,
             "stat_rating": 9,
-            "meta_rating": 17.91,
+            "meta_rating": 19.48,
             "trainer_trend": "flat",
             "form_chance": 0.081,
             "form_facts": {
@@ -97907,7 +97907,7 @@
             "checklist_points": "4.2/12.5",
             "checklist_earned_points": 4.2,
             "stat_rating": 9.34,
-            "meta_rating": 18.09,
+            "meta_rating": 20.31,
             "trainer_trend": "flat",
             "form_chance": 0.139,
             "form_facts": {
@@ -97953,7 +97953,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "9/2",
+            "current_odds": "5/1",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -98168,12 +98168,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 4",
-                  "Odds 9/2"
+                  "Odds 5/1"
                 ],
                 "metrics": {
                   "rank": 4,
-                  "odds": "9/2",
-                  "decimal_odds": 5.5,
+                  "odds": "5/1",
+                  "decimal_odds": 6,
                   "favourite": false,
                   "runners_with_prices": 10
                 }
@@ -98304,7 +98304,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "7/2 → 9/2 (21 snapshots)"
+                "evidence": "7/2 → 5/1 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -98385,7 +98385,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "13/2",
+            "current_odds": "11/2",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -98563,12 +98563,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 5",
-                  "Odds 13/2"
+                  "Odds 11/2"
                 ],
                 "metrics": {
                   "rank": 5,
-                  "odds": "13/2",
-                  "decimal_odds": 7.5,
+                  "odds": "11/2",
+                  "decimal_odds": 6.5,
                   "favourite": false,
                   "runners_with_prices": 10
                 }
@@ -98700,7 +98700,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "9/2 → 13/2 (21 snapshots)"
+                "evidence": "9/2 → 11/2 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -98782,7 +98782,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "7/2",
+            "current_odds": "4/1",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -98882,8 +98882,8 @@
               },
               "sample_size": 1
             },
-            "v2_score": 46,
-            "power_rating": 46,
+            "v2_score": 44.8,
+            "power_rating": 44.8,
             "confidence": 25,
             "confidence_grade": "CAUTIOUS",
             "rating_breakdown": {
@@ -98898,9 +98898,9 @@
                 "weighted": 2.55
               },
               "market": {
-                "score": 92,
+                "score": 86,
                 "weight": 0.2,
-                "weighted": 18.4
+                "weighted": 17.2
               },
               "verdict": {
                 "score": 40,
@@ -98955,16 +98955,16 @@
               },
               "market": {
                 "engine": "market",
-                "score": 92,
+                "score": 86,
                 "confidence": "High",
                 "reasons": [
-                  "Market Rank 2",
-                  "Odds 7/2"
+                  "Market Rank 3",
+                  "Odds 4/1"
                 ],
                 "metrics": {
-                  "rank": 2,
-                  "odds": "7/2",
-                  "decimal_odds": 4.5,
+                  "rank": 3,
+                  "odds": "4/1",
+                  "decimal_odds": 5,
                   "favourite": false,
                   "runners_with_prices": 10
                 }
@@ -99092,8 +99092,8 @@
               "marketMove": {
                 "points": 0,
                 "max": 1,
-                "answer": "Steady",
-                "evidence": "10/3 → 7/2 (21 snapshots)"
+                "answer": "Drifter",
+                "evidence": "10/3 → 4/1 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -99129,7 +99129,7 @@
             "checklist_points": "4.45/13.5",
             "checklist_earned_points": 4.45,
             "stat_rating": 7.74,
-            "meta_rating": 15.28,
+            "meta_rating": 12.35,
             "trainer_trend": "flat",
             "form_chance": 0.12,
             "form_facts": {
@@ -99175,7 +99175,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "10/1",
+            "current_odds": "9/1",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -99305,12 +99305,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 6",
-                  "Odds 10/1"
+                  "Odds 9/1"
                 ],
                 "metrics": {
                   "rank": 6,
-                  "odds": "10/1",
-                  "decimal_odds": 11,
+                  "odds": "9/1",
+                  "decimal_odds": 10,
                   "favourite": false,
                   "runners_with_prices": 10
                 }
@@ -99440,7 +99440,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Steamer",
-                "evidence": "14/1 → 10/1 (21 snapshots)"
+                "evidence": "14/1 → 9/1 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -99922,7 +99922,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "25/1",
+            "current_odds": "33/1",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -100102,12 +100102,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 8",
-                  "Odds 25/1"
+                  "Odds 33/1"
                 ],
                 "metrics": {
                   "rank": 8,
-                  "odds": "25/1",
-                  "decimal_odds": 26,
+                  "odds": "33/1",
+                  "decimal_odds": 34,
                   "favourite": false,
                   "runners_with_prices": 10
                 }
@@ -100238,7 +100238,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "18/1 → 25/1 (21 snapshots)"
+                "evidence": "18/1 → 33/1 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -100375,8 +100375,8 @@
               },
               "sample_size": 0
             },
-            "v2_score": 30.5,
-            "power_rating": 30.5,
+            "v2_score": 31.7,
+            "power_rating": 31.7,
             "confidence": 20,
             "confidence_grade": "CAUTIOUS",
             "rating_breakdown": {
@@ -100391,9 +100391,9 @@
                 "weighted": 0
               },
               "market": {
-                "score": 50,
+                "score": 56,
                 "weight": 0.2,
-                "weighted": 10
+                "weighted": 11.2
               },
               "verdict": {
                 "score": 40,
@@ -100444,14 +100444,14 @@
               },
               "market": {
                 "engine": "market",
-                "score": 50,
+                "score": 56,
                 "confidence": "Medium",
                 "reasons": [
-                  "Market Rank 9",
+                  "Market Rank 8",
                   "Odds 33/1"
                 ],
                 "metrics": {
-                  "rank": 9,
+                  "rank": 8,
                   "odds": "33/1",
                   "decimal_odds": 34,
                   "favourite": false,
@@ -100771,8 +100771,8 @@
               },
               "sample_size": 1
             },
-            "v2_score": 27.2,
-            "power_rating": 27.2,
+            "v2_score": 28.4,
+            "power_rating": 28.4,
             "confidence": 25,
             "confidence_grade": "CAUTIOUS",
             "rating_breakdown": {
@@ -100787,9 +100787,9 @@
                 "weighted": 1.5
               },
               "market": {
-                "score": 50,
+                "score": 56,
                 "weight": 0.2,
-                "weighted": 10
+                "weighted": 11.2
               },
               "verdict": {
                 "score": 40,
@@ -100843,14 +100843,14 @@
               },
               "market": {
                 "engine": "market",
-                "score": 50,
+                "score": 56,
                 "confidence": "Medium",
                 "reasons": [
-                  "Market Rank 9",
+                  "Market Rank 8",
                   "Odds 33/1"
                 ],
                 "metrics": {
-                  "rank": 9,
+                  "rank": 8,
                   "odds": "33/1",
                   "decimal_odds": 34,
                   "favourite": false,
@@ -101090,7 +101090,7 @@
             "jockey_claim": 0,
             "current_class": "5",
             "ride_status": "RUNNER",
-            "current_odds": "2/1",
+            "current_odds": "15/8",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -101568,13 +101568,13 @@
                 "confidence": "High",
                 "reasons": [
                   "Market Rank 1",
-                  "Odds 2/1",
+                  "Odds 15/8",
                   "Current favourite"
                 ],
                 "metrics": {
                   "rank": 1,
-                  "odds": "2/1",
-                  "decimal_odds": 3,
+                  "odds": "15/8",
+                  "decimal_odds": 2.875,
                   "favourite": true,
                   "runners_with_prices": 8
                 }
@@ -101701,7 +101701,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Steady",
-                "evidence": "2/1 → 2/1 (21 snapshots)"
+                "evidence": "2/1 → 15/8 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -104298,7 +104298,7 @@
             "jockey_claim": 10,
             "current_class": "5",
             "ride_status": "RUNNER",
-            "current_odds": "15/2",
+            "current_odds": "8/1",
             "historical_odds": [],
             "race_history_stats": [
               {
@@ -105211,12 +105211,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 5",
-                  "Odds 15/2"
+                  "Odds 8/1"
                 ],
                 "metrics": {
                   "rank": 5,
-                  "odds": "15/2",
-                  "decimal_odds": 8.5,
+                  "odds": "8/1",
+                  "decimal_odds": 9,
                   "favourite": false,
                   "runners_with_prices": 8
                 }
@@ -105345,7 +105345,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "5/1 → 15/2 (21 snapshots)"
+                "evidence": "5/1 → 8/1 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -107674,7 +107674,7 @@
             "jockey_claim": 0,
             "current_class": "5",
             "ride_status": "RUNNER",
-            "current_odds": "9/1",
+            "current_odds": "10/1",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -107968,12 +107968,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 6",
-                  "Odds 9/1"
+                  "Odds 10/1"
                 ],
                 "metrics": {
                   "rank": 6,
-                  "odds": "9/1",
-                  "decimal_odds": 10,
+                  "odds": "10/1",
+                  "decimal_odds": 11,
                   "favourite": false,
                   "runners_with_prices": 8
                 }
@@ -108100,7 +108100,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Steady",
-                "evidence": "9/1 → 9/1 (21 snapshots)"
+                "evidence": "9/1 → 10/1 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -175959,7 +175959,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "7/4",
+            "current_odds": "15/8",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -176210,13 +176210,13 @@
                 "confidence": "High",
                 "reasons": [
                   "Market Rank 1",
-                  "Odds 7/4",
+                  "Odds 15/8",
                   "Current favourite"
                 ],
                 "metrics": {
                   "rank": 1,
-                  "odds": "7/4",
-                  "decimal_odds": 2.75,
+                  "odds": "15/8",
+                  "decimal_odds": 2.875,
                   "favourite": true,
                   "runners_with_prices": 6
                 }
@@ -176350,7 +176350,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "11/8 → 7/4 (21 snapshots)"
+                "evidence": "11/8 → 15/8 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -176386,7 +176386,7 @@
             "checklist_points": "6.8/15.5",
             "checklist_earned_points": 6.8,
             "stat_rating": 12.92,
-            "meta_rating": 25.55,
+            "meta_rating": 23.74,
             "trainer_trend": "flat",
             "form_chance": 0.236,
             "form_facts": {
@@ -176964,7 +176964,7 @@
             "checklist_points": "6/19.5",
             "checklist_earned_points": 6,
             "stat_rating": 12.5,
-            "meta_rating": 8.99,
+            "meta_rating": 9.82,
             "trainer_trend": "cold",
             "form_chance": 0.307,
             "form_facts": {
@@ -177010,7 +177010,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "15/8",
+            "current_odds": "2/1",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -177563,12 +177563,12 @@
                 "confidence": "High",
                 "reasons": [
                   "Market Rank 2",
-                  "Odds 15/8"
+                  "Odds 2/1"
                 ],
                 "metrics": {
                   "rank": 2,
-                  "odds": "15/8",
-                  "decimal_odds": 2.875,
+                  "odds": "2/1",
+                  "decimal_odds": 3,
                   "favourite": false,
                   "runners_with_prices": 6
                 }
@@ -177586,7 +177586,7 @@
                 }
               }
             },
-            "checklist_rating": 32,
+            "checklist_rating": 26.3,
             "checklist_breakdown": {
               "class": {
                 "points": 0,
@@ -177696,10 +177696,10 @@
                 "note": "Not a debutant - see jockey/jockeyForm instead"
               },
               "marketMove": {
-                "points": 1,
+                "points": 0,
                 "max": 1,
-                "answer": "Steamer",
-                "evidence": "9/4 → 15/8 (21 snapshots)"
+                "answer": "Steady",
+                "evidence": "9/4 → 2/1 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -177732,10 +177732,10 @@
               "weightAdvantage": -5,
               "combined": -5
             },
-            "checklist_points": "5.6/17.5",
-            "checklist_earned_points": 5.6,
+            "checklist_points": "4.6/17.5",
+            "checklist_earned_points": 4.6,
             "stat_rating": 6.51,
-            "meta_rating": 13.31,
+            "meta_rating": 12.22,
             "trainer_trend": "flat",
             "form_chance": 0.115,
             "form_facts": {
@@ -177781,7 +177781,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "3/1",
+            "current_odds": "5/2",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -178005,12 +178005,12 @@
                 "confidence": "High",
                 "reasons": [
                   "Market Rank 3",
-                  "Odds 3/1"
+                  "Odds 5/2"
                 ],
                 "metrics": {
                   "rank": 3,
-                  "odds": "3/1",
-                  "decimal_odds": 4,
+                  "odds": "5/2",
+                  "decimal_odds": 3.5,
                   "favourite": false,
                   "runners_with_prices": 6
                 }
@@ -178026,7 +178026,7 @@
                 }
               }
             },
-            "checklist_rating": 41.2,
+            "checklist_rating": 47.3,
             "checklist_breakdown": {
               "class": {
                 "points": 0,
@@ -178135,10 +178135,10 @@
                 "note": "Not a debutant - see jockey/jockeyForm instead"
               },
               "marketMove": {
-                "points": 0,
+                "points": 1,
                 "max": 1,
-                "answer": "Steady",
-                "evidence": "10/3 → 3/1 (21 snapshots)"
+                "answer": "Steamer",
+                "evidence": "10/3 → 5/2 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -178171,10 +178171,10 @@
               "weightAdvantage": 0,
               "combined": null
             },
-            "checklist_points": "6.8/16.5",
-            "checklist_earned_points": 6.8,
+            "checklist_points": "7.8/16.5",
+            "checklist_earned_points": 7.8,
             "stat_rating": 9.08,
-            "meta_rating": 9.73,
+            "meta_rating": 10.62,
             "trainer_trend": "flat",
             "form_chance": 0.217,
             "form_facts": {
@@ -214857,7 +214857,7 @@
             "jockey_claim": 0,
             "current_class": "6",
             "ride_status": "RUNNER",
-            "current_odds": "2/1",
+            "current_odds": "9/4",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -215478,13 +215478,13 @@
                 "confidence": "High",
                 "reasons": [
                   "Market Rank 1",
-                  "Odds 2/1",
+                  "Odds 9/4",
                   "Current favourite"
                 ],
                 "metrics": {
                   "rank": 1,
-                  "odds": "2/1",
-                  "decimal_odds": 3,
+                  "odds": "9/4",
+                  "decimal_odds": 3.25,
                   "favourite": true,
                   "runners_with_prices": 8
                 }
@@ -215613,7 +215613,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "13/8 → 2/1 (21 snapshots)"
+                "evidence": "13/8 → 9/4 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -215650,7 +215650,7 @@
             "checklist_points": "9.4/17.5",
             "checklist_earned_points": 9.4,
             "stat_rating": 12.67,
-            "meta_rating": 25.55,
+            "meta_rating": 24.25,
             "trainer_trend": "flat",
             "form_chance": 0.249,
             "form_facts": {
@@ -215696,7 +215696,7 @@
             "jockey_claim": 3,
             "current_class": "6",
             "ride_status": "RUNNER",
-            "current_odds": "6/1",
+            "current_odds": "11/2",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -216606,12 +216606,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 5",
-                  "Odds 6/1"
+                  "Odds 11/2"
                 ],
                 "metrics": {
                   "rank": 5,
-                  "odds": "6/1",
-                  "decimal_odds": 7,
+                  "odds": "11/2",
+                  "decimal_odds": 6.5,
                   "favourite": false,
                   "runners_with_prices": 8
                 }
@@ -216740,7 +216740,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "4/1 → 6/1 (21 snapshots)"
+                "evidence": "4/1 → 11/2 (21 snapshots)"
               },
               "winningMark": {
                 "points": 1,
@@ -218559,8 +218559,8 @@
               },
               "sample_size": 27
             },
-            "v2_score": 56.5,
-            "power_rating": 56.5,
+            "v2_score": 55.3,
+            "power_rating": 55.3,
             "confidence": 54,
             "confidence_grade": "MODERATE",
             "rating_breakdown": {
@@ -218575,9 +218575,9 @@
                 "weighted": 5.55
               },
               "market": {
-                "score": 86,
+                "score": 80,
                 "weight": 0.2,
-                "weighted": 17.2
+                "weighted": 16
               },
               "verdict": {
                 "score": 60,
@@ -218634,14 +218634,14 @@
               },
               "market": {
                 "engine": "market",
-                "score": 86,
-                "confidence": "High",
+                "score": 80,
+                "confidence": "Medium",
                 "reasons": [
-                  "Market Rank 3",
+                  "Market Rank 4",
                   "Odds 5/1"
                 ],
                 "metrics": {
-                  "rank": 3,
+                  "rank": 4,
                   "odds": "5/1",
                   "decimal_odds": 6,
                   "favourite": false,
@@ -220188,7 +220188,7 @@
             "jockey_claim": 0,
             "current_class": "6",
             "ride_status": "RUNNER",
-            "current_odds": "5/1",
+            "current_odds": "9/2",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -220989,12 +220989,12 @@
                 "confidence": "High",
                 "reasons": [
                   "Market Rank 3",
-                  "Odds 5/1"
+                  "Odds 9/2"
                 ],
                 "metrics": {
                   "rank": 3,
-                  "odds": "5/1",
-                  "decimal_odds": 6,
+                  "odds": "9/2",
+                  "decimal_odds": 5.5,
                   "favourite": false,
                   "runners_with_prices": 8
                 }
@@ -221010,7 +221010,7 @@
                 }
               }
             },
-            "checklist_rating": 51.9,
+            "checklist_rating": 57.3,
             "checklist_breakdown": {
               "class": {
                 "points": 2,
@@ -221118,10 +221118,10 @@
                 "note": "Not a debutant - see jockey/jockeyForm instead"
               },
               "marketMove": {
-                "points": 0,
+                "points": 1,
                 "max": 1,
-                "answer": "Steady",
-                "evidence": "11/2 → 5/1 (21 snapshots)"
+                "answer": "Steamer",
+                "evidence": "11/2 → 9/2 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -221154,10 +221154,10 @@
               "weightAdvantage": -5,
               "combined": -3.5
             },
-            "checklist_points": "9.6/18.5",
-            "checklist_earned_points": 9.6,
+            "checklist_points": "10.6/18.5",
+            "checklist_earned_points": 10.6,
             "stat_rating": 9.92,
-            "meta_rating": 10.31,
+            "meta_rating": 10.97,
             "trainer_trend": "hot",
             "form_chance": 0.176,
             "form_facts": {
@@ -221203,7 +221203,7 @@
             "jockey_claim": 0,
             "current_class": "6",
             "ride_status": "RUNNER",
-            "current_odds": "28/1",
+            "current_odds": "40/1",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -221896,12 +221896,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 7",
-                  "Odds 28/1"
+                  "Odds 40/1"
                 ],
                 "metrics": {
                   "rank": 7,
-                  "odds": "28/1",
-                  "decimal_odds": 29,
+                  "odds": "40/1",
+                  "decimal_odds": 41,
                   "favourite": false,
                   "runners_with_prices": 8
                 }
@@ -222026,8 +222026,8 @@
               "marketMove": {
                 "points": 0,
                 "max": 1,
-                "answer": "Steady",
-                "evidence": "25/1 → 28/1 (21 snapshots)"
+                "answer": "Drifter",
+                "evidence": "25/1 → 40/1 (21 snapshots)"
               },
               "winningMark": {
                 "points": 0,
