@@ -3139,6 +3139,12 @@ function renderLastNap(n) {
         el.innerHTML = `<span class="results-strip-label">${label}</span> <b>${escapeHtml(String(n.name).toUpperCase())}</b> (Place NAP at ${n.price}) <span class="${placed ? "record-plus" : "record-minus"}">${n.position && n.position < 99 ? ord(n.position) : placed ? "placed" : "unplaced"} ${pts(n.pl)}</span>`;
         return;
     }
+    // A messaged NAP that was withdrawn stays on the record and settles "void" (napLog.js, 10 Dec) - it did not run,
+    // so it must not read "lost" (19 Dec SOBER GLORY, void, was the latest settled NAP the next day).
+    if (!["won", "placed", "unplaced"].includes(n.outcome)) {
+        el.innerHTML = `<span class="results-strip-label">${label}</span> <b>${escapeHtml(String(n.name).toUpperCase())}</b> ${n.outcome === "void" ? "did not run - void" : "result not known yet"}`;
+        return;
+    }
     const sp = n.sp ? ` at ${escapeHtml(n.sp)}` : "";
     const how = n.outcome === "won" ? `<span class="record-plus">won</span>${sp}`
         : `<span class="record-minus">${n.position ? ord(n.position) : "lost"}</span>${sp}${n.winner ? ` &middot; won by ${escapeHtml(n.winner)}${n.winnerSp ? ` (${escapeHtml(n.winnerSp)})` : ""}` : ""}`;
