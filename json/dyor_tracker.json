@@ -33555,10 +33555,18 @@
       "fav": {
         "horse": "MADAM TO YOU",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "2/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-22T13:21:04.605Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "2/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-22|Sedgefield|13:45",
@@ -33578,27 +33586,46 @@
       },
       "recordedAt": "2026-12-22T13:31:09.087Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-22|Lingfield|14:00",
+      "date": "2026-12-22",
+      "course": "Lingfield",
+      "time": "14:00",
+      "horse": "CATCH CATCHFIRE",
+      "price": "15/8",
+      "runners": 8,
+      "liveHorse": "CATCH CATCHFIRE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "CATCH CATCHFIRE",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-22T13:51:01.637Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1220,
+    "recorded": 1221,
     "pick": {
-      "settled": 1212,
+      "settled": 1213,
       "won": 255,
-      "pl": -192.33,
+      "pl": -193.33,
       "roi": -15.9
     },
     "favourite": {
-      "settled": 1212,
+      "settled": 1213,
       "won": 413,
-      "pl": -58.07,
-      "roi": -4.8
+      "pl": -59.07,
+      "roi": -4.9
     },
     "agree": {
-      "settled": 364,
+      "settled": 365,
       "won": 146,
-      "pl": 0.21,
-      "roi": 0.1
+      "pl": -0.79,
+      "roi": -0.2
     },
     "disagree": {
       "settled": 848,
