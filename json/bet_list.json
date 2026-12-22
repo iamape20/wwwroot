@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:41:00.462Z",
+  "generatedAt": "2026-12-22T12:51:05.838Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-22",
       "course": "Lingfield",
       "off": "12:30",
-      "horse": "GOLDEN CHALICE"
-    }
-  ],
-  "recent": [
+      "horse": "GOLDEN CHALICE",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-12-21",
       "course": "Huntingdon",
@@ -174,21 +179,10 @@
       "bsp": 1.55736495,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-17",
-      "course": "Ffos Las",
-      "off": "13:21",
-      "horse": "MERRY AWAY",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 2.44,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-22T12:41:00.314Z",
+    "updatedAt": "2026-12-22T12:51:05.708Z",
     "claude": {
       "races": 38,
       "won": 7,
