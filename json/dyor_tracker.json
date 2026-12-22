@@ -33609,10 +33609,18 @@
       "fav": {
         "horse": "CATCH CATCHFIRE",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "15/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-22T13:51:01.637Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "15/8",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-22|Sedgefield|14:15",
@@ -33632,27 +33640,46 @@
       },
       "recordedAt": "2026-12-22T14:01:33.530Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-22|Lingfield|14:30",
+      "date": "2026-12-22",
+      "course": "Lingfield",
+      "time": "14:30",
+      "horse": "POP'S FOLLY",
+      "price": "10/3",
+      "runners": 10,
+      "liveHorse": "GORCOMBE AND WISE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "GORCOMBE AND WISE",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-22T14:20:56.183Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1222,
+    "recorded": 1223,
     "pick": {
-      "settled": 1214,
+      "settled": 1215,
       "won": 255,
-      "pl": -194.33,
-      "roi": -16
+      "pl": -195.33,
+      "roi": -16.1
     },
     "favourite": {
-      "settled": 1214,
+      "settled": 1215,
       "won": 413,
-      "pl": -60.07,
-      "roi": -4.9
+      "pl": -61.07,
+      "roi": -5
     },
     "agree": {
-      "settled": 365,
+      "settled": 366,
       "won": 146,
-      "pl": -0.79,
-      "roi": -0.2
+      "pl": -1.79,
+      "roi": -0.5
     },
     "disagree": {
       "settled": 849,
