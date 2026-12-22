@@ -33428,10 +33428,16 @@
       "fav": {
         "horse": "MIDDAY RENDEZVOUS",
         "price": "6/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "2/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-22T12:01:22.935Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "2/1"
     },
     {
       "id": "2026-12-22|Lingfield|12:30",
@@ -33451,10 +33457,29 @@
       },
       "recordedAt": "2026-12-22T12:21:04.111Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-22|Sedgefield|12:45",
+      "date": "2026-12-22",
+      "course": "Sedgefield",
+      "time": "12:45",
+      "horse": "POPTON POINT",
+      "price": "5/6",
+      "runners": 3,
+      "liveHorse": "POPTON POINT",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "POPTON POINT",
+        "price": "5/6",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-22T12:31:03.397Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1215,
+    "recorded": 1216,
     "pick": {
       "settled": 1209,
       "won": 255,
@@ -33462,9 +33487,9 @@
       "roi": -15.7
     },
     "favourite": {
-      "settled": 1209,
+      "settled": 1210,
       "won": 413,
-      "pl": -55.07,
+      "pl": -56.07,
       "roi": -4.6
     },
     "agree": {
