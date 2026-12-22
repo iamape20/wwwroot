@@ -33636,10 +33636,16 @@
       "fav": {
         "horse": "YOURCARDISMARKED",
         "price": "4/9",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "1/2"
       },
       "recordedAt": "2026-12-22T14:01:33.530Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-22|Lingfield|14:30",
@@ -33659,14 +33665,33 @@
       },
       "recordedAt": "2026-12-22T14:20:56.183Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-22|Sedgefield|14:45",
+      "date": "2026-12-22",
+      "course": "Sedgefield",
+      "time": "14:45",
+      "horse": "NATURAL ABILITY",
+      "price": "6/1",
+      "runners": 8,
+      "liveHorse": "LUCKIE DEVIL",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "LUCKIE DEVIL",
+        "price": "10/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-22T14:30:54.541Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1223,
+    "recorded": 1224,
     "pick": {
-      "settled": 1215,
+      "settled": 1216,
       "won": 255,
-      "pl": -195.33,
+      "pl": -196.33,
       "roi": -16.1
     },
     "favourite": {
@@ -33682,10 +33707,10 @@
       "roi": -0.5
     },
     "disagree": {
-      "settled": 849,
+      "settled": 850,
       "won": 109,
-      "pl": -193.53,
-      "roi": -22.8
+      "pl": -194.53,
+      "roi": -22.9
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
