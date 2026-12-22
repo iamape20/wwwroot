@@ -33686,10 +33686,16 @@
       "fav": {
         "horse": "LUCKIE DEVIL",
         "price": "10/11",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "6/5"
       },
       "recordedAt": "2026-12-22T14:30:54.541Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-22|Lingfield|15:00",
@@ -33709,15 +33715,34 @@
       },
       "recordedAt": "2026-12-22T14:50:49.722Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-22|Sedgefield|15:15",
+      "date": "2026-12-22",
+      "course": "Sedgefield",
+      "time": "15:15",
+      "horse": "CHIQUITA MILANO",
+      "price": "5/1",
+      "runners": 10,
+      "liveHorse": "SARAH'S SISTER",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SARAH'S SISTER",
+        "price": "11/10",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-22T15:00:52.489Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1225,
+    "recorded": 1226,
     "pick": {
-      "settled": 1217,
+      "settled": 1218,
       "won": 255,
-      "pl": -197.33,
-      "roi": -16.2
+      "pl": -198.33,
+      "roi": -16.3
     },
     "favourite": {
       "settled": 1215,
@@ -33732,10 +33757,10 @@
       "roi": -0.5
     },
     "disagree": {
-      "settled": 851,
+      "settled": 852,
       "won": 109,
-      "pl": -195.53,
-      "roi": -23
+      "pl": -196.53,
+      "roi": -23.1
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
