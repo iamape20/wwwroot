@@ -306,6 +306,18 @@ function napWhyHtml(nap) {
     return `<div class="nap-meta nap-why"><strong>Why:</strong> ${s.join(" ")}</div>`;
 }
 
+// No British or Irish racing today (2026-12-23, user "what happened to the site today displaying incorrectly ?"): on a
+// blank day (23 Dec: only French/HK/US meetings) data/meetings.json is empty, and the boxes said "None yet today" /
+// "none of today's races showed place value" as if races were being checked. Re-read at most every 10 minutes.
+const NO_RACING_TEXT = "No British or Irish racing today, so there are no races, bets or NAP. The cards appear here when racing resumes.";
+let __noRacing = { at: 0, p: null };
+function noRacingToday() {
+    if (!__noRacing.p || Date.now() - __noRacing.at > 600000)
+        __noRacing = { at: Date.now(), p: fetch(`data/meetings.json?t=${Date.now()}`, { cache: "no-store" })
+            .then(r => r.ok ? r.json() : null).then(d => !!d && d.success === true && Array.isArray(d.meetings) && d.meetings.length === 0).catch(() => false) };
+    return __noRacing.p;
+}
+
 // Place-value bets (user 2026-11-22 "yes add the place-value bets to the pick board"): js/winPlaceMatchbook.js
 // backs the place where the win market's prices make the place price worth 1.30x or more. The only selections
 // with a proven edge (2021-26 at Betfair place SP: 379 bets +31%, every year in profit). Built into
@@ -326,9 +338,10 @@ async function renderPlaceValue() {
         : b.outcome === "void" ? " void" : "";
     const line = b => `<div class="nap-meta"><b>${escapeHtml(String(b.horse || "").toUpperCase())}</b> to place (${b.places} places) at ${b.price} • ${escapeHtml(b.course || "")} ${escapeHtml(b.time || "")} • worth ${Number(b.value).toFixed(2)}x${b.paper ? " • paper" : ""}${res(b)}</div>`;
     const today = v.today || [];
+    const blank = !today.length && await noRacingToday();
     let html = `<div class="nap-label">Place-value bets${today.length ? ` • ${today.length} today` : ""}</div>`;
     html += today.length ? today.map(line).join("")
-        : `<div class="daily-double-empty-text">None yet today. Every race is checked through the day; a few qualify on most days.</div>`;
+        : `<div class="daily-double-empty-text">${blank ? NO_RACING_TEXT : "None yet today. Every race is checked through the day; a few qualify on most days."}</div>`;
     html += `<div class="nap-meta nap-why"><strong>Why:</strong> the win market's prices give the horse a better chance of finishing in the places than the place price allows. Bets like this made +${v.backtest.roiPct}% over ${v.backtest.bets} bets at Betfair's place SP in ${v.backtest.years}, in profit every year. About half place, so expect losing runs.${v.backtest.live ? ` From ${new Date(v.backtest.live.from + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short" })} real bets are only placed when ${escapeHtml(v.backtest.live.rule)} (those made +${v.backtest.live.roiPct}% over ${v.backtest.live.bets} bets, with a smaller worst losing run); the others are recorded on paper.` : ""}</div>`;
     if (v.last?.bets?.length) {
         const y = new Date(Date.now() - 86400000).toLocaleDateString("en-CA", { timeZone: "Europe/London" });
@@ -364,7 +377,7 @@ function showPlaceNap(p, res) {
     </div>`);
 }
 
-function renderNapCallout(nap) {
+async function renderNapCallout(nap) {
 
     renderPlaceValue();
     const napEl = document.getElementById("napCallout");
@@ -380,7 +393,8 @@ function renderNapCallout(nap) {
         // 2026-12-20 (user "should todays NAP come from one of todays races list"): the NAP is the Place NAP -
         // the day's first place-value bet, from today's UK/Irish races in the list, scanned 07:05-11:00.
         const ukHour = Number(new Date().toLocaleString("en-GB", { timeZone: "Europe/London", hour: "2-digit", hourCycle: "h23" }));
-        const emptyHtml = `<div class="nap-label">Today's NAP</div><div class="daily-double-empty-text">${ukHour < 11
+        const blank = await noRacingToday();
+        const emptyHtml = `<div class="nap-label">Today's NAP</div><div class="daily-double-empty-text">${blank ? NO_RACING_TEXT : ukHour < 11
             ? "No NAP yet. The NAP is the first horse in today's races that shows place value; the prices are checked every few minutes until 11:00."
             : "No NAP today: none of today's races showed place value by 11:00."}</div>`;
         // Only rewrite when the text changes, so the Angle NAP shown below is not
@@ -3528,6 +3542,11 @@ async function loadMeetings(autoSelectFirst = false) {
 
         container.innerHTML =
             "";
+
+        if (!response.meetings.length) {
+            const t = document.getElementById("raceTitle");
+            if (t) t.textContent = "No British or Irish racing today";
+        }
 
         response.meetings.forEach(
             meeting => {
