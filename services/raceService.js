@@ -109,6 +109,8 @@ async function getRace(meetingId, raceIndex) {
             class: race.race_class,
             verdict: race.verdict,
             bettingForecast: race.betting_forecast,
+            // Single race abandoned (24 Dec, js/dropAbandoned.js): kept on the card, every runner a non-runner.
+            abandoned: !!(ratingsRace?.abandoned || race.abandoned),
             drawAdvantage: ratingsRace?.draw_advantage || "None",
             // Value pick (js/markValuePicks.js, 2026-11-04): this race's Our bet.
             // From 2026-11-06 a value pick is not the pick (ourPick: false): it comes

@@ -242,8 +242,9 @@ function withdrawnAtStart(date, entry) {
 function isAbandonedLeg(ratings, list, entry) {
     const meetings = Object.values(ratings || {}).filter(Boolean);
     if (!meetings.length || !list?.date || meetings[0].date !== list.date) return false;
-    return !meetings.some(m =>
-        String(m?.name || "").toUpperCase() === String(entry?.course || "").toUpperCase());
+    const m = meetings.find(x => String(x?.name || "").toUpperCase() === String(entry?.course || "").toUpperCase());
+    // 24 Dec: or just the leg's own race abandoned (js/dropAbandoned.js keeps it with race.abandoned = true).
+    return !m || !!(m.races || []).find(r => r?.time === entry?.time)?.abandoned;
 }
 
 // The Daily Double is locked at 09:00 (provisional before that), but prices

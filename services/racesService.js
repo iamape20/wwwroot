@@ -31,7 +31,8 @@ function getRaces(meetingId) {
             // Excludes horses js/applyFreshOdds.js has flagged withdrawn
             runners: race.runners.filter(r => r && r.non_runner !== true).length,
             verdict: race.verdict,
-            bettingForecast: race.betting_forecast
+            bettingForecast: race.betting_forecast,
+            abandoned: !!race.abandoned   // single race abandoned (24 Dec, js/dropAbandoned.js)
 
         }))
 

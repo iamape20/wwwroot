@@ -157,7 +157,7 @@ function renderDailyDouble(dashboard) {
                     ${legNoBet(p) ? `<span class="daily-double-nr" style="color:#c0392b;font-weight:700;margin-left:6px;">NO BET</span>` : ""}
                     ${p.abandoned ? `<span class="daily-double-nr" style="color:#c0392b;font-weight:700;margin-left:6px;">ABANDONED</span>` : ""}
                 </div>
-                ${p.abandoned ? `<div class="daily-double-race" style="color:#c0392b;font-weight:600;">This meeting was abandoned after the ${ddName()} was locked - this leg is void.</div>` : ""}
+                ${p.abandoned ? `<div class="daily-double-race" style="color:#c0392b;font-weight:600;">This race was abandoned after the ${ddName()} was locked - this leg is void.</div>` : ""}
                 ${legNoBet(p) ? `<div class="daily-double-race" style="color:#c0392b;font-weight:600;">${escapeHtml(legNoBetReason(p))}</div>` : ""}
                 ${p.nonRunner || p.abandoned || legNoBet(p) ? "" : resultLineHtml(p.result)}
                 <div class="daily-double-race">${escapeHtml(p.course)} ${escapeHtml(toLocalTimeString(p.time))}</div>
@@ -427,7 +427,7 @@ async function renderNapCallout(nap) {
     const struck = now.nonRunner || now.abandoned || now.noBet;
     const flag = now.nonRunner ? "NON-RUNNER" : now.abandoned ? "ABANDONED" : now.noBet ? "NO BET" : "";
     const flagWhy = now.nonRunner ? "Withdrawn since the NAP was chosen - no bet."
-        : now.abandoned ? "The meeting has been abandoned - no bet."
+        : now.abandoned ? "The race has been abandoned - no bet."
         : now.noBet ? `Market has moved since 09:00 - ${now.nowPick && String(now.nowPick).toUpperCase() !== String(nap.name || "").toUpperCase() ? `the race page now picks ${escapeHtml(now.nowPick)}` : "no clear pick in this race now"}, so no bet.`
         : "";
     const resultHtml = resultLineHtml(res);
@@ -1779,6 +1779,13 @@ async function loadRace(
 
         const raceTitleEl = document.getElementById("raceTitle");
         raceTitleEl.textContent = `${response.meeting.name} ${raceTime} - ${response.race.title}`;
+        // Single race abandoned (24 Dec, js/dropAbandoned.js): every runner is shown as a non-runner, so say why.
+        if (response.race.abandoned) {
+            const ab = document.createElement("span");
+            ab.style.cssText = "color:#c0392b;font-weight:700;margin-left:8px;";
+            ab.textContent = "ABANDONED - no race, no picks";
+            raceTitleEl.appendChild(ab);
+        }
 
         // Shareable link: the address bar follows the race on screen.
         const thisHash = raceHash(response.meeting.name, raceTime);
@@ -2587,10 +2594,9 @@ async function loadRaces(
                     </span>
 
                     <span class="race-card-runners">
-                        ${escapeHtml(
-                            race.runners
-                        )}
-                        runners
+                        ${race.abandoned
+                            ? `<span style="color:#c0392b;font-weight:700;">Abandoned</span>`
+                            : `${escapeHtml(race.runners)} runners`}
                     </span>
 
                 `;
