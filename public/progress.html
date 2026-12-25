@@ -335,7 +335,7 @@ async function loadFund() {
     $("fundText").innerHTML = `<b>${gbp(f.total)}</b> of £${f.target} · ${f.reached ? "<b>reached</b>" : gbp(f.left) + " to go"} · ${f.bets} real bets`;
     $("fundBar").style.width = Math.max(0, Math.min(100, 100 * f.total / f.target)) + "%";
     $("fundPace").textContent = f.reached ? "£499 earned: the Betfair key is paid for." :
-        `Place value (the only real-money bets since 16 Dec) is making ${gbp(f.placeValuePerDay28)} a day over the last 28 days` +
+        `Place value on its own is making ${gbp(f.placeValuePerDay28)} a day over the last 28 days` +
         (f.placeValueEta ? `: at that pace £499 is reached around ${when(f.placeValueEta)}.` : ", so there is no date yet.");
     $("fundStats").innerHTML = Object.entries(f.bySource).map(([k, v]) => stat(k, gbp(v.pl), `${v.bets} bets`)).join("");
 }
