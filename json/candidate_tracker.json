@@ -12852,7 +12852,11 @@
       "rating": 93.8,
       "runners": 6,
       "recordedAt": "2026-12-26T15:01:36.532Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "15/8",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-26|Leopardstown|15:32",
@@ -12865,14 +12869,26 @@
       "runners": 8,
       "recordedAt": "2026-12-26T15:22:42.210Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-26|Wincanton|15:45",
+      "date": "2026-12-26",
+      "course": "Wincanton",
+      "time": "15:45",
+      "horse": "KILNEW SUPREME",
+      "price": "4/5",
+      "rating": 83.3,
+      "runners": 6,
+      "recordedAt": "2026-12-26T15:34:35.762Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 782,
-    "settled": 770,
+    "recorded": 783,
+    "settled": 771,
     "won": 374,
-    "pl": -41.4,
-    "roi": -5.4
+    "pl": -42.4,
+    "roi": -5.5
   },
   "lastBackfill": 1798295018589
 }

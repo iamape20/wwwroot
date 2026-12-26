@@ -34555,10 +34555,18 @@
       "fav": {
         "horse": "AGUELLID",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "2/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-26T14:52:12.437Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "80/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-26|Wolverhampton|14:59",
@@ -34599,10 +34607,18 @@
       "fav": {
         "horse": "BROOMFIELDS CAVE",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-26T14:52:12.468Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-26|Down Royal|15:10",
@@ -34618,10 +34634,16 @@
       "fav": {
         "horse": "CERTAIN ESCAPE",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "2/1"
       },
       "recordedAt": "2026-12-26T15:01:38.152Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "8/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-26|Lingfield|15:09",
@@ -34662,10 +34684,18 @@
       "fav": {
         "horse": "DAYLATEDOLLARSHORT",
         "price": "11/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "15/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-26T15:01:38.190Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "13/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-26|Wetherby|15:17",
@@ -34799,33 +34829,90 @@
       },
       "recordedAt": "2026-12-26T15:22:44.806Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-26|Kempton|15:40",
+      "date": "2026-12-26",
+      "course": "Kempton",
+      "time": "15:40",
+      "horse": "LOVE OF NEYMORE",
+      "price": "5/1",
+      "runners": 10,
+      "liveHorse": "RIALANNAH",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "RIALANNAH",
+        "price": "7/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-26T15:34:37.988Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-26|Lingfield|15:39",
+      "date": "2026-12-26",
+      "course": "Lingfield",
+      "time": "15:39",
+      "horse": "EDUCATOR",
+      "price": "2/1",
+      "runners": 7,
+      "liveHorse": "CALEDONIAN",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "CALEDONIAN",
+        "price": "13/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-26T15:34:38.033Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-26|Wincanton|15:45",
+      "date": "2026-12-26",
+      "course": "Wincanton",
+      "time": "15:45",
+      "horse": "THANKYOUANDPLEASE",
+      "price": "13/2",
+      "runners": 6,
+      "liveHorse": "KILNEW SUPREME",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "KILNEW SUPREME",
+        "price": "4/5",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-26T15:34:38.046Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1268,
+    "recorded": 1271,
     "pick": {
-      "settled": 1250,
+      "settled": 1254,
       "won": 258,
-      "pl": -216.36,
-      "roi": -17.3
+      "pl": -220.36,
+      "roi": -17.6
     },
     "favourite": {
-      "settled": 1245,
+      "settled": 1248,
       "won": 421,
-      "pl": -68.44,
-      "roi": -5.5
+      "pl": -71.44,
+      "roi": -5.7
     },
     "agree": {
-      "settled": 373,
+      "settled": 374,
       "won": 146,
-      "pl": -8.79,
-      "roi": -2.4
+      "pl": -9.79,
+      "roi": -2.6
     },
     "disagree": {
-      "settled": 877,
+      "settled": 880,
       "won": 112,
-      "pl": -207.57,
-      "roi": -23.7
+      "pl": -210.57,
+      "roi": -23.9
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
