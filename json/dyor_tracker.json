@@ -34320,10 +34320,18 @@
       "fav": {
         "horse": "KITZBUHEL",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-26T14:23:43.337Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "14/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-26|Down Royal|14:33",
@@ -34339,10 +34347,18 @@
       "fav": {
         "horse": "HEARTS AND SPADES",
         "price": "6/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-26T14:23:43.866Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "13/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-26|Lingfield|14:35",
@@ -34358,10 +34374,16 @@
       "fav": {
         "horse": "NATIONAL HISTORY",
         "price": "6/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/4"
       },
       "recordedAt": "2026-12-26T14:23:43.875Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "12/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-26|Wincanton|14:38",
@@ -34476,21 +34498,78 @@
       },
       "recordedAt": "2026-12-26T14:41:52.471Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-26|Kempton|15:07",
+      "date": "2026-12-26",
+      "course": "Kempton",
+      "time": "15:07",
+      "horse": "GLEN TO GLEN",
+      "price": "33/1",
+      "runners": 9,
+      "liveHorse": "AGUELLID",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "AGUELLID",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-26T14:52:12.437Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-26|Wolverhampton|14:59",
+      "date": "2026-12-26",
+      "course": "Wolverhampton",
+      "time": "14:59",
+      "horse": "BETTER YET",
+      "price": "9/2",
+      "runners": 5,
+      "liveHorse": "RASLAN",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "RASLAN",
+        "price": "5/6",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-26T14:52:12.458Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-26|Market Rasen|14:57",
+      "date": "2026-12-26",
+      "course": "Market Rasen",
+      "time": "14:57",
+      "horse": "BROOMFIELDS CAVE",
+      "price": "2/1",
+      "runners": 6,
+      "liveHorse": "BROOMFIELDS CAVE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "BROOMFIELDS CAVE",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-26T14:52:12.468Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1255,
+    "recorded": 1258,
     "pick": {
-      "settled": 1240,
+      "settled": 1243,
       "won": 258,
-      "pl": -206.36,
-      "roi": -16.6
+      "pl": -209.36,
+      "roi": -16.8
     },
     "favourite": {
-      "settled": 1239,
+      "settled": 1241,
       "won": 421,
-      "pl": -62.44,
-      "roi": -5
+      "pl": -64.44,
+      "roi": -5.2
     },
     "agree": {
       "settled": 372,
@@ -34499,10 +34578,10 @@
       "roi": -2.1
     },
     "disagree": {
-      "settled": 868,
+      "settled": 871,
       "won": 112,
-      "pl": -198.57,
-      "roi": -22.9
+      "pl": -201.57,
+      "roi": -23.1
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
