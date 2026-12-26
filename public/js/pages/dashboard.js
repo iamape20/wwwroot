@@ -3199,8 +3199,7 @@ function renderComingUp() {
             "<div class='coming-up-in'>" + inText + "</div></div>";
     }).join("");
     box.querySelectorAll(".coming-up-row").forEach(row => row.addEventListener("click", () => {
-        location.hash = row.dataset.hash;
-        location.reload();
+        openRaceLink(row.dataset.hash);
     }));
 }
 
@@ -3275,8 +3274,7 @@ async function loadGlance() {
             "<div class='market-note'>Faded rows have already run. Click a row to open that race.</div>";
         const table = body.querySelector(".glance-table");
         const bindRows = () => table.querySelectorAll("tr.glance-row").forEach(tr => tr.addEventListener("click", () => {
-            location.hash = tr.dataset.hash;
-            location.reload();
+            openRaceLink(tr.dataset.hash);
         }));
         const hideBox = body.querySelector("#glanceHideRun");
         if (hideBox) hideBox.addEventListener("change", () => {
@@ -3574,6 +3572,24 @@ todayBlockEl.innerHTML = `
     }
 }
 
+// Open a race from a #course-HHMM link inside the page (26 Dec: clicking a Today's races or
+// Coming up row reloaded the whole page - ~116 files, 1.6-2.3 s - where the course strip takes
+// ~0.2 s). Same path as a shared link at start-up: pick the course, then loadRaces opens the race
+// at that time and scrolls to it. Falls back to the old reload if the course is not found.
+let meetingList = [];
+function openRaceLink(hash, push = true) {
+    if (push) { try { history.pushState(null, "", hash); } catch { location.hash = hash; location.reload(); return; } }
+    const link = readDeepLink();
+    const m = link && meetingList.find(x => Number(x.raceCount) > 0 && slugOf(x.name) === link.slug);
+    if (!m) { location.reload(); return; }
+    document.querySelectorAll("#meetings .meeting-card").forEach(el =>
+        el.classList.toggle("active", el.dataset.meetingId === String(m.id)));
+    window.__deepLinkTime = link.time;
+    loadRaces(m.id, m.name);
+}
+// Back/Forward after an in-page race open: show the race the address now names.
+window.addEventListener("popstate", () => { if (readDeepLink()) openRaceLink(location.hash, false); });
+
 async function loadMeetings(autoSelectFirst = false) {
 
     try {
@@ -3592,6 +3608,7 @@ async function loadMeetings(autoSelectFirst = false) {
 
         container.innerHTML =
             "";
+        meetingList = response.meetings;
 
         if (!response.meetings.length) {
             const t = document.getElementById("raceTitle");
