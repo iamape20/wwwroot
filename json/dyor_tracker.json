@@ -34890,10 +34890,18 @@
       "fav": {
         "horse": "RIALANNAH",
         "price": "7/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/2",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-26T15:34:37.988Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "15/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-26|Lingfield|15:39",
@@ -34934,10 +34942,16 @@
       "fav": {
         "horse": "KILNEW SUPREME",
         "price": "4/5",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "4/5"
       },
       "recordedAt": "2026-12-26T15:34:38.046Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "15/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-26|Limerick|15:52",
@@ -34981,16 +34995,16 @@
   "stats": {
     "recorded": 1273,
     "pick": {
-      "settled": 1260,
+      "settled": 1262,
       "won": 258,
-      "pl": -226.36,
-      "roi": -18
+      "pl": -228.36,
+      "roi": -18.1
     },
     "favourite": {
-      "settled": 1252,
+      "settled": 1253,
       "won": 421,
-      "pl": -75.44,
-      "roi": -6
+      "pl": -76.44,
+      "roi": -6.1
     },
     "agree": {
       "settled": 375,
@@ -34999,10 +35013,10 @@
       "roi": -2.9
     },
     "disagree": {
-      "settled": 885,
+      "settled": 887,
       "won": 112,
-      "pl": -215.57,
-      "roi": -24.4
+      "pl": -217.57,
+      "roi": -24.5
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
