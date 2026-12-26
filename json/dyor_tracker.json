@@ -34117,10 +34117,16 @@
       "fav": {
         "horse": "WARRANT HOLDER",
         "price": "6/5",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "11/8"
       },
       "recordedAt": "2026-12-26T13:55:42.700Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "3/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-26|Wincanton|14:03",
@@ -34140,15 +34146,110 @@
       },
       "recordedAt": "2026-12-26T13:55:42.786Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-26|Leopardstown|14:20",
+      "date": "2026-12-26",
+      "course": "Leopardstown",
+      "time": "14:20",
+      "horse": "LE LABO",
+      "price": "15/2",
+      "runners": 5,
+      "liveHorse": "MIGHTY PARK",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MIGHTY PARK",
+        "price": "4/5",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-26T14:14:59.940Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-26|Wolverhampton|14:25",
+      "date": "2026-12-26",
+      "course": "Wolverhampton",
+      "time": "14:25",
+      "horse": "SAYIDAH IFFRAAJ",
+      "price": "7/2",
+      "runners": 6,
+      "liveHorse": "VALDORO",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "VALDORO",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-26T14:14:59.981Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-26|Market Rasen|14:22",
+      "date": "2026-12-26",
+      "course": "Market Rasen",
+      "time": "14:22",
+      "horse": "EL MUCHACHO",
+      "price": "8/1",
+      "runners": 7,
+      "liveHorse": "MOYGANNY PHIL",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MOYGANNY PHIL",
+        "price": "5/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-26T14:14:59.998Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-26|Fontwell|14:17",
+      "date": "2026-12-26",
+      "course": "Fontwell",
+      "time": "14:17",
+      "horse": "LYLE VIEW",
+      "price": "2/1",
+      "runners": 10,
+      "liveHorse": "LYLE VIEW",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "LYLE VIEW",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-26T14:15:00.019Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-26|Aintree|14:15",
+      "date": "2026-12-26",
+      "course": "Aintree",
+      "time": "14:15",
+      "horse": "SOME SCOPE",
+      "price": "13/2",
+      "runners": 7,
+      "liveHorse": "THEY WANT ME",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "THEY WANT ME",
+        "price": "9/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-26T14:15:00.035Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1241,
+    "recorded": 1246,
     "pick": {
-      "settled": 1232,
+      "settled": 1233,
       "won": 258,
-      "pl": -198.36,
-      "roi": -16.1
+      "pl": -199.36,
+      "roi": -16.2
     },
     "favourite": {
       "settled": 1232,
@@ -34163,10 +34264,10 @@
       "roi": -1.6
     },
     "disagree": {
-      "settled": 862,
+      "settled": 863,
       "won": 112,
-      "pl": -192.57,
-      "roi": -22.3
+      "pl": -193.57,
+      "roi": -22.4
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
