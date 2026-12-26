@@ -2,7 +2,7 @@
   "mode": "DRY RUN",
   "startedAt": "2026-10-29T08:35:35.463Z",
   "startPot": 100,
-  "pot": 87.11,
+  "pot": 84.88,
   "bets": [
     {
       "id": "2026-10-30|Uttoxeter|13:07",
@@ -5363,7 +5363,11 @@
       ],
       "status": "placed",
       "stake": 2.23,
-      "matched": 2.23
+      "matched": 2.23,
+      "result": "lost",
+      "pl": -2.23,
+      "potAfter": 84.88,
+      "settledAt": "2026-12-26T15:11:48.083Z"
     },
     {
       "id": "2026-12-26|Wolverhampton|14:59|TRIP|YUMURI",
@@ -5402,8 +5406,78 @@
       ],
       "status": "skipped",
       "reason": "Claude decided not to bet: Unexposed with only two runs and back after 191 days off; unexposed picks are already excluded for losing money."
+    },
+    {
+      "id": "2026-12-26|Limerick|15:20|TRIP|HAPPYDREAMS",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-12-26",
+      "course": "Limerick",
+      "time": "15:20",
+      "horse": "HAPPY DREAMS",
+      "decidedAt": "2026-12-26T15:11:49.385Z",
+      "minutesBeforeOff": 8,
+      "potBefore": 84.88,
+      "eventId": "35206982250002023",
+      "marketId": "35206982332901002",
+      "runnerId": "35206982333604002",
+      "price": 9.2,
+      "available": 45.89,
+      "lay": 9.4,
+      "depth": [
+        [
+          9.2,
+          45.89
+        ],
+        [
+          9,
+          161.49
+        ],
+        [
+          8.8,
+          97.58
+        ]
+      ],
+      "status": "placed",
+      "stake": 2.12,
+      "matched": 2.12
+    },
+    {
+      "id": "2026-12-26|Limerick|15:20|TRIP|PRINCEPALACE",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-12-26",
+      "course": "Limerick",
+      "time": "15:20",
+      "horse": "PRINCE PALACE",
+      "decidedAt": "2026-12-26T15:11:49.387Z",
+      "minutesBeforeOff": 8,
+      "potBefore": 84.88,
+      "eventId": "35206982250002023",
+      "marketId": "35206982332901002",
+      "runnerId": "35206982334803002",
+      "price": 10.5,
+      "available": 78.55,
+      "lay": 11,
+      "depth": [
+        [
+          10.5,
+          78.55
+        ],
+        [
+          10,
+          193.21
+        ],
+        [
+          9.8,
+          83.13
+        ]
+      ],
+      "status": "placed",
+      "stake": 2.12,
+      "matched": 2.12
     }
   ],
-  "updatedAt": "2026-12-26T15:01:34.967Z",
+  "updatedAt": "2026-12-26T15:11:49.388Z",
   "bankPeak": 109.65222
 }
