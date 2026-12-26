@@ -2801,6 +2801,18 @@ button {
 .glance-hide-run { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 13px; color: var(--epr-text); cursor: pointer; user-select: none; }
 .glance-hide-run input { margin: 0; cursor: pointer; }
 .glance-all-run { padding: 10px 8px; color: var(--epr-muted); font-size: 13px; }
+/* 26 Dec: By time / By course switch. In the course view each course is a block with a header row,
+   the Course column is hidden, and a course whose races have all run hides with the finished races. */
+.glance-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: 8px; }
+.glance-controls .glance-hide-run { margin-top: 0; }
+.glance-view { display: inline-flex; border: 1px solid var(--epr-border); border-radius: 8px; overflow: hidden; }
+.glance-view-btn { background: transparent; color: var(--epr-muted); border: 0; padding: 5px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+.glance-view-btn + .glance-view-btn { border-left: 1px solid var(--epr-border); }
+.glance-view-btn[aria-pressed="true"] { background: var(--epr-gold); color: #fff; font-weight: 600; }
+.glance-view-btn:focus-visible { outline: 2px solid var(--epr-gold); outline-offset: -2px; }
+.glance-by-course .glance-col-course { display: none; }
+.glance-table .glance-course th { background: var(--epr-surface-2); color: var(--epr-text); font-size: 13px; font-weight: 700; text-transform: none; letter-spacing: 0; padding-top: 8px; }
+.glance-hide-off tbody.glance-group-off { display: none; }
 .glance-table th, .glance-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--epr-border); white-space: nowrap; }
 .glance-table th { color: var(--epr-muted); font-size: 11px; text-transform: uppercase; letter-spacing: .04em; }
 .glance-row { cursor: pointer; }

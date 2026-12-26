@@ -3239,35 +3239,63 @@ async function loadGlance() {
                 else if (res.outcome === "placed") { placed++; resCell = "<span class='glance-res-placed' title='" + escapeHtml(winner) + "'>Placed " + escapeHtml(ordinal(pos)) + "</span>"; }
                 else resCell = "<span class='glance-res-lost' title='" + escapeHtml(winner) + "'>" + (pos ? escapeHtml(ordinal(pos)) : "Unplaced") + "</span>";
             }
-            return "<tr class='glance-row" + (off ? " glance-off" : "") + "' data-hash='" + escapeHtml(hash) + "'>" +
-                "<td>" + escapeHtml(t) + "</td><td>" + escapeHtml(x.course) + "</td>" +
+            return { course: x.course, off, html: "<tr class='glance-row" + (off ? " glance-off" : "") + "' data-hash='" + escapeHtml(hash) + "'>" +
+                "<td>" + escapeHtml(t) + "</td><td class='glance-col-course'>" + escapeHtml(x.course) + "</td>" +
                 "<td>" + (x.pickSilk ? "<img src='" + escapeHtml(x.pickSilk) + "' class='glance-silk' alt='' loading='lazy' onerror=\"this.style.display='none';\">" : "") + "<b>" + escapeHtml(x.pick) + "</b> <span class='glance-odds'>" + escapeHtml(x.pickOdds || "") + "</span></td>" +
-                "<td>" + favCell + "</td><td>" + resCell + "</td></tr>";
-        }).join("");
+                "<td>" + favCell + "</td><td>" + resCell + "</td></tr>" };
+        });
+        // By-course view (26 Dec, user: "add the by-course view too"): one block per course, courses in
+        // order of their first race, each with a header row; races keep time order inside the block.
+        const byCourse = () => {
+            const groups = new Map();
+            for (const r of rows) { if (!groups.has(r.course)) groups.set(r.course, []); groups.get(r.course).push(r); }
+            return [...groups].map(([course, list]) => {
+                const run = list.filter(r => r.off).length;
+                return "<tbody class='glance-group" + (run === list.length ? " glance-group-off" : "") + "'><tr class='glance-course'><th colspan='5'>" + escapeHtml(course) +
+                    " <span class='glance-odds'>" + list.length + (list.length === 1 ? " race" : " races") + (run ? ", " + run + " run" : "") + "</span></th></tr>" +
+                    list.map(r => r.html).join("") + "</tbody>";
+            }).join("");
+        };
+        const byTime = () => "<tbody>" + rows.map(r => r.html).join("") + "</tbody>";
         document.getElementById("glanceSummary").textContent =
             races.length + " races · our pick is also the favourite in " + agree +
             (settled ? " · so far our pick has won " + won + " and placed in " + placed + " more of the " + settled + " run" : "");
         // Long-list helpers (26 Dec, user: "add the fixed header row and hide finished races"):
         // the table scrolls inside its own box so the header row stays in view, and a switch
         // (remembered in this browser) hides the races that have already run.
-        let hideRun = false;
-        try { hideRun = localStorage.getItem("glanceHideRun") === "1"; } catch (e) { /* private mode */ }
+        let hideRun = false, view = "time";
+        try { hideRun = localStorage.getItem("glanceHideRun") === "1"; view = localStorage.getItem("glanceView") === "course" ? "course" : "time"; } catch (e) { /* private mode */ }
         const allRun = offCount === races.length;
-        body.innerHTML = "<label class='glance-hide-run'><input type='checkbox' id='glanceHideRun'" + (hideRun ? " checked" : "") + "> Hide finished races" +
-            (offCount ? " <span class='glance-odds'>(" + offCount + " run)</span>" : "") + "</label>" +
-            "<div class='glance-wrap'><table class='glance-table" + (hideRun ? " glance-hide-off" : "") + "'><thead><tr><th>Time</th><th>Course</th><th>Our pick</th><th>Favourite</th><th>Result</th></tr></thead><tbody>" +
-            rows + "</tbody></table><div class='glance-all-run'" + (hideRun && allRun ? "" : " hidden") + ">Every race today has run - untick the box to see them.</div></div>" +
+        const viewBtn = (v, label) => "<button type='button' class='glance-view-btn' data-view='" + v + "' aria-pressed='" + (view === v) + "'>" + label + "</button>";
+        body.innerHTML = "<div class='glance-controls'><div class='glance-view' role='group' aria-label='Order the races'>" + viewBtn("time", "By time") + viewBtn("course", "By course") + "</div>" +
+            "<label class='glance-hide-run'><input type='checkbox' id='glanceHideRun'" + (hideRun ? " checked" : "") + "> Hide finished races" +
+            (offCount ? " <span class='glance-odds'>(" + offCount + " run)</span>" : "") + "</label></div>" +
+            "<div class='glance-wrap'><table class='glance-table" + (hideRun ? " glance-hide-off" : "") + (view === "course" ? " glance-by-course" : "") + "'><thead><tr><th>Time</th><th class='glance-col-course'>Course</th><th>Our pick</th><th>Favourite</th><th>Result</th></tr></thead>" +
+            (view === "course" ? byCourse() : byTime()) + "</table><div class='glance-all-run'" + (hideRun && allRun ? "" : " hidden") + ">Every race today has run - untick the box to see them.</div></div>" +
             "<div class='market-note'>Faded rows have already run. Click a row to open that race.</div>";
-        const hideBox = body.querySelector("#glanceHideRun");
-        if (hideBox) hideBox.addEventListener("change", () => {
-            try { localStorage.setItem("glanceHideRun", hideBox.checked ? "1" : "0"); } catch (e) { /* private mode */ }
-            body.querySelector(".glance-table").classList.toggle("glance-hide-off", hideBox.checked);
-            body.querySelector(".glance-all-run").hidden = !(hideBox.checked && allRun);
-        });
-        body.querySelectorAll("tr.glance-row").forEach(tr => tr.addEventListener("click", () => {
+        const table = body.querySelector(".glance-table");
+        const bindRows = () => table.querySelectorAll("tr.glance-row").forEach(tr => tr.addEventListener("click", () => {
             location.hash = tr.dataset.hash;
             location.reload();
         }));
+        const hideBox = body.querySelector("#glanceHideRun");
+        if (hideBox) hideBox.addEventListener("change", () => {
+            try { localStorage.setItem("glanceHideRun", hideBox.checked ? "1" : "0"); } catch (e) { /* private mode */ }
+            table.classList.toggle("glance-hide-off", hideBox.checked);
+            body.querySelector(".glance-all-run").hidden = !(hideBox.checked && allRun);
+        });
+        body.querySelectorAll(".glance-view-btn").forEach(btn => btn.addEventListener("click", () => {
+            const v = btn.dataset.view;
+            if (v === view) return;
+            view = v;
+            try { localStorage.setItem("glanceView", v); } catch (e) { /* private mode */ }
+            body.querySelectorAll(".glance-view-btn").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.view === v)));
+            table.querySelectorAll("tbody").forEach(tb => tb.remove());
+            table.insertAdjacentHTML("beforeend", v === "course" ? byCourse() : byTime());
+            table.classList.toggle("glance-by-course", v === "course");
+            bindRows();
+        }));
+        bindRows();
         box.style.display = "";
     } catch (err) {
         console.warn("Card at a glance unavailable:", err);
