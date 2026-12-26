@@ -3222,9 +3222,10 @@ async function loadGlance() {
         // checkResults feed the race banners use.
         const details = await getResultDetails();
         const resultFor = (course, t) => details.find(r => resultKey(r.course) === resultKey(course) && r.time === t) || null;
-        let won = 0, placed = 0, settled = 0;
+        let won = 0, placed = 0, settled = 0, offCount = 0;
         const rows = races.map(x => {
             const off = now >= Date.parse(d.date + "T" + x.time + ":00Z");
+            if (off) offCount++;
             const t = toLocalTimeString(x.time);
             const hash = raceHash(x.course, t);
             const favCell = x.agree ? "<span class='glance-yes' title='Our pick is the market favourite'>Same</span>" : x.fav ? escapeHtml(x.fav) + " <span class='glance-odds'>" + escapeHtml(x.favOdds) + "</span>" + (x.jointFav ? " <i>(joint)</i>" : "") : "-";
@@ -3246,8 +3247,23 @@ async function loadGlance() {
         document.getElementById("glanceSummary").textContent =
             races.length + " races · our pick is also the favourite in " + agree +
             (settled ? " · so far our pick has won " + won + " and placed in " + placed + " more of the " + settled + " run" : "");
-        body.innerHTML = "<div class='glance-wrap'><table class='glance-table'><thead><tr><th>Time</th><th>Course</th><th>Our pick</th><th>Favourite</th><th>Result</th></tr></thead><tbody>" +
-            rows + "</tbody></table></div><div class='market-note'>Faded rows have already run. Click a row to open that race.</div>";
+        // Long-list helpers (26 Dec, user: "add the fixed header row and hide finished races"):
+        // the table scrolls inside its own box so the header row stays in view, and a switch
+        // (remembered in this browser) hides the races that have already run.
+        let hideRun = false;
+        try { hideRun = localStorage.getItem("glanceHideRun") === "1"; } catch (e) { /* private mode */ }
+        const allRun = offCount === races.length;
+        body.innerHTML = "<label class='glance-hide-run'><input type='checkbox' id='glanceHideRun'" + (hideRun ? " checked" : "") + "> Hide finished races" +
+            (offCount ? " <span class='glance-odds'>(" + offCount + " run)</span>" : "") + "</label>" +
+            "<div class='glance-wrap'><table class='glance-table" + (hideRun ? " glance-hide-off" : "") + "'><thead><tr><th>Time</th><th>Course</th><th>Our pick</th><th>Favourite</th><th>Result</th></tr></thead><tbody>" +
+            rows + "</tbody></table><div class='glance-all-run'" + (hideRun && allRun ? "" : " hidden") + ">Every race today has run - untick the box to see them.</div></div>" +
+            "<div class='market-note'>Faded rows have already run. Click a row to open that race.</div>";
+        const hideBox = body.querySelector("#glanceHideRun");
+        if (hideBox) hideBox.addEventListener("change", () => {
+            try { localStorage.setItem("glanceHideRun", hideBox.checked ? "1" : "0"); } catch (e) { /* private mode */ }
+            body.querySelector(".glance-table").classList.toggle("glance-hide-off", hideBox.checked);
+            body.querySelector(".glance-all-run").hidden = !(hideBox.checked && allRun);
+        });
         body.querySelectorAll("tr.glance-row").forEach(tr => tr.addEventListener("click", () => {
             location.hash = tr.dataset.hash;
             location.reload();
