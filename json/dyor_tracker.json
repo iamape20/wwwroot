@@ -35021,24 +35021,51 @@
       "fav": {
         "horse": "TAWAJJAH",
         "price": "5/6",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "1/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-26T16:21:52.751Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/4",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2026-12-26|Wolverhampton|17:00",
+      "date": "2026-12-26",
+      "course": "Wolverhampton",
+      "time": "17:00",
+      "horse": "CANVAS",
+      "price": "10/3",
+      "runners": 6,
+      "liveHorse": "SUNSET ON LEROS",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SUNSET ON LEROS",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-26T16:52:05.710Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1274,
+    "recorded": 1275,
     "pick": {
-      "settled": 1264,
+      "settled": 1265,
       "won": 258,
-      "pl": -230.36,
-      "roi": -18.2
+      "pl": -231.36,
+      "roi": -18.3
     },
     "favourite": {
-      "settled": 1255,
+      "settled": 1256,
       "won": 421,
-      "pl": -78.44,
+      "pl": -79.44,
       "roi": -6.3
     },
     "agree": {
@@ -35048,10 +35075,10 @@
       "roi": -2.9
     },
     "disagree": {
-      "settled": 889,
+      "settled": 890,
       "won": 112,
-      "pl": -219.57,
-      "roi": -24.7
+      "pl": -220.57,
+      "roi": -24.8
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
