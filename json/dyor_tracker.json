@@ -34711,10 +34711,18 @@
       "fav": {
         "horse": "DILRISK",
         "price": "13/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "2/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-26T15:11:53.043Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "20/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-26|Limerick|15:20",
@@ -34730,10 +34738,16 @@
       "fav": {
         "horse": "HARTY CUP",
         "price": "13/8",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/4"
       },
       "recordedAt": "2026-12-26T15:11:53.080Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "15/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-26|Fontwell|15:22",
@@ -34749,10 +34763,16 @@
       "fav": {
         "horse": "KISS ROSE",
         "price": "6/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "6/4"
       },
       "recordedAt": "2026-12-26T15:11:53.083Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-26|Aintree|15:25",
@@ -34768,10 +34788,18 @@
       "fav": {
         "horse": "CRYSTAL SPECTRE",
         "price": "11/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-26T15:11:53.085Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "10/3",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-26|Leopardstown|15:32",
@@ -34806,10 +34834,14 @@
       "fav": {
         "horse": "MACANUDO",
         "price": "6/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "11/8"
       },
       "recordedAt": "2026-12-26T15:22:44.273Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "11/8"
     },
     {
       "id": "2026-12-26|Market Rasen|15:27",
@@ -34886,21 +34918,40 @@
       },
       "recordedAt": "2026-12-26T15:34:38.046Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-26|Limerick|15:52",
+      "date": "2026-12-26",
+      "course": "Limerick",
+      "time": "15:52",
+      "horse": "CHANSON D'ARGENT",
+      "price": "25/1",
+      "runners": 12,
+      "liveHorse": "EASYGOINGONE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "EASYGOINGONE",
+        "price": "11/10",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-26T15:41:49.296Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1271,
+    "recorded": 1272,
     "pick": {
-      "settled": 1254,
+      "settled": 1258,
       "won": 258,
-      "pl": -220.36,
-      "roi": -17.6
+      "pl": -224.36,
+      "roi": -17.8
     },
     "favourite": {
-      "settled": 1248,
+      "settled": 1250,
       "won": 421,
-      "pl": -71.44,
-      "roi": -5.7
+      "pl": -73.44,
+      "roi": -5.9
     },
     "agree": {
       "settled": 374,
@@ -34909,10 +34960,10 @@
       "roi": -2.6
     },
     "disagree": {
-      "settled": 880,
+      "settled": 884,
       "won": 112,
-      "pl": -210.57,
-      "roi": -23.9
+      "pl": -214.57,
+      "roi": -24.3
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",

@@ -2,7 +2,7 @@
   "mode": "DRY RUN",
   "startedAt": "2026-10-29T08:35:35.463Z",
   "startPot": 100,
-  "pot": 84.88,
+  "pot": 80.64,
   "bets": [
     {
       "id": "2026-10-30|Uttoxeter|13:07",
@@ -5440,7 +5440,11 @@
       ],
       "status": "placed",
       "stake": 2.12,
-      "matched": 2.12
+      "matched": 2.12,
+      "result": "lost",
+      "pl": -2.12,
+      "potAfter": 82.76,
+      "settledAt": "2026-12-26T15:41:44.867Z"
     },
     {
       "id": "2026-12-26|Limerick|15:20|TRIP|PRINCEPALACE",
@@ -5475,9 +5479,13 @@
       ],
       "status": "placed",
       "stake": 2.12,
-      "matched": 2.12
+      "matched": 2.12,
+      "result": "lost",
+      "pl": -2.12,
+      "potAfter": 80.64,
+      "settledAt": "2026-12-26T15:41:44.871Z"
     }
   ],
-  "updatedAt": "2026-12-26T15:34:33.892Z",
+  "updatedAt": "2026-12-26T15:41:45.469Z",
   "bankPeak": 109.65222
 }
