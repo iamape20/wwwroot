@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:52:02.694Z",
+  "generatedAt": "2026-12-26T15:01:29.823Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-26",
       "course": "Limerick",
       "off": "14:43",
-      "horse": "GREY JUDE"
-    }
-  ],
-  "recent": [
+      "horse": "GREY JUDE",
+      "phase": "STOPPED",
+      "result": "won",
+      "bsp": null,
+      "pl": null,
+      "settledAt": null
+    },
     {
       "date": "2026-12-26",
       "course": "Lingfield",
@@ -174,21 +179,10 @@
       "bsp": 2.86,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-18",
-      "course": "Uttoxeter",
-      "off": "12:05",
-      "horse": "SEA THE DAY",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 1.76,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-26T14:52:02.537Z",
+    "updatedAt": "2026-12-26T15:01:29.672Z",
     "claude": {
       "races": 38,
       "won": 7,

@@ -34399,10 +34399,18 @@
       "fav": {
         "horse": "SOLAR SYSTEM",
         "price": "13/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "2/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-26T14:23:43.889Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-26|Wetherby|14:45",
@@ -34437,10 +34445,16 @@
       "fav": {
         "horse": "GREY JUDE",
         "price": "6/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "6/4"
       },
       "recordedAt": "2026-12-26T14:32:30.973Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "25/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-26|Leopardstown|14:55",
@@ -34555,21 +34569,78 @@
       },
       "recordedAt": "2026-12-26T14:52:12.468Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-26|Down Royal|15:10",
+      "date": "2026-12-26",
+      "course": "Down Royal",
+      "time": "15:10",
+      "horse": "SOME SEE STARS",
+      "price": "6/1",
+      "runners": 12,
+      "liveHorse": "CERTAIN ESCAPE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "CERTAIN ESCAPE",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-26T15:01:38.152Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-26|Lingfield|15:09",
+      "date": "2026-12-26",
+      "course": "Lingfield",
+      "time": "15:09",
+      "horse": "PEDROS DREAM",
+      "price": "7/2",
+      "runners": 6,
+      "liveHorse": "FREDDIE'S STAR",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "FREDDIE'S STAR",
+        "price": "5/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-26T15:01:38.183Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-26|Wincanton|15:13",
+      "date": "2026-12-26",
+      "course": "Wincanton",
+      "time": "15:13",
+      "horse": "RED RISK",
+      "price": "17/2",
+      "runners": 6,
+      "liveHorse": "DAYLATEDOLLARSHORT",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "DAYLATEDOLLARSHORT",
+        "price": "11/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-26T15:01:38.190Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1258,
+    "recorded": 1261,
     "pick": {
-      "settled": 1243,
+      "settled": 1245,
       "won": 258,
-      "pl": -209.36,
-      "roi": -16.8
+      "pl": -211.36,
+      "roi": -17
     },
     "favourite": {
-      "settled": 1241,
+      "settled": 1242,
       "won": 421,
-      "pl": -64.44,
-      "roi": -5.2
+      "pl": -65.44,
+      "roi": -5.3
     },
     "agree": {
       "settled": 372,
@@ -34578,10 +34649,10 @@
       "roi": -2.1
     },
     "disagree": {
-      "settled": 871,
+      "settled": 873,
       "won": 112,
-      "pl": -201.57,
-      "roi": -23.1
+      "pl": -203.57,
+      "roi": -23.3
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
