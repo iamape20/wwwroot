@@ -36019,10 +36019,18 @@
       "fav": {
         "horse": "REAL QUARTZ",
         "price": "3/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-27T15:21:29.901Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-27|Leopardstown|15:42",
@@ -36057,10 +36065,14 @@
       "fav": {
         "horse": "REY DE VEGA",
         "price": "8/13",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "8/13"
       },
       "recordedAt": "2026-12-27T15:31:49.134Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "8/13"
     },
     {
       "id": "2026-12-27|Limerick|15:55",
@@ -36085,15 +36097,15 @@
   "stats": {
     "recorded": 1313,
     "pick": {
-      "settled": 1303,
+      "settled": 1304,
       "won": 264,
-      "pl": -245.43,
-      "roi": -18.8
+      "pl": -246.43,
+      "roi": -18.9
     },
     "favourite": {
-      "settled": 1291,
+      "settled": 1292,
       "won": 435,
-      "pl": -77.11,
+      "pl": -78.11,
       "roi": -6
     },
     "agree": {
@@ -36103,9 +36115,9 @@
       "roi": -3.9
     },
     "disagree": {
-      "settled": 920,
+      "settled": 921,
       "won": 116,
-      "pl": -230.6,
+      "pl": -231.6,
       "roi": -25.1
     }
   },
