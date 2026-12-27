@@ -35314,10 +35314,16 @@
       "fav": {
         "horse": "SILVER HILL",
         "price": "5/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "11/8"
       },
       "recordedAt": "2026-12-27T12:31:35.339Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-27|Leopardstown|12:50",
@@ -35333,10 +35339,16 @@
       "fav": {
         "horse": "MACHO MAN",
         "price": "8/13",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "8/13"
       },
       "recordedAt": "2026-12-27T12:41:36.263Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-27|Hereford|12:55",
@@ -35352,10 +35364,18 @@
       "fav": {
         "horse": "KINGSTON GENT",
         "price": "7/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-27T12:41:36.290Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "10/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-27|Limerick|13:02",
@@ -35394,21 +35414,59 @@
       },
       "recordedAt": "2026-12-27T13:01:37.559Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-27|Leopardstown|13:25",
+      "date": "2026-12-27",
+      "course": "Leopardstown",
+      "time": "13:25",
+      "horse": "THINKITDONTJINXIT",
+      "price": "4/1",
+      "runners": 8,
+      "liveHorse": "LOVE ME TENDER",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "LOVE ME TENDER",
+        "price": "4/5",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-27T13:11:35.459Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-27|Wetherby|13:17",
+      "date": "2026-12-27",
+      "course": "Wetherby",
+      "time": "13:17",
+      "horse": "BARBURY BOY",
+      "price": "5/1",
+      "runners": 9,
+      "liveHorse": "ADEL",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "ADEL",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-27T13:11:35.747Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1287,
+    "recorded": 1289,
     "pick": {
-      "settled": 1278,
+      "settled": 1281,
       "won": 264,
-      "pl": -220.43,
-      "roi": -17.2
+      "pl": -223.43,
+      "roi": -17.4
     },
     "favourite": {
-      "settled": 1274,
+      "settled": 1275,
       "won": 435,
-      "pl": -60.11,
-      "roi": -4.7
+      "pl": -61.11,
+      "roi": -4.8
     },
     "agree": {
       "settled": 378,
@@ -35417,10 +35475,10 @@
       "roi": -2.6
     },
     "disagree": {
-      "settled": 900,
+      "settled": 903,
       "won": 116,
-      "pl": -210.6,
-      "roi": -23.4
+      "pl": -213.6,
+      "roi": -23.7
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
