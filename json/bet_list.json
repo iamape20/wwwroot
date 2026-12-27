@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:31:15.403Z",
+  "generatedAt": "2026-12-27T14:41:29.583Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,19 +13,30 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
-      "course": "Kempton",
-      "off": "14:20",
-      "horse": "NO DRAMA THIS END"
-    },
-    {
+      "date": "2026-12-27",
       "course": "Wolverhampton",
       "off": "14:30",
-      "horse": "COLLATERAL DAMAGE"
-    }
-  ],
-  "recent": [
+      "horse": "COLLATERAL DAMAGE",
+      "phase": "STOPPED",
+      "result": "won",
+      "bsp": null,
+      "pl": null,
+      "settledAt": null
+    },
+    {
+      "date": "2026-12-27",
+      "course": "Kempton",
+      "off": "14:20",
+      "horse": "NO DRAMA THIS END",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-12-27",
       "course": "Leopardstown",
@@ -168,32 +179,10 @@
       "bsp": 1.49,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-19",
-      "course": "Newcastle",
-      "off": "15:40",
-      "horse": "ON A BOAT THAT DAY",
-      "phase": "STOPPED",
-      "result": "lost",
-      "bsp": null,
-      "pl": 0,
-      "settledAt": "lost"
-    },
-    {
-      "date": "2026-12-19",
-      "course": "Thurles",
-      "off": "14:27",
-      "horse": "PELICAN HILL",
-      "phase": "STOPPED",
-      "result": "lost",
-      "bsp": null,
-      "pl": 0,
-      "settledAt": "lost"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-27T14:31:15.111Z",
+    "updatedAt": "2026-12-27T14:41:29.424Z",
     "claude": {
       "races": 38,
       "won": 7,
