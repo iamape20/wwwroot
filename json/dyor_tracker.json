@@ -35445,10 +35445,16 @@
       "fav": {
         "horse": "LOVE ME TENDER",
         "price": "4/5",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/6"
       },
       "recordedAt": "2026-12-27T13:11:35.459Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-27|Wetherby|13:17",
@@ -35489,10 +35495,18 @@
       "fav": {
         "horse": "OSTRAVA DU BERLAIS",
         "price": "7/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/2",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-27T13:21:28.907Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "6/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-27|Limerick|13:37",
@@ -35569,21 +35583,59 @@
       },
       "recordedAt": "2026-12-27T13:41:50.955Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-27|Leopardstown|14:00",
+      "date": "2026-12-27",
+      "course": "Leopardstown",
+      "time": "14:00",
+      "horse": "IRISH PANTHER",
+      "price": "17/2",
+      "runners": 6,
+      "liveHorse": "MAJBOROUGH",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MAJBOROUGH",
+        "price": "6/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-27T13:51:29.575Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-27|Hereford|14:05",
+      "date": "2026-12-27",
+      "course": "Hereford",
+      "time": "14:05",
+      "horse": "DELTA BLUES BELLE",
+      "price": "7/4",
+      "runners": 7,
+      "liveHorse": "DELTA BLUES BELLE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "DELTA BLUES BELLE",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-27T13:51:29.596Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1294,
+    "recorded": 1296,
     "pick": {
-      "settled": 1284,
+      "settled": 1286,
       "won": 264,
-      "pl": -226.43,
-      "roi": -17.6
+      "pl": -228.43,
+      "roi": -17.8
     },
     "favourite": {
-      "settled": 1277,
+      "settled": 1278,
       "won": 435,
-      "pl": -63.11,
-      "roi": -4.9
+      "pl": -64.11,
+      "roi": -5
     },
     "agree": {
       "settled": 379,
@@ -35592,10 +35644,10 @@
       "roi": -2.9
     },
     "disagree": {
-      "settled": 905,
+      "settled": 907,
       "won": 116,
-      "pl": -215.6,
-      "roi": -23.8
+      "pl": -217.6,
+      "roi": -24
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
