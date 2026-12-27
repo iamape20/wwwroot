@@ -35655,10 +35655,18 @@
       "fav": {
         "horse": "DELTA BLUES BELLE",
         "price": "7/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-27T13:51:29.596Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-27|Limerick|14:12",
@@ -35754,27 +35762,46 @@
       },
       "recordedAt": "2026-12-27T14:21:48.571Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-27|Hereford|14:40",
+      "date": "2026-12-27",
+      "course": "Hereford",
+      "time": "14:40",
+      "horse": "QUINTA BRIGADA",
+      "price": "12/1",
+      "runners": 13,
+      "liveHorse": "SECRET DES LUNE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SECRET DES LUNE",
+        "price": "9/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-27T14:31:21.619Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1301,
+    "recorded": 1302,
     "pick": {
-      "settled": 1291,
+      "settled": 1292,
       "won": 264,
-      "pl": -233.43,
+      "pl": -234.43,
       "roi": -18.1
     },
     "favourite": {
-      "settled": 1282,
+      "settled": 1283,
       "won": 435,
-      "pl": -68.11,
-      "roi": -5.3
+      "pl": -69.11,
+      "roi": -5.4
     },
     "agree": {
-      "settled": 380,
+      "settled": 381,
       "won": 148,
-      "pl": -11.83,
-      "roi": -3.1
+      "pl": -12.83,
+      "roi": -3.4
     },
     "disagree": {
       "settled": 911,
