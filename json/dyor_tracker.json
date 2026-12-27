@@ -35464,10 +35464,16 @@
       "fav": {
         "horse": "ADEL",
         "price": "7/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "15/8"
       },
       "recordedAt": "2026-12-27T13:11:35.747Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "10/3",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-27|Hereford|13:30",
@@ -35525,14 +35531,52 @@
       },
       "recordedAt": "2026-12-27T13:31:41.723Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-27|Wetherby|13:50",
+      "date": "2026-12-27",
+      "course": "Wetherby",
+      "time": "13:50",
+      "horse": "BREAKING COVER",
+      "price": "15/2",
+      "runners": 6,
+      "liveHorse": "LARGY BELTER",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "LARGY BELTER",
+        "price": "11/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-27T13:41:50.908Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-27|Wolverhampton|13:55",
+      "date": "2026-12-27",
+      "course": "Wolverhampton",
+      "time": "13:55",
+      "horse": "RIDGER",
+      "price": "11/8",
+      "runners": 9,
+      "liveHorse": "RIDGER",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "RIDGER",
+        "price": "11/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-27T13:41:50.955Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1292,
+    "recorded": 1294,
     "pick": {
-      "settled": 1283,
+      "settled": 1284,
       "won": 264,
-      "pl": -225.43,
+      "pl": -226.43,
       "roi": -17.6
     },
     "favourite": {
@@ -35548,10 +35592,10 @@
       "roi": -2.9
     },
     "disagree": {
-      "settled": 904,
+      "settled": 905,
       "won": 116,
-      "pl": -214.6,
-      "roi": -23.7
+      "pl": -215.6,
+      "roi": -23.8
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
