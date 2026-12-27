@@ -35418,10 +35418,18 @@
       "fav": {
         "horse": "OLD HABITS",
         "price": "8/11",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/10",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-27T13:01:37.559Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-27|Leopardstown|13:25",
@@ -35479,20 +35487,58 @@
       },
       "recordedAt": "2026-12-27T13:21:28.907Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-27|Limerick|13:37",
+      "date": "2026-12-27",
+      "course": "Limerick",
+      "time": "13:37",
+      "horse": "CARRIED WITH LOVE",
+      "price": "6/1",
+      "runners": 6,
+      "liveHorse": "PLACE DE LA NATION",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "PLACE DE LA NATION",
+        "price": "11/10",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-27T13:31:41.696Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-27|Kempton|13:45",
+      "date": "2026-12-27",
+      "course": "Kempton",
+      "time": "13:45",
+      "horse": "TAPLEY",
+      "price": "14/1",
+      "runners": 8,
+      "liveHorse": "BALLYMACKIE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "BALLYMACKIE",
+        "price": "3/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-27T13:31:41.723Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1290,
+    "recorded": 1292,
     "pick": {
-      "settled": 1282,
+      "settled": 1283,
       "won": 264,
-      "pl": -224.43,
-      "roi": -17.5
+      "pl": -225.43,
+      "roi": -17.6
     },
     "favourite": {
-      "settled": 1276,
+      "settled": 1277,
       "won": 435,
-      "pl": -62.11,
+      "pl": -63.11,
       "roi": -4.9
     },
     "agree": {
@@ -35502,9 +35548,9 @@
       "roi": -2.9
     },
     "disagree": {
-      "settled": 903,
+      "settled": 904,
       "won": 116,
-      "pl": -213.6,
+      "pl": -214.6,
       "roi": -23.7
     }
   },
