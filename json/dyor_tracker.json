@@ -35210,10 +35210,16 @@
       "fav": {
         "horse": "DNIPRO",
         "price": "6/5",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "6/5"
       },
       "recordedAt": "2026-12-27T12:02:21.614Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "16/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-27|Hereford|12:20",
@@ -35229,10 +35235,18 @@
       "fav": {
         "horse": "CLONDAW PARK",
         "price": "4/5",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "1/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-27T12:11:44.668Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "1/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-27|Limerick|12:27",
@@ -35290,33 +35304,71 @@
       },
       "recordedAt": "2026-12-27T12:31:35.339Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-27|Leopardstown|12:50",
+      "date": "2026-12-27",
+      "course": "Leopardstown",
+      "time": "12:50",
+      "horse": "ARCADIAN EMPEROR",
+      "price": "5/1",
+      "runners": 5,
+      "liveHorse": "MACHO MAN",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MACHO MAN",
+        "price": "8/13",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-27T12:41:36.263Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-27|Hereford|12:55",
+      "date": "2026-12-27",
+      "course": "Hereford",
+      "time": "12:55",
+      "horse": "KINGCORMAC",
+      "price": "10/1",
+      "runners": 12,
+      "liveHorse": "KINGSTON GENT",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "KINGSTON GENT",
+        "price": "7/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-27T12:41:36.290Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1283,
+    "recorded": 1285,
     "pick": {
-      "settled": 1274,
+      "settled": 1276,
       "won": 264,
-      "pl": -216.43,
-      "roi": -17
+      "pl": -218.43,
+      "roi": -17.1
     },
     "favourite": {
-      "settled": 1272,
+      "settled": 1273,
       "won": 435,
-      "pl": -58.11,
+      "pl": -59.11,
       "roi": -4.6
     },
     "agree": {
-      "settled": 377,
+      "settled": 378,
       "won": 148,
-      "pl": -8.83,
-      "roi": -2.3
+      "pl": -9.83,
+      "roi": -2.6
     },
     "disagree": {
-      "settled": 897,
+      "settled": 898,
       "won": 116,
-      "pl": -207.6,
-      "roi": -23.1
+      "pl": -208.6,
+      "roi": -23.2
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
