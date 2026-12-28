@@ -37118,10 +37118,16 @@
       "fav": {
         "horse": "DIAMOND JIM",
         "price": "11/8",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "10/11"
       },
       "recordedAt": "2026-12-28T14:51:14.121Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-28|Leopardstown|15:10",
@@ -37137,10 +37143,18 @@
       "fav": {
         "horse": "JULIUS CAESAR",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-28T15:01:14.334Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "25/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-28|Leicester|15:15",
@@ -37156,10 +37170,16 @@
       "fav": {
         "horse": "SACCARY",
         "price": "11/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "3/1"
       },
       "recordedAt": "2026-12-28T15:01:14.581Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-28|Limerick|15:20",
@@ -37217,21 +37237,40 @@
       },
       "recordedAt": "2026-12-28T15:21:07.728Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-28|Leopardstown|15:43",
+      "date": "2026-12-28",
+      "course": "Leopardstown",
+      "time": "15:43",
+      "horse": "RUBYBALL",
+      "price": "4/5",
+      "runners": 4,
+      "liveHorse": "RUBYBALL",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "RUBYBALL",
+        "price": "4/5",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T15:30:50.950Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1355,
+    "recorded": 1356,
     "pick": {
-      "settled": 1340,
+      "settled": 1343,
       "won": 269,
-      "pl": -252.8,
-      "roi": -18.9
+      "pl": -255.8,
+      "roi": -19
     },
     "favourite": {
-      "settled": 1333,
+      "settled": 1334,
       "won": 451,
-      "pl": -77.55,
-      "roi": -5.8
+      "pl": -78.55,
+      "roi": -5.9
     },
     "agree": {
       "settled": 392,
@@ -37240,10 +37279,10 @@
       "roi": -4.4
     },
     "disagree": {
-      "settled": 948,
+      "settled": 951,
       "won": 118,
-      "pl": -235.4,
-      "roi": -24.8
+      "pl": -238.4,
+      "roi": -25.1
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
