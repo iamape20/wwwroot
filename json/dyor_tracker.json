@@ -36407,10 +36407,16 @@
       "fav": {
         "horse": "A REAL BANTER",
         "price": "2/5",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "2/5"
       },
       "recordedAt": "2026-12-28T12:02:21.968Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "2/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-28|Leicester|12:20",
@@ -36468,14 +36474,33 @@
       },
       "recordedAt": "2026-12-28T12:21:39.991Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-28|Catterick|12:42",
+      "date": "2026-12-28",
+      "course": "Catterick",
+      "time": "12:42",
+      "horse": "INEDIT D'AMOUR",
+      "price": "7/2",
+      "runners": 5,
+      "liveHorse": "KILLYCARN",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "KILLYCARN",
+        "price": "5/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T12:31:44.819Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1326,
+    "recorded": 1327,
     "pick": {
-      "settled": 1316,
+      "settled": 1317,
       "won": 269,
-      "pl": -228.8,
+      "pl": -229.8,
       "roi": -17.4
     },
     "favourite": {
@@ -36491,10 +36516,10 @@
       "roi": -3.2
     },
     "disagree": {
-      "settled": 929,
+      "settled": 930,
       "won": 118,
-      "pl": -216.4,
-      "roi": -23.3
+      "pl": -217.4,
+      "roi": -23.4
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
