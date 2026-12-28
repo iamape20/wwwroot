@@ -36977,10 +36977,18 @@
       "fav": {
         "horse": "HALFWAY HOUSE LAD",
         "price": "4/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-28T14:21:17.661Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "6/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-28|Limerick|14:45",
@@ -37038,21 +37046,59 @@
       },
       "recordedAt": "2026-12-28T14:41:05.880Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-28|Chepstow|15:00",
+      "date": "2026-12-28",
+      "course": "Chepstow",
+      "time": "15:00",
+      "horse": "HENRI THE SECOND",
+      "price": "13/2",
+      "runners": 14,
+      "liveHorse": "ISAAC DES OBEAUX",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "ISAAC DES OBEAUX",
+        "price": "5/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T14:51:14.091Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-28|Catterick|15:05",
+      "date": "2026-12-28",
+      "course": "Catterick",
+      "time": "15:05",
+      "horse": "BATHGATE",
+      "price": "13/2",
+      "runners": 10,
+      "liveHorse": "DIAMOND JIM",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "DIAMOND JIM",
+        "price": "11/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T14:51:14.121Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1348,
+    "recorded": 1350,
     "pick": {
-      "settled": 1335,
+      "settled": 1336,
       "won": 269,
-      "pl": -247.8,
+      "pl": -248.8,
       "roi": -18.6
     },
     "favourite": {
-      "settled": 1327,
+      "settled": 1328,
       "won": 451,
-      "pl": -71.55,
-      "roi": -5.4
+      "pl": -72.55,
+      "roi": -5.5
     },
     "agree": {
       "settled": 390,
@@ -37061,10 +37107,10 @@
       "roi": -4
     },
     "disagree": {
-      "settled": 945,
+      "settled": 946,
       "won": 118,
-      "pl": -232.4,
-      "roi": -24.6
+      "pl": -233.4,
+      "roi": -24.7
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
