@@ -36338,10 +36338,16 @@
       "fav": {
         "horse": "KAISER BALL",
         "price": "8/13",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "1/2"
       },
       "recordedAt": "2026-12-28T11:51:47.358Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "2/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-28|Limerick|12:00",
@@ -36357,10 +36363,16 @@
       "fav": {
         "horse": "CLEAN AS A WHISTLE",
         "price": "7/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "13/8"
       },
       "recordedAt": "2026-12-28T11:51:47.384Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "200/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-28|Leopardstown|12:15",
@@ -36418,15 +36430,53 @@
       },
       "recordedAt": "2026-12-28T12:11:36.802Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-28|Chepstow|12:35",
+      "date": "2026-12-28",
+      "course": "Chepstow",
+      "time": "12:35",
+      "horse": "KNIGHT TEMPLAR",
+      "price": "12/1",
+      "runners": 18,
+      "liveHorse": "QUAVISTE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "QUAVISTE",
+        "price": "13/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T12:21:39.972Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-28|Limerick|12:30",
+      "date": "2026-12-28",
+      "course": "Limerick",
+      "time": "12:30",
+      "horse": "BOG CROSS",
+      "price": "14/1",
+      "runners": 14,
+      "liveHorse": "EXCESSIVEBEHAVIOUR",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "EXCESSIVEBEHAVIOUR",
+        "price": "11/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T12:21:39.991Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1324,
+    "recorded": 1326,
     "pick": {
-      "settled": 1314,
+      "settled": 1316,
       "won": 269,
-      "pl": -226.8,
-      "roi": -17.3
+      "pl": -228.8,
+      "roi": -17.4
     },
     "favourite": {
       "settled": 1314,
@@ -36441,10 +36491,10 @@
       "roi": -3.2
     },
     "disagree": {
-      "settled": 927,
+      "settled": 929,
       "won": 118,
-      "pl": -214.4,
-      "roi": -23.1
+      "pl": -216.4,
+      "roi": -23.3
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
