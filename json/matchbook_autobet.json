@@ -5755,8 +5755,46 @@
       "pl": -1.9,
       "potAfter": 74.36,
       "settledAt": "2026-12-28T14:51:11.491Z"
+    },
+    {
+      "id": "2026-12-28|Leicester|15:15|TRIP|POLKAFACE",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-12-28",
+      "course": "Leicester",
+      "time": "15:15",
+      "horse": "POLKAFACE",
+      "decidedAt": "2026-12-28T15:01:12.272Z",
+      "minutesBeforeOff": 14,
+      "potBefore": 74.36,
+      "claude": {
+        "action": "skip",
+        "reason": "False match: the drop in trip was last time, and today she runs over the same course and distance."
+      },
+      "eventId": "35232780231101002",
+      "marketId": "35232780294900002",
+      "runnerId": "35232780295602002",
+      "price": 7.4,
+      "available": 37.88,
+      "lay": 7.8,
+      "depth": [
+        [
+          7.4,
+          37.88
+        ],
+        [
+          7.2,
+          82.64
+        ],
+        [
+          7,
+          135.39
+        ]
+      ],
+      "status": "skipped",
+      "reason": "Claude decided not to bet: False match: the drop in trip was last time, and today she runs over the same course and distance."
     }
   ],
-  "updatedAt": "2026-12-28T14:51:11.735Z",
+  "updatedAt": "2026-12-28T15:01:12.272Z",
   "bankPeak": 109.65222
 }
