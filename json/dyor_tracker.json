@@ -36519,10 +36519,18 @@
       "fav": {
         "horse": "KILLYCARN",
         "price": "5/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "13/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-28T12:31:44.819Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "3/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-28|Leopardstown|12:50",
@@ -36538,10 +36546,14 @@
       "fav": {
         "horse": "KING RASKO GREY",
         "price": "2/5",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "8/15"
       },
       "recordedAt": "2026-12-28T12:41:32.635Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "8/15"
     },
     {
       "id": "2026-12-28|Leicester|12:55",
@@ -36557,10 +36569,18 @@
       "fav": {
         "horse": "ADE BOY",
         "price": "1/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-28T12:41:32.660Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/8",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-28|Limerick|13:05",
@@ -36599,33 +36619,71 @@
       },
       "recordedAt": "2026-12-28T13:01:29.080Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-28|Leopardstown|13:25",
+      "date": "2026-12-28",
+      "course": "Leopardstown",
+      "time": "13:25",
+      "horse": "WODHOOH",
+      "price": "6/5",
+      "runners": 8,
+      "liveHorse": "WODHOOH",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "WODHOOH",
+        "price": "6/5",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T13:11:39.081Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-28|Catterick|13:17",
+      "date": "2026-12-28",
+      "course": "Catterick",
+      "time": "13:17",
+      "horse": "L'AMANDINE",
+      "price": "1/6",
+      "runners": 6,
+      "liveHorse": "L'AMANDINE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "L'AMANDINE",
+        "price": "1/6",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T13:11:39.101Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1331,
+    "recorded": 1333,
     "pick": {
-      "settled": 1321,
+      "settled": 1323,
       "won": 269,
-      "pl": -233.8,
-      "roi": -17.7
+      "pl": -235.8,
+      "roi": -17.8
     },
     "favourite": {
-      "settled": 1317,
+      "settled": 1319,
       "won": 451,
-      "pl": -61.55,
-      "roi": -4.7
+      "pl": -63.55,
+      "roi": -4.8
     },
     "agree": {
-      "settled": 387,
+      "settled": 388,
       "won": 151,
-      "pl": -12.41,
-      "roi": -3.2
+      "pl": -13.41,
+      "roi": -3.5
     },
     "disagree": {
-      "settled": 934,
+      "settled": 935,
       "won": 118,
-      "pl": -221.4,
-      "roi": -23.7
+      "pl": -222.4,
+      "roi": -23.8
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
