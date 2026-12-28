@@ -129,6 +129,21 @@ async function fetchRaceData(meetingId, date, courseName, raceIndex) {
 
 }
 
+// The newest live price is always kept (2026-12-28): when bookmakers stop
+// quoting a race, 20 forecast rows pushed it out and the card went back to the
+// first price of that hour (Leopardstown 15:43 SANTA WAVE 2/1 -> 9/4).
+function trimSnapshots(snapshots) {
+    const newestLive = [...snapshots].reverse().find(s => s.source === "bookmakers");
+    const seen = new Set();
+    const older = snapshots.slice(0, -20).filter(s => {
+        const bucket = `${s.source}|${Math.floor(s.time / 3600000)}`;
+        const first = !seen.has(bucket);
+        seen.add(bucket);
+        return first || s === newestLive;
+    });
+    return [...older, ...snapshots.slice(-20)];
+}
+
 module.exports = async (req, res) => {
 
     try {
@@ -164,14 +179,7 @@ module.exports = async (req, res) => {
         // every 10 minutes only reached back 3 hours, so "the price at 09:00"
         // and "the first live price today" were gone for most races
         // (2026-11-04: 46 of 47 races).
-        const seen = new Set();
-        const older = snapshots.slice(0, -20).filter(s => {
-            const bucket = `${s.source}|${Math.floor(s.time / 3600000)}`;
-            if (seen.has(bucket)) return false;
-            seen.add(bucket);
-            return true;
-        });
-        const trimmed = [...older, ...snapshots.slice(-20)];
+        const trimmed = trimSnapshots(snapshots);
 
         await redis.set(key, { lastChecked: now, snapshots: trimmed, nonRunners: currentData.nonRunners }, { ex: 172800 });
 
@@ -184,6 +192,7 @@ module.exports = async (req, res) => {
 };
 
 module.exports.fetchRaceData = fetchRaceData;
+module.exports.trimSnapshots = trimSnapshots;
 
 module.exports.config = {
     maxDuration: 15
