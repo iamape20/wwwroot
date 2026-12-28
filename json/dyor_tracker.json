@@ -36879,10 +36879,18 @@
       "fav": {
         "horse": "MAGNIFICO CONTI",
         "price": "8/11",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/5",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-28T14:01:58.235Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "22/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-28|Southwell|14:15",
@@ -36898,10 +36906,16 @@
       "fav": {
         "horse": "KYLIAN",
         "price": "1/1",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "10/11"
       },
       "recordedAt": "2026-12-28T14:01:58.285Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-28|Chepstow|14:20",
@@ -36959,21 +36973,59 @@
       },
       "recordedAt": "2026-12-28T14:21:17.661Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-28|Limerick|14:45",
+      "date": "2026-12-28",
+      "course": "Limerick",
+      "time": "14:45",
+      "horse": "FENWAY PARK",
+      "price": "9/4",
+      "runners": 15,
+      "liveHorse": "FENWAY PARK",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "FENWAY PARK",
+        "price": "9/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T14:31:24.955Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-28|Leicester|14:40",
+      "date": "2026-12-28",
+      "course": "Leicester",
+      "time": "14:40",
+      "horse": "IN THE PURPLE",
+      "price": "5/2",
+      "runners": 12,
+      "liveHorse": "IN THE PURPLE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "IN THE PURPLE",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T14:31:24.982Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1345,
+    "recorded": 1347,
     "pick": {
-      "settled": 1332,
+      "settled": 1334,
       "won": 269,
-      "pl": -244.8,
-      "roi": -18.4
+      "pl": -246.8,
+      "roi": -18.5
     },
     "favourite": {
-      "settled": 1325,
+      "settled": 1326,
       "won": 451,
-      "pl": -69.55,
-      "roi": -5.2
+      "pl": -70.55,
+      "roi": -5.3
     },
     "agree": {
       "settled": 390,
@@ -36982,10 +37034,10 @@
       "roi": -4
     },
     "disagree": {
-      "settled": 942,
+      "settled": 944,
       "won": 118,
-      "pl": -229.4,
-      "roi": -24.4
+      "pl": -231.4,
+      "roi": -24.5
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
