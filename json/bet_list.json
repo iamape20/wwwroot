@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T13:51:24.999Z",
+  "generatedAt": "2026-12-28T14:01:48.916Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-28",
       "course": "Chepstow",
       "off": "13:45",
-      "horse": "KOALA ROSE"
-    }
-  ],
-  "recent": [
+      "horse": "KOALA ROSE",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-12-28",
       "course": "Leopardstown",
@@ -174,21 +179,10 @@
       "bsp": 2.04476011,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-26",
-      "course": "Limerick",
-      "off": "14:43",
-      "horse": "GREY JUDE",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 2.88,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-28T13:51:24.886Z",
+    "updatedAt": "2026-12-28T14:01:48.710Z",
     "claude": {
       "races": 38,
       "won": 7,

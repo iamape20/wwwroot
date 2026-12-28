@@ -36719,10 +36719,18 @@
       "fav": {
         "horse": "KOALA ROSE",
         "price": "5/6",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "4/5",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-28T13:31:35.327Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "20/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-28|Limerick|13:40",
@@ -36738,10 +36746,18 @@
       "fav": {
         "horse": "PURE STEEL",
         "price": "5/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-28T13:31:35.580Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "6/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-28|Southwell|13:38",
@@ -36824,21 +36840,59 @@
       },
       "recordedAt": "2026-12-28T13:51:29.529Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-28|Limerick|14:10",
+      "date": "2026-12-28",
+      "course": "Limerick",
+      "time": "14:10",
+      "horse": "LOOK TO THE WEST",
+      "price": "25/1",
+      "runners": 4,
+      "liveHorse": "MAGNIFICO CONTI",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MAGNIFICO CONTI",
+        "price": "8/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T14:01:58.235Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-28|Southwell|14:15",
+      "date": "2026-12-28",
+      "course": "Southwell",
+      "time": "14:15",
+      "horse": "TOOLATETONEGOTIATE",
+      "price": "9/2",
+      "runners": 7,
+      "liveHorse": "KYLIAN",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "KYLIAN",
+        "price": "1/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T14:01:58.285Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1340,
+    "recorded": 1342,
     "pick": {
-      "settled": 1327,
+      "settled": 1329,
       "won": 269,
-      "pl": -239.8,
-      "roi": -18.1
+      "pl": -241.8,
+      "roi": -18.2
     },
     "favourite": {
-      "settled": 1320,
+      "settled": 1322,
       "won": 451,
-      "pl": -64.55,
-      "roi": -4.9
+      "pl": -66.55,
+      "roi": -5
     },
     "agree": {
       "settled": 389,
@@ -36847,10 +36901,10 @@
       "roi": -3.7
     },
     "disagree": {
-      "settled": 938,
+      "settled": 940,
       "won": 118,
-      "pl": -225.4,
-      "roi": -24
+      "pl": -227.4,
+      "roi": -24.2
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",

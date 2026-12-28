@@ -2,7 +2,7 @@
   "mode": "DRY RUN",
   "startedAt": "2026-10-29T08:35:35.463Z",
   "startPot": 100,
-  "pot": 78.17,
+  "pot": 76.26,
   "bets": [
     {
       "id": "2026-10-30|Uttoxeter|13:07",
@@ -5673,7 +5673,11 @@
       ],
       "status": "placed",
       "stake": 1.91,
-      "matched": 1.91
+      "matched": 1.91,
+      "result": "lost",
+      "pl": -1.91,
+      "potAfter": 76.26,
+      "settledAt": "2026-12-28T14:01:53.403Z"
     },
     {
       "id": "2026-12-28|Catterick|13:52|TRIP|MSCINDYKATE",
@@ -5714,6 +5718,6 @@
       "reason": "Claude decided not to bet: The comment says the drop in trip may not prove ideal, and her one good run was over the longer trip last time."
     }
   ],
-  "updatedAt": "2026-12-28T13:51:27.244Z",
+  "updatedAt": "2026-12-28T14:01:54.515Z",
   "bankPeak": 109.65222
 }
