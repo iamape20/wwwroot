@@ -2,7 +2,7 @@
   "mode": "DRY RUN",
   "startedAt": "2026-10-29T08:35:35.463Z",
   "startPot": 100,
-  "pot": 76.67,
+  "pot": 78.17,
   "bets": [
     {
       "id": "2026-10-30|Uttoxeter|13:07",
@@ -5634,7 +5634,11 @@
       ],
       "status": "placed",
       "stake": 7.66,
-      "matched": 7.66
+      "matched": 7.66,
+      "result": "won",
+      "pl": 1.5,
+      "potAfter": 78.17,
+      "settledAt": "2026-12-28T13:41:13.786Z"
     },
     {
       "id": "2026-12-28|Limerick|13:40|TRIP|KARLDESTOURELLES",
@@ -5670,8 +5674,46 @@
       "status": "placed",
       "stake": 1.91,
       "matched": 1.91
+    },
+    {
+      "id": "2026-12-28|Catterick|13:52|TRIP|MSCINDYKATE",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-12-28",
+      "course": "Catterick",
+      "time": "13:52",
+      "horse": "MS CINDY KATE",
+      "decidedAt": "2026-12-28T13:41:14.591Z",
+      "minutesBeforeOff": 11,
+      "potBefore": 78.17,
+      "claude": {
+        "action": "skip",
+        "reason": "The comment says the drop in trip may not prove ideal, and her one good run was over the longer trip last time."
+      },
+      "eventId": "35232782334000023",
+      "marketId": "35232782381404002",
+      "runnerId": "35232782382605002",
+      "price": 8.4,
+      "available": 64.27,
+      "lay": 8.6,
+      "depth": [
+        [
+          8.4,
+          64.27
+        ],
+        [
+          8.2,
+          60.4
+        ],
+        [
+          8,
+          155.34
+        ]
+      ],
+      "status": "skipped",
+      "reason": "Claude decided not to bet: The comment says the drop in trip may not prove ideal, and her one good run was over the longer trip last time."
     }
   ],
-  "updatedAt": "2026-12-28T13:31:33.414Z",
+  "updatedAt": "2026-12-28T13:41:14.592Z",
   "bankPeak": 109.65222
 }

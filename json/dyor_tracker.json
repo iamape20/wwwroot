@@ -36665,10 +36665,14 @@
       "fav": {
         "horse": "L'AMANDINE",
         "price": "1/6",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "2/13"
       },
       "recordedAt": "2026-12-28T13:11:39.101Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "2/13"
     },
     {
       "id": "2026-12-28|Leicester|13:30",
@@ -36745,10 +36749,29 @@
       },
       "recordedAt": "2026-12-28T13:31:35.595Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-28|Catterick|13:52",
+      "date": "2026-12-28",
+      "course": "Catterick",
+      "time": "13:52",
+      "horse": "HELIOS ALLEN",
+      "price": "6/1",
+      "runners": 5,
+      "liveHorse": "YOURCARDISMARKED",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "YOURCARDISMARKED",
+        "price": "10/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T13:41:16.558Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1337,
+    "recorded": 1338,
     "pick": {
       "settled": 1325,
       "won": 269,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T13:31:29.766Z",
+  "generatedAt": "2026-12-28T13:41:11.475Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -15,17 +15,23 @@
   "today": [],
   "awaitingResult": [
     {
-      "course": "Catterick",
-      "off": "13:17",
-      "horse": "L'AMANDINE"
-    },
-    {
       "course": "Leopardstown",
       "off": "13:25",
       "horse": "WODHOOH"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-28",
+      "course": "Catterick",
+      "off": "13:17",
+      "horse": "L'AMANDINE",
+      "phase": "STOPPED",
+      "result": "won",
+      "bsp": null,
+      "pl": null,
+      "settledAt": null
+    },
     {
       "date": "2026-12-28",
       "course": "Catterick",
@@ -179,21 +185,10 @@
       "bsp": 2.61228084,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-26",
-      "course": "Wetherby",
-      "off": "11:52",
-      "horse": "ANOTHER CLASSIC",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 1.870096,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-28T13:31:29.615Z",
+    "updatedAt": "2026-12-28T13:41:11.315Z",
     "claude": {
       "races": 38,
       "won": 7,
