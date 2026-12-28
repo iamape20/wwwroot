@@ -36621,10 +36621,16 @@
       "fav": {
         "horse": "ALBIE LITTLEWOOD",
         "price": "3/1",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "3/1"
       },
       "recordedAt": "2026-12-28T13:01:29.080Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "16/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-28|Leopardstown|13:25",
@@ -36682,14 +36688,71 @@
       },
       "recordedAt": "2026-12-28T13:21:27.338Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-28|Chepstow|13:45",
+      "date": "2026-12-28",
+      "course": "Chepstow",
+      "time": "13:45",
+      "horse": "ROYAL SAPPHIRE",
+      "price": "22/1",
+      "runners": 7,
+      "liveHorse": "KOALA ROSE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "KOALA ROSE",
+        "price": "5/6",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T13:31:35.327Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-28|Limerick|13:40",
+      "date": "2026-12-28",
+      "course": "Limerick",
+      "time": "13:40",
+      "horse": "ITS BILBO",
+      "price": "13/2",
+      "runners": 15,
+      "liveHorse": "PURE STEEL",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "PURE STEEL",
+        "price": "5/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T13:31:35.580Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-28|Southwell|13:38",
+      "date": "2026-12-28",
+      "course": "Southwell",
+      "time": "13:38",
+      "horse": "JACK ANDREA",
+      "price": "33/1",
+      "runners": 13,
+      "liveHorse": "CONCERT PARTY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "CONCERT PARTY",
+        "price": "11/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T13:31:35.595Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1334,
+    "recorded": 1337,
     "pick": {
-      "settled": 1324,
+      "settled": 1325,
       "won": 269,
-      "pl": -236.8,
+      "pl": -237.8,
       "roi": -17.9
     },
     "favourite": {
@@ -36705,9 +36768,9 @@
       "roi": -3.5
     },
     "disagree": {
-      "settled": 936,
+      "settled": 937,
       "won": 118,
-      "pl": -223.4,
+      "pl": -224.4,
       "roi": -23.9
     }
   },
