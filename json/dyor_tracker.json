@@ -37351,25 +37351,52 @@
       "fav": {
         "horse": "CODIAK",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "2/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-28T16:50:59.087Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "16/1",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2026-12-28|Southwell|17:30",
+      "date": "2026-12-28",
+      "course": "Southwell",
+      "time": "17:30",
+      "horse": "DASHING DONKEY",
+      "price": "11/8",
+      "runners": 11,
+      "liveHorse": "DASHING DONKEY",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "DASHING DONKEY",
+        "price": "11/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T17:20:59.694Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1359,
+    "recorded": 1360,
     "pick": {
-      "settled": 1349,
+      "settled": 1350,
       "won": 269,
-      "pl": -261.8,
-      "roi": -19.4
+      "pl": -262.8,
+      "roi": -19.5
     },
     "favourite": {
-      "settled": 1337,
+      "settled": 1338,
       "won": 451,
-      "pl": -81.55,
-      "roi": -6.1
+      "pl": -82.55,
+      "roi": -6.2
     },
     "agree": {
       "settled": 394,
@@ -37378,10 +37405,10 @@
       "roi": -4.9
     },
     "disagree": {
-      "settled": 955,
+      "settled": 956,
       "won": 118,
-      "pl": -242.4,
-      "roi": -25.4
+      "pl": -243.4,
+      "roi": -25.5
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
