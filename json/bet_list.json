@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:51:41.556Z",
+  "generatedAt": "2026-12-28T12:02:11.708Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-28",
       "course": "Leicester",
       "off": "11:45",
-      "horse": "LOUXOR DE GRUGY"
-    }
-  ],
-  "recent": [
+      "horse": "LOUXOR DE GRUGY",
+      "phase": "STOPPED",
+      "result": "won",
+      "bsp": null,
+      "pl": null,
+      "settledAt": null
+    },
     {
       "date": "2026-12-27",
       "course": "Leopardstown",
@@ -174,21 +179,10 @@
       "bsp": 1.90750175,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-22",
-      "course": "Sedgefield",
-      "off": "15:15",
-      "horse": "SARAH'S SISTER",
-      "phase": "STOPPED",
-      "result": "lost",
-      "bsp": null,
-      "pl": 0,
-      "settledAt": "lost"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-28T11:51:41.411Z",
+    "updatedAt": "2026-12-28T12:02:11.502Z",
     "claude": {
       "races": 38,
       "won": 7,

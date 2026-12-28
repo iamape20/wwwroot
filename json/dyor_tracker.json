@@ -36288,10 +36288,16 @@
       "fav": {
         "horse": "OUR TRIGGER",
         "price": "6/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-28T11:32:28.587Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "11/4"
     },
     {
       "id": "2026-12-28|Leicester|11:45",
@@ -36307,10 +36313,16 @@
       "fav": {
         "horse": "LOUXOR DE GRUGY",
         "price": "8/11",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/6"
       },
       "recordedAt": "2026-12-28T11:32:28.615Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-28|Chepstow|12:05",
@@ -36349,21 +36361,59 @@
       },
       "recordedAt": "2026-12-28T11:51:47.384Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-28|Leopardstown|12:15",
+      "date": "2026-12-28",
+      "course": "Leopardstown",
+      "time": "12:15",
+      "horse": "GUNNERY SERGEANT",
+      "price": "25/1",
+      "runners": 18,
+      "liveHorse": "CITY OF CORK",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "CITY OF CORK",
+        "price": "11/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T12:02:21.935Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-28|Catterick|12:10",
+      "date": "2026-12-28",
+      "course": "Catterick",
+      "time": "12:10",
+      "horse": "GET ON SON",
+      "price": "7/4",
+      "runners": 7,
+      "liveHorse": "A REAL BANTER",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "A REAL BANTER",
+        "price": "2/5",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T12:02:21.968Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1321,
+    "recorded": 1323,
     "pick": {
-      "settled": 1313,
+      "settled": 1314,
       "won": 269,
-      "pl": -225.8,
-      "roi": -17.2
+      "pl": -226.8,
+      "roi": -17.3
     },
     "favourite": {
-      "settled": 1313,
+      "settled": 1314,
       "won": 451,
-      "pl": -57.55,
-      "roi": -4.4
+      "pl": -58.55,
+      "roi": -4.5
     },
     "agree": {
       "settled": 387,
@@ -36372,10 +36422,10 @@
       "roi": -3.2
     },
     "disagree": {
-      "settled": 926,
+      "settled": 927,
       "won": 118,
-      "pl": -213.4,
-      "roi": -23
+      "pl": -214.4,
+      "roi": -23.1
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
