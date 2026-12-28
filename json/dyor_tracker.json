@@ -37012,10 +37012,18 @@
       "fav": {
         "horse": "FENWAY PARK",
         "price": "9/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "10/3",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-28T14:31:24.955Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "10/3",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-28|Leicester|14:40",
@@ -37144,27 +37152,65 @@
       },
       "recordedAt": "2026-12-28T15:01:14.581Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-28|Limerick|15:20",
+      "date": "2026-12-28",
+      "course": "Limerick",
+      "time": "15:20",
+      "horse": "DEPALMA",
+      "price": "40/1",
+      "runners": 17,
+      "liveHorse": "JONZAC",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "JONZAC",
+        "price": "8/13",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T15:11:02.676Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-28|Southwell|15:25",
+      "date": "2026-12-28",
+      "course": "Southwell",
+      "time": "15:25",
+      "horse": "ZERIYA",
+      "price": "10/3",
+      "runners": 9,
+      "liveHorse": "PEARL",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "PEARL",
+        "price": "4/9",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T15:11:02.695Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1352,
+    "recorded": 1354,
     "pick": {
-      "settled": 1338,
+      "settled": 1339,
       "won": 269,
-      "pl": -250.8,
-      "roi": -18.7
+      "pl": -251.8,
+      "roi": -18.8
     },
     "favourite": {
-      "settled": 1331,
+      "settled": 1332,
       "won": 451,
-      "pl": -75.55,
+      "pl": -76.55,
       "roi": -5.7
     },
     "agree": {
-      "settled": 391,
+      "settled": 392,
       "won": 151,
-      "pl": -16.41,
-      "roi": -4.2
+      "pl": -17.41,
+      "roi": -4.4
     },
     "disagree": {
       "settled": 947,
