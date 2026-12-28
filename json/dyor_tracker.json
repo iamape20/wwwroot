@@ -36646,10 +36646,18 @@
       "fav": {
         "horse": "WODHOOH",
         "price": "6/5",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-28T13:11:39.081Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/8",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-28|Catterick|13:17",
@@ -36688,10 +36696,14 @@
       "fav": {
         "horse": "FAIVOIR",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "2/1"
       },
       "recordedAt": "2026-12-28T13:21:27.338Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "2/1"
     },
     {
       "id": "2026-12-28|Chepstow|13:45",
@@ -36745,10 +36757,16 @@
       "fav": {
         "horse": "CONCERT PARTY",
         "price": "11/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "3/1"
       },
       "recordedAt": "2026-12-28T13:31:35.595Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "40/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-28|Catterick|13:52",
@@ -36768,33 +36786,71 @@
       },
       "recordedAt": "2026-12-28T13:41:16.558Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-28|Leopardstown|14:00",
+      "date": "2026-12-28",
+      "course": "Leopardstown",
+      "time": "14:00",
+      "horse": "AGAMEOFTWOHALVES",
+      "price": "5/1",
+      "runners": 23,
+      "liveHorse": "MIDNIGHT JET",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MIDNIGHT JET",
+        "price": "7/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T13:51:29.492Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-28|Leicester|14:05",
+      "date": "2026-12-28",
+      "course": "Leicester",
+      "time": "14:05",
+      "horse": "MR MCWHINNY",
+      "price": "9/4",
+      "runners": 5,
+      "liveHorse": "MR MCWHINNY",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "MR MCWHINNY",
+        "price": "9/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-28T13:51:29.529Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1338,
+    "recorded": 1340,
     "pick": {
-      "settled": 1325,
+      "settled": 1327,
       "won": 269,
-      "pl": -237.8,
-      "roi": -17.9
+      "pl": -239.8,
+      "roi": -18.1
     },
     "favourite": {
-      "settled": 1319,
+      "settled": 1320,
       "won": 451,
-      "pl": -63.55,
-      "roi": -4.8
+      "pl": -64.55,
+      "roi": -4.9
     },
     "agree": {
-      "settled": 388,
+      "settled": 389,
       "won": 151,
-      "pl": -13.41,
-      "roi": -3.5
+      "pl": -14.41,
+      "roi": -3.7
     },
     "disagree": {
-      "settled": 937,
+      "settled": 938,
       "won": 118,
-      "pl": -224.4,
-      "roi": -23.9
+      "pl": -225.4,
+      "roi": -24
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
