@@ -37839,10 +37839,18 @@
       "fav": {
         "horse": "KING KUBALA",
         "price": "8/11",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "8/11",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-29T13:01:24.928Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "8/11",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-29|Newbury|13:15",
@@ -37858,10 +37866,18 @@
       "fav": {
         "horse": "LOOPING D'ARC",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-29T13:01:24.971Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "3/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-29|Limerick|13:25",
@@ -37900,32 +37916,70 @@
       },
       "recordedAt": "2026-12-29T13:21:31.373Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-29|Leopardstown|13:37",
+      "date": "2026-12-29",
+      "course": "Leopardstown",
+      "time": "13:37",
+      "horse": "DAYDREAM NATION",
+      "price": "6/1",
+      "runners": 22,
+      "liveHorse": "FOUNTAIN HOUSE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "FOUNTAIN HOUSE",
+        "price": "4/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-29T13:31:38.825Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-29|Kelso|13:45",
+      "date": "2026-12-29",
+      "course": "Kelso",
+      "time": "13:45",
+      "horse": "JEM'S LILLY",
+      "price": "2/1",
+      "runners": 7,
+      "liveHorse": "GINTIME",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "GINTIME",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-29T13:31:38.852Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1378,
+    "recorded": 1380,
     "pick": {
-      "settled": 1367,
+      "settled": 1369,
       "won": 275,
-      "pl": -254.39,
-      "roi": -18.6
+      "pl": -256.39,
+      "roi": -18.7
     },
     "favourite": {
-      "settled": 1367,
+      "settled": 1369,
       "won": 469,
-      "pl": -67.67,
-      "roi": -4.9
+      "pl": -69.67,
+      "roi": -5.1
     },
     "agree": {
-      "settled": 403,
+      "settled": 404,
       "won": 155,
-      "pl": -19.56,
-      "roi": -4.9
+      "pl": -20.56,
+      "roi": -5.1
     },
     "disagree": {
-      "settled": 964,
+      "settled": 965,
       "won": 120,
-      "pl": -234.83,
+      "pl": -235.83,
       "roi": -24.4
     }
   },
