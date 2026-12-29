@@ -38199,10 +38199,14 @@
       "fav": {
         "horse": "LOSSIEMOUTH",
         "price": "1/5",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "1/5"
       },
       "recordedAt": "2026-12-29T14:31:06.319Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "1/5"
     },
     {
       "id": "2026-12-29|Kelso|14:48",
@@ -38260,10 +38264,48 @@
       },
       "recordedAt": "2026-12-29T14:51:01.122Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-29|Leopardstown|15:14",
+      "date": "2026-12-29",
+      "course": "Leopardstown",
+      "time": "15:14",
+      "horse": "LE MOULIN ROUGE",
+      "price": "6/1",
+      "runners": 16,
+      "liveHorse": "LE MOULIN ROUGE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "LE MOULIN ROUGE",
+        "price": "6/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-29T15:01:10.876Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-29|Doncaster|15:10",
+      "date": "2026-12-29",
+      "course": "Doncaster",
+      "time": "15:10",
+      "horse": "DOCPICKEDME",
+      "price": "9/4",
+      "runners": 5,
+      "liveHorse": "DOCPICKEDME",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "DOCPICKEDME",
+        "price": "9/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-29T15:01:10.902Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1392,
+    "recorded": 1394,
     "pick": {
       "settled": 1378,
       "won": 275,
