@@ -38074,10 +38074,18 @@
       "fav": {
         "horse": "AIR OF ENTITLEMENT",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "3/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-29T14:02:19.370Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "18/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-29|Kelso|14:15",
@@ -38154,20 +38162,39 @@
       },
       "recordedAt": "2026-12-29T14:21:25.547Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-29|Leopardstown|14:40",
+      "date": "2026-12-29",
+      "course": "Leopardstown",
+      "time": "14:40",
+      "horse": "LOSSIEMOUTH",
+      "price": "1/5",
+      "runners": 7,
+      "liveHorse": "LOSSIEMOUTH",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "LOSSIEMOUTH",
+        "price": "1/5",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-29T14:31:06.319Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1388,
+    "recorded": 1389,
     "pick": {
-      "settled": 1375,
+      "settled": 1376,
       "won": 275,
-      "pl": -262.39,
+      "pl": -263.39,
       "roi": -19.1
     },
     "favourite": {
-      "settled": 1373,
+      "settled": 1374,
       "won": 469,
-      "pl": -73.67,
+      "pl": -74.67,
       "roi": -5.4
     },
     "agree": {
@@ -38177,10 +38204,10 @@
       "roi": -5.1
     },
     "disagree": {
-      "settled": 971,
+      "settled": 972,
       "won": 120,
-      "pl": -241.83,
-      "roi": -24.9
+      "pl": -242.83,
+      "roi": -25
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
