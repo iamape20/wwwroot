@@ -363,7 +363,10 @@ let lastPlaceNap = null;
 function showPlaceNap(p, res) {
     lastPlaceNap = p ? { p, res } : null;
     const napEl = document.getElementById("napCallout");
-    if (!napEl || !p || napEl.querySelector(".place-nap")) return;
+    if (!napEl || !p) return;
+    // Replace, not keep, the one already there: on a day with no win NAP the box is not rewritten each refresh, so an
+    // open page never showed the Place NAP's result (29 Dec).
+    napEl.querySelector(".place-nap")?.remove();
     // No win NAP today: drop the "No NAP today" line rather than contradict the Place NAP above it.
     if (napEl.dataset.napState === "empty" && napEl.querySelector(".daily-double-empty-text")) napEl.innerHTML = "";
     const lab = napEl.querySelector(".nap-label");
@@ -400,6 +403,9 @@ async function renderNapCallout(nap) {
         // Only rewrite when the text changes, so the Angle NAP shown below is not
         // flashed away on every refresh.
         if (!napEl.querySelector(".nap-name") || napEl.dataset.angle !== "1") napEl.innerHTML = emptyHtml;
+        // noRacingToday() above waits on a fetch: the Place NAP may have been drawn meanwhile and just been wiped by the
+        // "No NAP" text. Put it back (29 Dec).
+        if (lastPlaceNap) showPlaceNap(lastPlaceNap.p, lastPlaceNap.res);
         napEl.onclick = null;
         napEl.style.cursor = "default";
         renderAngleNapFallback(napEl).then(() => { if (napEl.querySelector(".nap-name")) napEl.dataset.angle = "1"; });
