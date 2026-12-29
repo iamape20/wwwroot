@@ -1100,8 +1100,9 @@ function highlightSelectedHorses(
         const escapedName =
             escapeHtml(name);
 
+        // Match the escaped name: the text is escaped already, so L'AMANDINE (&#039;) was never highlighted (29 Dec).
         const escapedPattern =
-            name.replace(
+            escapedName.replace(
                 /[.*+?^${}()|[\]\\]/g,
                 "\\$&"
             );
