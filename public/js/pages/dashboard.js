@@ -3238,7 +3238,7 @@ async function loadGlance() {
             const t = toLocalTimeString(x.time);
             const hash = raceHash(x.course, t);
             const favCell = x.agree ? "<span class='glance-yes' title='Our pick is the market favourite'>Same</span>" : x.fav ? escapeHtml(x.fav) + " <span class='glance-odds'>" + escapeHtml(x.favOdds) + "</span>" + (x.jointFav ? " <i>(joint)</i>" : "") : "-";
-            const res = resultFor(x.course, t);
+            const res = resultFor(x.course, x.time);   // both UTC (29 Dec: t is UK time - an hour out all summer)
             let resCell = off ? "<span class='glance-res-lost'>Awaiting result</span>" : "-";
             if (res) {
                 const pos = Number(res.ourPickPosition) || 0;
