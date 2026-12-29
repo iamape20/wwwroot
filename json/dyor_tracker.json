@@ -38268,10 +38268,18 @@
       "fav": {
         "horse": "DIAMOND STREET",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-29T14:51:01.122Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-29|Leopardstown|15:14",
@@ -38329,20 +38337,58 @@
       },
       "recordedAt": "2026-12-29T15:10:59.551Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-29|Limerick|15:33",
+      "date": "2026-12-29",
+      "course": "Limerick",
+      "time": "15:33",
+      "horse": "NOTHINGTODOWITHYOU",
+      "price": "6/1",
+      "runners": 16,
+      "liveHorse": "CROSS OF MOANRUE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "CROSS OF MOANRUE",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-29T15:21:09.888Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-29|Newbury|15:30",
+      "date": "2026-12-29",
+      "course": "Newbury",
+      "time": "15:30",
+      "horse": "SAPPINGIRL",
+      "price": "7/4",
+      "runners": 14,
+      "liveHorse": "SAPPINGIRL",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "SAPPINGIRL",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-29T15:21:09.924Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1395,
+    "recorded": 1397,
     "pick": {
-      "settled": 1379,
+      "settled": 1380,
       "won": 275,
-      "pl": -266.39,
-      "roi": -19.3
+      "pl": -267.39,
+      "roi": -19.4
     },
     "favourite": {
-      "settled": 1376,
+      "settled": 1377,
       "won": 469,
-      "pl": -76.67,
+      "pl": -77.67,
       "roi": -5.6
     },
     "agree": {
@@ -38352,10 +38398,10 @@
       "roi": -5.1
     },
     "disagree": {
-      "settled": 975,
+      "settled": 976,
       "won": 120,
-      "pl": -245.83,
-      "roi": -25.2
+      "pl": -246.83,
+      "roi": -25.3
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
