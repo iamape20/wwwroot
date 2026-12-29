@@ -37947,10 +37947,18 @@
       "fav": {
         "horse": "FOUNTAIN HOUSE",
         "price": "4/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-29T13:31:38.825Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "15/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-29|Kelso|13:45",
@@ -37966,10 +37974,16 @@
       "fav": {
         "horse": "GINTIME",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "15/8"
       },
       "recordedAt": "2026-12-29T13:31:38.852Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "15/8",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-29|Newbury|13:50",
@@ -38027,21 +38041,59 @@
       },
       "recordedAt": "2026-12-29T13:51:27.333Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-29|Leopardstown|14:10",
+      "date": "2026-12-29",
+      "course": "Leopardstown",
+      "time": "14:10",
+      "horse": "TOUNTINNA",
+      "price": "25/1",
+      "runners": 9,
+      "liveHorse": "AIR OF ENTITLEMENT",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "AIR OF ENTITLEMENT",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-29T14:02:19.370Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-29|Kelso|14:15",
+      "date": "2026-12-29",
+      "course": "Kelso",
+      "time": "14:15",
+      "horse": "ROCHEVAL",
+      "price": "7/2",
+      "runners": 5,
+      "liveHorse": "FOLLOW YOUR LUCK",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "FOLLOW YOUR LUCK",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-29T14:02:20.184Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1383,
+    "recorded": 1385,
     "pick": {
-      "settled": 1371,
+      "settled": 1373,
       "won": 275,
-      "pl": -258.39,
-      "roi": -18.8
+      "pl": -260.39,
+      "roi": -19
     },
     "favourite": {
-      "settled": 1371,
+      "settled": 1372,
       "won": 469,
-      "pl": -71.67,
-      "roi": -5.2
+      "pl": -72.67,
+      "roi": -5.3
     },
     "agree": {
       "settled": 404,
@@ -38050,10 +38102,10 @@
       "roi": -5.1
     },
     "disagree": {
-      "settled": 967,
+      "settled": 969,
       "won": 120,
-      "pl": -237.83,
-      "roi": -24.6
+      "pl": -239.83,
+      "roi": -24.8
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
