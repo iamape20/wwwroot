@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:41:35.355Z",
+  "generatedAt": "2026-12-29T12:51:36.638Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-29",
       "course": "Leopardstown",
       "off": "12:30",
-      "horse": "CHARISMATIC KID"
-    }
-  ],
-  "recent": [
+      "horse": "CHARISMATIC KID",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-12-29",
       "course": "Doncaster",
@@ -174,21 +179,10 @@
       "bsp": null,
       "pl": 0,
       "settledAt": "lost"
-    },
-    {
-      "date": "2026-12-27",
-      "course": "Leopardstown",
-      "off": "13:25",
-      "horse": "LOVE ME TENDER",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 1.97880095,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-29T12:41:35.215Z",
+    "updatedAt": "2026-12-29T12:51:36.501Z",
     "claude": {
       "races": 38,
       "won": 7,
