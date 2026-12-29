@@ -2225,7 +2225,7 @@ async function loadRace(
                                             : ""
                                     }
                                     ${response.race.valueTag && String(response.race.valueTag.name).toUpperCase() === String(runner.name).toUpperCase()
-                                        ? `<span class="runner-value-badge" title="Value: the value model gives it a ${Math.round(100 * response.race.valueTag.chance)}% chance at ${escapeHtml(response.race.valueTag.odds)} - unproven, on test">Value</span>` : ""}
+                                        ? `<span class="runner-value-badge" title="Value: when tagged, the value model gave it a ${Math.round(100 * response.race.valueTag.chance)}% chance at ${escapeHtml(response.race.valueTag.odds)} - unproven, its tests closed at a loss">Value</span>` : ""}
 
                                     ${(response.race.ruleTags || []).filter(t => String(t.horse).toUpperCase().replace(/[^A-Z0-9]/g, "") === String(runner.name).toUpperCase().replace(/\(.*?\)/g, "").replace(/[^A-Z0-9]/g, ""))
                                         .map(t => `<span class="runner-rule-badge${t.live ? " is-live" : ""}" title="Rule selection: ${escapeHtml(t.label)} (${escapeHtml(t.kind)}) - ${t.live ? "real-money bet" : "paper test, no money"}">${escapeHtml(t.label)}${t.live ? " · LIVE" : " · paper"}</span>`).join("")}
