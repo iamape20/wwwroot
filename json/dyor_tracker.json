@@ -38151,10 +38151,16 @@
       "fav": {
         "horse": "LUDUS MAGNUS",
         "price": "1/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/6",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-29T14:21:25.521Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "3/1"
     },
     {
       "id": "2026-12-29|Doncaster|14:35",
@@ -38170,10 +38176,14 @@
       "fav": {
         "horse": "MOLLY'S LAD",
         "price": "11/10",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "11/8"
       },
       "recordedAt": "2026-12-29T14:21:25.547Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "11/8"
     },
     {
       "id": "2026-12-29|Leopardstown|14:40",
@@ -38212,10 +38222,48 @@
       },
       "recordedAt": "2026-12-29T14:41:11.741Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-29|Limerick|15:03",
+      "date": "2026-12-29",
+      "course": "Limerick",
+      "time": "15:03",
+      "horse": "PROS AND CONS",
+      "price": "13/2",
+      "runners": 13,
+      "liveHorse": "DIEUX DILIGENCE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "DIEUX DILIGENCE",
+        "price": "8/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-29T14:51:01.102Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-29|Newbury|14:57",
+      "date": "2026-12-29",
+      "course": "Newbury",
+      "time": "14:57",
+      "horse": "FAIRY PARK",
+      "price": "7/2",
+      "runners": 9,
+      "liveHorse": "DIAMOND STREET",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "DIAMOND STREET",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-29T14:51:01.122Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1390,
+    "recorded": 1392,
     "pick": {
       "settled": 1378,
       "won": 275,
@@ -38223,10 +38271,10 @@
       "roi": -19.3
     },
     "favourite": {
-      "settled": 1374,
+      "settled": 1375,
       "won": 469,
-      "pl": -74.67,
-      "roi": -5.4
+      "pl": -75.67,
+      "roi": -5.5
     },
     "agree": {
       "settled": 404,

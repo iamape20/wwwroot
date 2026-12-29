@@ -2,7 +2,7 @@
   "mode": "DRY RUN",
   "startedAt": "2026-10-29T08:35:35.463Z",
   "startPot": 100,
-  "pot": 66.93,
+  "pot": 65.26,
   "bets": [
     {
       "id": "2026-10-30|Uttoxeter|13:07",
@@ -5866,7 +5866,11 @@
       ],
       "status": "placed",
       "stake": 1.67,
-      "matched": 1.67
+      "matched": 1.67,
+      "result": "lost",
+      "pl": -1.67,
+      "potAfter": 65.26,
+      "settledAt": "2026-12-29T14:50:58.392Z"
     },
     {
       "id": "2026-12-29|Kelso|14:48|TRIP|EAGLESREPRIEVE",
@@ -5902,8 +5906,43 @@
       "status": "placed",
       "stake": 1.67,
       "matched": 1.67
+    },
+    {
+      "id": "2026-12-29|Limerick|15:03|TRIP|DINNERDANCE",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-12-29",
+      "course": "Limerick",
+      "time": "15:03",
+      "horse": "DINNER DANCE",
+      "decidedAt": "2026-12-29T14:50:59.154Z",
+      "minutesBeforeOff": 12,
+      "potBefore": 65.26,
+      "eventId": "35241610328201002",
+      "marketId": "35241610440100023",
+      "runnerId": "35241610443301023",
+      "price": 5,
+      "available": 7.46,
+      "lay": 5.1,
+      "depth": [
+        [
+          5,
+          7.46
+        ],
+        [
+          4.9,
+          18.75
+        ],
+        [
+          4.8,
+          55.38
+        ]
+      ],
+      "status": "placed",
+      "stake": 1.63,
+      "matched": 1.63
     }
   ],
-  "updatedAt": "2026-12-29T14:41:09.299Z",
+  "updatedAt": "2026-12-29T14:50:59.154Z",
   "bankPeak": 109.65222
 }
