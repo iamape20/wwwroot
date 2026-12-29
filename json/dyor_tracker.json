@@ -37737,10 +37737,16 @@
       "fav": {
         "horse": "FERN GULLY",
         "price": "3/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-29T12:31:31.135Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "10/3"
     },
     {
       "id": "2026-12-29|Limerick|12:50",
@@ -37798,10 +37804,48 @@
       },
       "recordedAt": "2026-12-29T12:51:41.725Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-29|Kelso|13:10",
+      "date": "2026-12-29",
+      "course": "Kelso",
+      "time": "13:10",
+      "horse": "KING KUBALA",
+      "price": "8/11",
+      "runners": 11,
+      "liveHorse": "KING KUBALA",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "KING KUBALA",
+        "price": "8/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-29T13:01:24.928Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-29|Newbury|13:15",
+      "date": "2026-12-29",
+      "course": "Newbury",
+      "time": "13:15",
+      "horse": "MATIWO",
+      "price": "5/2",
+      "runners": 11,
+      "liveHorse": "LOOPING D'ARC",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "LOOPING D'ARC",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-29T13:01:24.971Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1374,
+    "recorded": 1376,
     "pick": {
       "settled": 1365,
       "won": 275,
@@ -37809,10 +37853,10 @@
       "roi": -18.5
     },
     "favourite": {
-      "settled": 1364,
+      "settled": 1365,
       "won": 469,
-      "pl": -64.67,
-      "roi": -4.7
+      "pl": -65.67,
+      "roi": -4.8
     },
     "agree": {
       "settled": 403,
