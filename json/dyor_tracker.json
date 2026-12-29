@@ -37920,10 +37920,18 @@
       "fav": {
         "horse": "TREAD CAREFULLY",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "2/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-29T13:21:31.373Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-29|Leopardstown|13:37",
@@ -37981,20 +37989,58 @@
       },
       "recordedAt": "2026-12-29T13:41:21.084Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-29|Limerick|14:00",
+      "date": "2026-12-29",
+      "course": "Limerick",
+      "time": "14:00",
+      "horse": "BLUE TRAIN",
+      "price": "15/8",
+      "runners": 7,
+      "liveHorse": "OLE OLE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "OLE OLE",
+        "price": "6/5",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-29T13:51:27.290Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-29|Doncaster|14:05",
+      "date": "2026-12-29",
+      "course": "Doncaster",
+      "time": "14:05",
+      "horse": "JASMINE BLISS",
+      "price": "6/4",
+      "runners": 5,
+      "liveHorse": "JASMINE BLISS",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "JASMINE BLISS",
+        "price": "6/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-29T13:51:27.333Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1381,
+    "recorded": 1383,
     "pick": {
-      "settled": 1370,
+      "settled": 1371,
       "won": 275,
-      "pl": -257.39,
+      "pl": -258.39,
       "roi": -18.8
     },
     "favourite": {
-      "settled": 1370,
+      "settled": 1371,
       "won": 469,
-      "pl": -70.67,
+      "pl": -71.67,
       "roi": -5.2
     },
     "agree": {
@@ -38004,10 +38050,10 @@
       "roi": -5.1
     },
     "disagree": {
-      "settled": 966,
+      "settled": 967,
       "won": 120,
-      "pl": -236.83,
-      "roi": -24.5
+      "pl": -237.83,
+      "roi": -24.6
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
