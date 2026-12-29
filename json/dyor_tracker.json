@@ -38101,10 +38101,16 @@
       "fav": {
         "horse": "FOLLOW YOUR LUCK",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "9/4"
       },
       "recordedAt": "2026-12-29T14:02:20.184Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-29|Newbury|14:22",
@@ -38120,10 +38126,16 @@
       "fav": {
         "horse": "DOUBLE POWERFUL",
         "price": "9/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "6/4"
       },
       "recordedAt": "2026-12-29T14:11:16.632Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "12/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-29|Limerick|14:30",
@@ -38181,15 +38193,34 @@
       },
       "recordedAt": "2026-12-29T14:31:06.319Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-29|Kelso|14:48",
+      "date": "2026-12-29",
+      "course": "Kelso",
+      "time": "14:48",
+      "horse": "EAGLES REPRIEVE",
+      "price": "5/2",
+      "runners": 7,
+      "liveHorse": "BERWICK LAW",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "BERWICK LAW",
+        "price": "6/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-29T14:41:11.741Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1389,
+    "recorded": 1390,
     "pick": {
-      "settled": 1376,
+      "settled": 1378,
       "won": 275,
-      "pl": -263.39,
-      "roi": -19.1
+      "pl": -265.39,
+      "roi": -19.3
     },
     "favourite": {
       "settled": 1374,
@@ -38204,10 +38235,10 @@
       "roi": -5.1
     },
     "disagree": {
-      "settled": 972,
+      "settled": 974,
       "won": 120,
-      "pl": -242.83,
-      "roi": -25
+      "pl": -244.83,
+      "roi": -25.1
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
