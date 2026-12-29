@@ -37999,10 +37999,16 @@
       "fav": {
         "horse": "QUAY ITEM",
         "price": "13/8",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "11/8"
       },
       "recordedAt": "2026-12-29T13:41:21.084Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "14/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-29|Limerick|14:00",
@@ -38079,14 +38085,33 @@
       },
       "recordedAt": "2026-12-29T14:02:20.184Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-29|Newbury|14:22",
+      "date": "2026-12-29",
+      "course": "Newbury",
+      "time": "14:22",
+      "horse": "OUTLAW PETER",
+      "price": "20/1",
+      "runners": 5,
+      "liveHorse": "DOUBLE POWERFUL",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "DOUBLE POWERFUL",
+        "price": "9/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-29T14:11:16.632Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1385,
+    "recorded": 1386,
     "pick": {
-      "settled": 1373,
+      "settled": 1374,
       "won": 275,
-      "pl": -260.39,
+      "pl": -261.39,
       "roi": -19
     },
     "favourite": {
@@ -38102,9 +38127,9 @@
       "roi": -5.1
     },
     "disagree": {
-      "settled": 969,
+      "settled": 970,
       "won": 120,
-      "pl": -239.83,
+      "pl": -240.83,
       "roi": -24.8
     }
   },
