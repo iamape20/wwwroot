@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:11:30.939Z",
+  "generatedAt": "2026-12-29T12:21:39.876Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -15,12 +15,23 @@
   "today": [],
   "awaitingResult": [
     {
-      "course": "Kelso",
-      "off": "12:05",
-      "horse": "THE G WIZARD"
+      "course": "Doncaster",
+      "off": "12:20",
+      "horse": "KELLY BURN"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-29",
+      "course": "Kelso",
+      "off": "12:05",
+      "horse": "THE G WIZARD",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-12-29",
       "course": "Limerick",
@@ -174,21 +185,10 @@
       "bsp": 1.67144952,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-27",
-      "course": "Hereford",
-      "off": "12:20",
-      "horse": "CLONDAW PARK",
-      "phase": "STOPPED",
-      "result": "lost",
-      "bsp": null,
-      "pl": 0,
-      "settledAt": "lost"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-29T12:11:30.770Z",
+    "updatedAt": "2026-12-29T12:21:39.703Z",
     "claude": {
       "races": 38,
       "won": 7,

@@ -37554,10 +37554,16 @@
       "fav": {
         "horse": "CEOL AGUS CRAIC",
         "price": "11/8",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/4"
       },
       "recordedAt": "2026-12-29T11:51:27.044Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-29|Kelso|12:05",
@@ -37573,10 +37579,18 @@
       "fav": {
         "horse": "THE G WIZARD",
         "price": "4/9",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "8/13",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-29T11:51:27.064Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "8/13",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-29|Limerick|12:15",
@@ -37634,32 +37648,51 @@
       },
       "recordedAt": "2026-12-29T12:11:37.585Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-29|Leopardstown|12:30",
+      "date": "2026-12-29",
+      "course": "Leopardstown",
+      "time": "12:30",
+      "horse": "CHARISMATIC KID",
+      "price": "1/1",
+      "runners": 11,
+      "liveHorse": "CHARISMATIC KID",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "CHARISMATIC KID",
+        "price": "1/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-29T12:21:46.291Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1368,
+    "recorded": 1369,
     "pick": {
-      "settled": 1359,
+      "settled": 1361,
       "won": 275,
-      "pl": -246.39,
-      "roi": -18.1
+      "pl": -248.39,
+      "roi": -18.3
     },
     "favourite": {
-      "settled": 1359,
+      "settled": 1360,
       "won": 469,
-      "pl": -59.67,
-      "roi": -4.4
+      "pl": -60.67,
+      "roi": -4.5
     },
     "agree": {
-      "settled": 400,
+      "settled": 401,
       "won": 155,
-      "pl": -16.56,
-      "roi": -4.1
+      "pl": -17.56,
+      "roi": -4.4
     },
     "disagree": {
-      "settled": 959,
+      "settled": 960,
       "won": 120,
-      "pl": -229.83,
+      "pl": -230.83,
       "roi": -24
     }
   },
