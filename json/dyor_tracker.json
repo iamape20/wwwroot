@@ -37762,10 +37762,18 @@
       "fav": {
         "horse": "FENIAN MAXIOS",
         "price": "3/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "3/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-29T12:41:40.476Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "3/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-29|Doncaster|12:55",
@@ -37781,10 +37789,14 @@
       "fav": {
         "horse": "DROP KICK",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/2"
       },
       "recordedAt": "2026-12-29T12:41:40.518Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "5/2"
     },
     {
       "id": "2026-12-29|Leopardstown|13:05",
@@ -37842,21 +37854,40 @@
       },
       "recordedAt": "2026-12-29T13:01:24.971Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-29|Limerick|13:25",
+      "date": "2026-12-29",
+      "course": "Limerick",
+      "time": "13:25",
+      "horse": "QAASID",
+      "price": "22/1",
+      "runners": 18,
+      "liveHorse": "ARDERA GUN",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "ARDERA GUN",
+        "price": "3/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-29T13:11:30.422Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1376,
+    "recorded": 1377,
     "pick": {
-      "settled": 1365,
+      "settled": 1366,
       "won": 275,
-      "pl": -252.39,
+      "pl": -253.39,
       "roi": -18.5
     },
     "favourite": {
-      "settled": 1365,
+      "settled": 1366,
       "won": 469,
-      "pl": -65.67,
-      "roi": -4.8
+      "pl": -66.67,
+      "roi": -4.9
     },
     "agree": {
       "settled": 403,
@@ -37865,10 +37896,10 @@
       "roi": -4.9
     },
     "disagree": {
-      "settled": 962,
+      "settled": 963,
       "won": 120,
-      "pl": -232.83,
-      "roi": -24.2
+      "pl": -233.83,
+      "roi": -24.3
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
