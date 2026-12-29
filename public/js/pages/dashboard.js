@@ -1727,12 +1727,19 @@ function markSelected(meetingId = openRace?.meetingId, raceIndex = openRace?.rac
         el.classList.toggle("active", el.dataset.meetingId === String(meetingId) && el.dataset.raceIndex === String(raceIndex)));
 }
 
+// Only the newest loadRace may draw (29 Dec): a race clicked while another was still waiting for the results or speed
+// file drew both races' runners into the same list. A background redraw never replaces a click still loading.
+let raceLoadSeq = 0, raceLoadDone = 0;
+
 async function loadRace(
     meetingId,
     raceIndex,
     raceTime,
     options = {}
 ) {
+
+    if (options.silent && raceLoadDone !== raceLoadSeq) return;
+    const seq = ++raceLoadSeq;
 
     markSelected(meetingId, raceIndex);
 
@@ -1758,7 +1765,7 @@ async function loadRace(
                 raceIndex
             );
 
-        if (!response.success) {
+        if (seq !== raceLoadSeq || !response.success) {
             return;
         }
 
@@ -1962,6 +1969,7 @@ async function loadRace(
         // Result of the race, if it has finished (see getResultDetails).
         const resultDetail = await findResultDetail(response.meeting.name, response.race.time);
         const speed = await getSpeed();
+        if (seq !== raceLoadSeq) return;
         window.currentRaceContext.hasResult = !!resultDetail;
         const resultPlacesList = resultDetail ? resultFinishers(resultDetail) : [];
         const nonFinishersList = (resultDetail && Array.isArray(resultDetail.nonFinishers)) ? resultDetail.nonFinishers : [];
@@ -2520,6 +2528,8 @@ async function loadRace(
             "Error loading race:",
             err
         );
+    } finally {
+        if (seq === raceLoadSeq) raceLoadDone = seq;
     }
 }
 
