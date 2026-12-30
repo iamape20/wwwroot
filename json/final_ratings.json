@@ -18535,7 +18535,7 @@
             "jockey_claim": 5,
             "current_class": "3",
             "ride_status": "RUNNER",
-            "current_odds": "18/1",
+            "current_odds": "16/1",
             "historical_odds": [],
             "race_history_stats": [
               {
@@ -19052,12 +19052,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 8",
-                  "Odds 18/1"
+                  "Odds 16/1"
                 ],
                 "metrics": {
                   "rank": 8,
-                  "odds": "18/1",
-                  "decimal_odds": 19,
+                  "odds": "16/1",
+                  "decimal_odds": 17,
                   "favourite": false,
                   "runners_with_prices": 11
                 }
@@ -19185,7 +19185,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "7/1 → 18/1 (24 snapshots)"
+                "evidence": "7/1 → 16/1 (24 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -20051,6 +20051,996 @@
             }
           },
           {
+            "name": "YEALAND",
+            "id": 1097965,
+            "formsummary": "31132/5-",
+            "official_no": 9,
+            "draw": "",
+            "weight": "11-0",
+            "age": 7,
+            "foaled": "2019-04-10",
+            "sex": "g",
+            "trainer": "G Hanmer",
+            "trainer_id": 2161,
+            "jockey": "Sean Quinlan",
+            "jockey_id": 729,
+            "jockey_claim": 0,
+            "current_class": "3",
+            "ride_status": "RUNNER",
+            "current_odds": "22/1",
+            "historical_odds": [],
+            "race_history_stats": [
+              {
+                "type": "CourseDistance",
+                "value": "1"
+              }
+            ],
+            "horse_lifetime_stats": [],
+            "medication": [],
+            "insights": [],
+            "past_results": [
+              {
+                "date": "2026-03-13",
+                "pos": 5,
+                "win": false,
+                "place": false,
+                "runners": 7,
+                "course": "Doncaster",
+                "course_code": "DON",
+                "dist": "2m 4f 181y",
+                "distance_furlongs": 20.82,
+                "class": 4,
+                "weight": 160,
+                "weight_st": "11-6",
+                "going": "Good to Soft",
+                "odds": "11/2",
+                "draw": null,
+                "official_rating": 112,
+                "bha": 112,
+                "trainer": "G Hanmer",
+                "trainer_id": 2161,
+                "jockey": "Benjamin Macey",
+                "jockey_id": 33244,
+                "ride_description": "Prominent, outpaced and lost ground 3 out, detached before 2 out, weakened before last",
+                "beaten_lengths": "11l",
+                "beaten_to_winner": 23.5,
+                "race_id": 907614,
+                "race_name": "Virgin Bet Handicap Hurdle",
+                "position_in_market": 5,
+                "favourite": false,
+                "race_type": "Hurdle",
+                "handicap": true,
+                "novice": false,
+                "mares": false,
+                "prize": 4066,
+                "days_since_previous_run": 335
+              },
+              {
+                "date": "2025-04-12",
+                "pos": 2,
+                "win": false,
+                "place": true,
+                "runners": 5,
+                "course": "Bangor-on-Dee",
+                "course_code": "BAN",
+                "dist": "2m 4f 72y",
+                "distance_furlongs": 20.33,
+                "class": 4,
+                "weight": 168,
+                "weight_st": "12-0",
+                "going": "Good",
+                "odds": "5/2",
+                "draw": null,
+                "official_rating": 119,
+                "bha": 119,
+                "trainer": "J Candlish",
+                "trainer_id": 170,
+                "jockey": "Darragh O'Keeffe",
+                "jockey_id": 24535,
+                "ride_description": "Tracked front pair, ridden and lost position 3 out, rallied 2 out, disputing 2nd when switched left approaching last, stayed on and every chance run-in, no extra closing stages",
+                "beaten_lengths": "1 1/2 length",
+                "beaten_to_winner": 1.5,
+                "race_id": 852839,
+                "race_name": "Weatherbys nhstallions.co.uk Handicap Chase (GBB Race)",
+                "position_in_market": 2,
+                "favourite": false,
+                "race_type": "Chase",
+                "handicap": true,
+                "novice": false,
+                "mares": false,
+                "prize": 6337,
+                "days_since_previous_run": 20
+              },
+              {
+                "date": "2025-03-23",
+                "pos": 3,
+                "win": false,
+                "place": true,
+                "runners": 9,
+                "course": "Carlisle",
+                "course_code": "CAR",
+                "dist": "2m 3f 210y",
+                "distance_furlongs": 19.95,
+                "class": 2,
+                "weight": 157,
+                "weight_st": "11-3",
+                "going": "Good (Good to Soft in places)",
+                "odds": "10/3",
+                "draw": null,
+                "official_rating": 119,
+                "bha": 119,
+                "trainer": "J Candlish",
+                "trainer_id": 170,
+                "jockey": "Sean Quinlan",
+                "jockey_id": 729,
+                "ride_description": "Mid-division, not fluent 2nd, awkward 4 out and pushed along, ridden before last, kept on run-in, never threatened",
+                "beaten_lengths": "5 1/2l",
+                "beaten_to_winner": null,
+                "race_id": 849183,
+                "race_name": "Racing Post Go North Monet's Garden Series Final Handicap Chase (GBB Race)",
+                "position_in_market": 1,
+                "favourite": true,
+                "race_type": "Chase",
+                "handicap": true,
+                "novice": false,
+                "mares": false,
+                "prize": 15432,
+                "days_since_previous_run": 4
+              },
+              {
+                "date": "2025-03-19",
+                "pos": 1,
+                "win": true,
+                "place": true,
+                "runners": 1,
+                "course": "Haydock",
+                "course_code": "HAY",
+                "dist": "2m 3f 203y",
+                "distance_furlongs": 19.92,
+                "class": 3,
+                "weight": 149,
+                "weight_st": "10-9",
+                "going": "Good (Good to Soft in places)",
+                "odds": "11/8",
+                "draw": null,
+                "official_rating": 119,
+                "bha": 119,
+                "trainer": "J Candlish",
+                "trainer_id": 170,
+                "jockey": "Sean Quinlan",
+                "jockey_id": 729,
+                "ride_description": "Walkover",
+                "beaten_lengths": "null",
+                "beaten_to_winner": 0,
+                "race_id": 848613,
+                "race_name": "Racing To School Novices' Limited Handicap Chase (GBB Race)",
+                "position_in_market": "null",
+                "favourite": false,
+                "race_type": "Chase",
+                "handicap": true,
+                "novice": true,
+                "mares": false,
+                "prize": 7922,
+                "days_since_previous_run": 34
+              },
+              {
+                "date": "2025-02-13",
+                "pos": 1,
+                "win": true,
+                "place": true,
+                "runners": 5,
+                "course": "Newcastle",
+                "course_code": "NCL",
+                "dist": "2m 4f 19y",
+                "distance_furlongs": 20.09,
+                "class": 4,
+                "weight": 166,
+                "weight_st": "11-12",
+                "going": "Good to Soft (Soft in places)",
+                "odds": "13/8",
+                "draw": null,
+                "official_rating": 116,
+                "bha": 116,
+                "trainer": "J Candlish",
+                "trainer_id": 170,
+                "jockey": "Sean Quinlan",
+                "jockey_id": 729,
+                "ride_description": "Held up behind leaders, not fluent 9th, mistake next, went 2nd after 3 out, not fluent 2 out, stayed on well flat, led close home",
+                "beaten_lengths": "null",
+                "beaten_to_winner": 0,
+                "race_id": 843469,
+                "race_name": "LiveScore Bet Best Odds Daily Novices' Handicap Chase (GBB Race)",
+                "position_in_market": 1,
+                "favourite": true,
+                "race_type": "Chase",
+                "handicap": true,
+                "novice": true,
+                "mares": false,
+                "prize": 4700,
+                "days_since_previous_run": 20
+              },
+              {
+                "date": "2025-01-24",
+                "pos": 3,
+                "win": false,
+                "place": true,
+                "runners": 8,
+                "course": "Doncaster",
+                "course_code": "DON",
+                "dist": "2m 3f 31y",
+                "distance_furlongs": 19.14,
+                "class": 4,
+                "weight": 167,
+                "weight_st": "11-13",
+                "going": "Good to Soft (Good in places)",
+                "odds": "7/2",
+                "draw": null,
+                "official_rating": 116,
+                "bha": 116,
+                "trainer": "J Candlish",
+                "trainer_id": 170,
+                "jockey": "Sean Quinlan",
+                "jockey_id": 729,
+                "ride_description": "Held up in rear, not always fluent, headway 4 out, bumped 3 out, went 3rd 2 out, no impression, kept on",
+                "beaten_lengths": "1 3/4 length",
+                "beaten_to_winner": null,
+                "race_id": 840879,
+                "race_name": "LiveScore Bet Best Odds Daily Novices' Handicap Chase (GBB Race)",
+                "position_in_market": 1,
+                "favourite": true,
+                "race_type": "Chase",
+                "handicap": true,
+                "novice": true,
+                "mares": false,
+                "prize": 5281,
+                "days_since_previous_run": 29
+              },
+              {
+                "date": "2024-12-26",
+                "pos": 2,
+                "win": false,
+                "place": true,
+                "runners": 8,
+                "course": "Sedgefield",
+                "course_code": "SED",
+                "dist": "2m 3f 65y",
+                "distance_furlongs": 19.3,
+                "class": 4,
+                "weight": 168,
+                "weight_st": "12-0",
+                "going": "Good to Soft (Good in places)",
+                "odds": "13/8",
+                "draw": null,
+                "official_rating": 115,
+                "bha": 115,
+                "trainer": "J Candlish",
+                "trainer_id": 170,
+                "jockey": "Sean Quinlan",
+                "jockey_id": 729,
+                "ride_description": "Held up towards rear, headway from 9th, went third home turn, ridden when not fluent 2 out, rallied and chased leader before last, kept on but always held run-in",
+                "beaten_lengths": "2l",
+                "beaten_to_winner": 2,
+                "race_id": 836155,
+                "race_name": "Fairlight Studios Merry Christmas To All Handicap Chase",
+                "position_in_market": 1,
+                "favourite": true,
+                "race_type": "Chase",
+                "handicap": true,
+                "novice": false,
+                "mares": false,
+                "prize": 4700,
+                "days_since_previous_run": 13
+              },
+              {
+                "date": "2024-12-13",
+                "pos": 1,
+                "win": true,
+                "place": true,
+                "runners": 8,
+                "course": "Doncaster",
+                "course_code": "DON",
+                "dist": "2m 4f 115y",
+                "distance_furlongs": 20.52,
+                "class": 4,
+                "weight": 157,
+                "weight_st": "11-3",
+                "going": "Good to Soft (Good in places)",
+                "odds": "9/2",
+                "draw": null,
+                "official_rating": 111,
+                "bha": 111,
+                "trainer": "J Candlish",
+                "trainer_id": 170,
+                "jockey": "Sean Quinlan",
+                "jockey_id": 729,
+                "ride_description": "In rear, pushed along 4 out, ridden and steady headway from 3 out, went 4th 2 out, pressed leaders last, soon led run-in and stayed on well",
+                "beaten_lengths": "null",
+                "beaten_to_winner": 0,
+                "race_id": 834140,
+                "race_name": "Grace And Dotty Handicap Chase",
+                "position_in_market": 3,
+                "favourite": false,
+                "race_type": "Chase",
+                "handicap": true,
+                "novice": false,
+                "mares": false,
+                "prize": 4700,
+                "days_since_previous_run": 19
+              },
+              {
+                "date": "2024-11-24",
+                "pos": 6,
+                "win": false,
+                "place": false,
+                "runners": 7,
+                "course": "Uttoxeter",
+                "course_code": "UTT",
+                "dist": "2m 3f 207y",
+                "distance_furlongs": 19.94,
+                "class": 4,
+                "weight": 160,
+                "weight_st": "11-6",
+                "going": "Soft",
+                "odds": "5/1",
+                "draw": null,
+                "official_rating": 112,
+                "bha": 112,
+                "trainer": "J Candlish",
+                "trainer_id": 170,
+                "jockey": "Sean Quinlan",
+                "jockey_id": 729,
+                "ride_description": "Mid-division, hit 6th, outpaced 3 out, well beaten 2 out",
+                "beaten_lengths": "1 1/4 length",
+                "beaten_to_winner": null,
+                "race_id": 831004,
+                "race_name": "Paul Webb Sexagesimal Handicap Hurdle",
+                "position_in_market": 3,
+                "favourite": false,
+                "race_type": "Hurdle",
+                "handicap": true,
+                "novice": false,
+                "mares": false,
+                "prize": 4066,
+                "days_since_previous_run": 218
+              },
+              {
+                "date": "2024-04-20",
+                "pos": 3,
+                "win": false,
+                "place": true,
+                "runners": 11,
+                "course": "Bangor-on-Dee",
+                "course_code": "BAN",
+                "dist": "2m 3f 123y",
+                "distance_furlongs": 19.56,
+                "class": 4,
+                "weight": 170,
+                "weight_st": "12-2",
+                "going": "Soft (Good To Soft In Places)",
+                "odds": "9/2",
+                "draw": null,
+                "official_rating": 112,
+                "bha": 112,
+                "trainer": "J Candlish",
+                "trainer_id": 170,
+                "jockey": "Luke Scott",
+                "jockey_id": 27096,
+                "ride_description": "Off the pace towards rear, headway before 2 out, stayed on into never nearer 3rd towards finish",
+                "beaten_lengths": "3 3/4l",
+                "beaten_to_winner": null,
+                "race_id": 793205,
+                "race_name": "weatherbysshop.co.uk Handicap Hurdle",
+                "position_in_market": 2,
+                "favourite": false,
+                "race_type": "Hurdle",
+                "handicap": true,
+                "novice": false,
+                "mares": false,
+                "prize": 5281,
+                "days_since_previous_run": 31
+              },
+              {
+                "date": "2024-03-20",
+                "pos": 1,
+                "win": true,
+                "place": true,
+                "runners": 8,
+                "course": "Haydock",
+                "course_code": "HAY",
+                "dist": "2m 2f 191y",
+                "distance_furlongs": 18.87,
+                "class": 4,
+                "weight": 155,
+                "weight_st": "11-1",
+                "going": "Soft",
+                "odds": "5/2",
+                "draw": null,
+                "official_rating": 106,
+                "bha": 106,
+                "trainer": "J Candlish",
+                "trainer_id": 170,
+                "jockey": "Sean Quinlan",
+                "jockey_id": 729,
+                "ride_description": "Soon chasing leaders on inside, jumped right 1st, not fluent 7th, challenged 3 out, led 2 out, held on",
+                "beaten_lengths": "null",
+                "beaten_to_winner": 0,
+                "race_id": 788290,
+                "race_name": "Here's To Another Greyland 25 Years Handicap Hurdle",
+                "position_in_market": 2,
+                "favourite": false,
+                "race_type": "Hurdle",
+                "handicap": true,
+                "novice": false,
+                "mares": false,
+                "prize": 6337,
+                "days_since_previous_run": 13
+              },
+              {
+                "date": "2024-03-07",
+                "pos": 5,
+                "win": false,
+                "place": false,
+                "runners": 12,
+                "course": "Carlisle",
+                "course_code": "CAR",
+                "dist": "2m 3f 61y",
+                "distance_furlongs": 19.28,
+                "class": 4,
+                "weight": 164,
+                "weight_st": "11-10",
+                "going": "Soft (Good to Soft in places)",
+                "odds": "6/4",
+                "draw": null,
+                "official_rating": 106,
+                "bha": 106,
+                "trainer": "J Candlish",
+                "trainer_id": 170,
+                "jockey": "Gearoid Harney",
+                "jockey_id": 31317,
+                "ride_description": "Tracked leader, ridden 2 out, weakened flat",
+                "beaten_lengths": "4 1/4l",
+                "beaten_to_winner": null,
+                "race_id": 786347,
+                "race_name": "Racing TV 'Hands And Heels' Handicap Hurdle (Conditional Jockeys' And Amateur Riders')",
+                "position_in_market": 1,
+                "favourite": true,
+                "race_type": "Hurdle",
+                "handicap": true,
+                "novice": false,
+                "mares": false,
+                "prize": 5281,
+                "days_since_previous_run": 21
+              },
+              {
+                "date": "2024-02-15",
+                "pos": 2,
+                "win": false,
+                "place": true,
+                "runners": 9,
+                "course": "Newcastle",
+                "course_code": "NCL",
+                "dist": "2m 4f 62y",
+                "distance_furlongs": 20.28,
+                "class": 4,
+                "weight": 162,
+                "weight_st": "11-8",
+                "going": "Heavy",
+                "odds": "2/1",
+                "draw": null,
+                "official_rating": 103,
+                "bha": 103,
+                "trainer": "J Candlish",
+                "trainer_id": 170,
+                "jockey": "Sean Quinlan",
+                "jockey_id": 729,
+                "ride_description": "Mid-division, disputed 3rd before 3 out, pushed along before 2 out where not fluent, ridden before last, chased winner run-in, no impression",
+                "beaten_lengths": "3 1/4l",
+                "beaten_to_winner": 3.25,
+                "race_id": 783104,
+                "race_name": "QuinnBet Best Odds Guaranteed Handicap Hurdle",
+                "position_in_market": 1,
+                "favourite": true,
+                "race_type": "Hurdle",
+                "handicap": true,
+                "novice": false,
+                "mares": false,
+                "prize": 4066,
+                "days_since_previous_run": 40
+              },
+              {
+                "date": "2024-01-06",
+                "pos": 1,
+                "win": true,
+                "place": true,
+                "runners": 9,
+                "course": "Newcastle",
+                "course_code": "NCL",
+                "dist": "2m 4f 62y",
+                "distance_furlongs": 20.28,
+                "class": 5,
+                "weight": 159,
+                "weight_st": "11-5",
+                "going": "Soft (Heavy in places)",
+                "odds": "15/8",
+                "draw": null,
+                "official_rating": 96,
+                "bha": 96,
+                "trainer": "J Candlish",
+                "trainer_id": 170,
+                "jockey": "Sean Quinlan",
+                "jockey_id": 729,
+                "ride_description": "Mid-division on inside, closed 3 out, challenged 2 out, soon led, edged right towards finish, driven out",
+                "beaten_lengths": "null",
+                "beaten_to_winner": 0,
+                "race_id": 777113,
+                "race_name": "quinnbet.com Handicap Hurdle",
+                "position_in_market": 1,
+                "favourite": true,
+                "race_type": "Hurdle",
+                "handicap": true,
+                "novice": false,
+                "mares": false,
+                "prize": 3248,
+                "days_since_previous_run": 22
+              },
+              {
+                "date": "2023-12-15",
+                "pos": 4,
+                "win": false,
+                "place": false,
+                "runners": 10,
+                "course": "Bangor-on-Dee",
+                "course_code": "BAN",
+                "dist": "2m",
+                "distance_furlongs": 16,
+                "class": 4,
+                "weight": 154,
+                "weight_st": "11-0",
+                "going": "Heavy",
+                "odds": "8/1",
+                "draw": null,
+                "official_rating": "null",
+                "bha": "null",
+                "trainer": "J Candlish",
+                "trainer_id": 170,
+                "jockey": "Sean Quinlan",
+                "jockey_id": 729,
+                "ride_description": "Held up in midfield, travelling okay 3 out, soon ridden, no impression 2 out, kept on same pace approaching last, stayed into 4th near finish",
+                "beaten_lengths": "3 1/2l",
+                "beaten_to_winner": null,
+                "race_id": 773830,
+                "race_name": "Corbettsports Novices' Hurdle (GBB Race)",
+                "position_in_market": 4,
+                "favourite": false,
+                "race_type": "Hurdle",
+                "handicap": false,
+                "novice": true,
+                "mares": false,
+                "prize": 4225,
+                "days_since_previous_run": 40
+              },
+              {
+                "date": "2023-11-05",
+                "pos": 5,
+                "win": false,
+                "place": false,
+                "runners": 11,
+                "course": "Carlisle",
+                "course_code": "CAR",
+                "dist": "2m 3f 218y",
+                "distance_furlongs": 19.99,
+                "class": 4,
+                "weight": 153,
+                "weight_st": "10-13",
+                "going": "Soft",
+                "odds": "12/1",
+                "draw": null,
+                "official_rating": "null",
+                "bha": "null",
+                "trainer": "J Candlish",
+                "trainer_id": 170,
+                "jockey": "Sean Quinlan",
+                "jockey_id": 729,
+                "ride_description": "Towards rear, ridden and some headway 4 out, never on terms",
+                "beaten_lengths": "17l",
+                "beaten_to_winner": null,
+                "race_id": 767069,
+                "race_name": "Beaumont Novices' Hurdle (GBB Race)",
+                "position_in_market": 5,
+                "favourite": false,
+                "race_type": "Hurdle",
+                "handicap": false,
+                "novice": true,
+                "mares": false,
+                "prize": 4955,
+                "days_since_previous_run": 204
+              },
+              {
+                "date": "2023-04-15",
+                "pos": 2,
+                "win": false,
+                "place": true,
+                "runners": 6,
+                "course": "Chepstow",
+                "course_code": "CHP",
+                "dist": "2m",
+                "distance_furlongs": 16,
+                "class": 4,
+                "weight": 154,
+                "weight_st": "11-0",
+                "going": "Soft",
+                "odds": "7/2",
+                "draw": null,
+                "official_rating": "null",
+                "bha": "null",
+                "trainer": "J Candlish",
+                "trainer_id": 170,
+                "jockey": "Sean Quinlan",
+                "jockey_id": 729,
+                "ride_description": "Held up in last, shaken up to improve after 4 out, went third shaken up approaching 3 out, ridden along in second 2 out, edged left under pressure approaching last where not fluent, ran on but no match for winner",
+                "beaten_lengths": "6l",
+                "beaten_to_winner": 6,
+                "race_id": 733042,
+                "race_name": "DragonBet The Bookmaker Of Wales Junior 'National Hunt' Hurdle (GBB Race)",
+                "position_in_market": 3,
+                "favourite": false,
+                "race_type": "Hurdle",
+                "handicap": false,
+                "novice": false,
+                "mares": false,
+                "prize": 4383,
+                "days_since_previous_run": null
+              }
+            ],
+            "is_unexposed": false,
+            "silk_url": "https://www.sportinglife.com/images/silks/20261230hdo134509.png",
+            "headgear": [
+              {
+                "symbol": "p",
+                "name": "Cheek pieces",
+                "count": 3
+              }
+            ],
+            "race_course": "Haydock",
+            "race_going": "Good to Soft (Soft in places)",
+            "race_distance": "2m 3f 203y",
+            "race_time": "13:45",
+            "race_class": "3",
+            "race_id": 955519,
+            "non_runner": false,
+            "or_today": 115,
+            "timeform_stars": 3,
+            "historical_runs": 17,
+            "days_since_run": 292,
+            "last_run_date_used": "2026-03-13",
+            "history": {
+              "averageOR": 116,
+              "wins": 5,
+              "places": 7,
+              "averageFinish": 2.8,
+              "daysSinceRun": 292
+            },
+            "form": {
+              "raw": "31132/5-",
+              "runs": 6,
+              "wins": 2,
+              "places": 3,
+              "strikeRate": 33,
+              "placeRate": 83,
+              "nonFinishers": 0,
+              "lastRun": 5,
+              "trend": "Declining",
+              "momentum": 73,
+              "consistency": 85,
+              "positions": [
+                5,
+                2,
+                3,
+                1,
+                1,
+                3
+              ]
+            },
+            "speed_figure": null,
+            "horse_profile": {
+              "running_style": "HELD_UP",
+              "running_style_confidence": 62,
+              "style_scores": {
+                "LEADER": 20,
+                "PROMINENT": 11,
+                "MIDFIELD": 15,
+                "HELD_UP": 76,
+                "UNKNOWN": 0
+              },
+              "style_distribution": {
+                "LEADER": 16,
+                "PROMINENT": 9,
+                "MIDFIELD": 12,
+                "HELD_UP": 62
+              },
+              "sample_size": 17
+            },
+            "v2_score": 56.4,
+            "power_rating": 56.4,
+            "confidence": 40,
+            "confidence_grade": "CAUTIOUS",
+            "rating_breakdown": {
+              "form": {
+                "score": 69,
+                "weight": 0.3,
+                "weighted": 20.7
+              },
+              "context": {
+                "score": 78,
+                "weight": 0.15,
+                "weighted": 11.7
+              },
+              "market": {
+                "score": 50,
+                "weight": 0.2,
+                "weighted": 10
+              },
+              "verdict": {
+                "score": 40,
+                "weight": 0.35,
+                "weighted": 14
+              },
+              "stars": {
+                "score": 60,
+                "weight": 4,
+                "weighted": 0,
+                "stars": 3
+              }
+            },
+            "engine_details": {
+              "form": {
+                "engine": "form",
+                "score": 69,
+                "confidence": "High",
+                "reasons": [
+                  "Recent form: 31132/5-"
+                ],
+                "metrics": {
+                  "runs": 6,
+                  "wins": 2,
+                  "places": 3,
+                  "strikeRate": 33,
+                  "placeRate": 83,
+                  "trend": "Declining",
+                  "momentum": 73,
+                  "consistency": 85,
+                  "nonFinishers": 0
+                }
+              },
+              "context": {
+                "engine": "context",
+                "score": 78,
+                "confidence": "High",
+                "reasons": [
+                  "Average OR 116",
+                  "5 wins",
+                  "7 places",
+                  "Average finish 2.8",
+                  "Ran 292 days ago",
+                  "Booked jockey previously won on this horse (market rank 9)"
+                ],
+                "metrics": {
+                  "averageOR": 116,
+                  "wins": 5,
+                  "places": 7,
+                  "averageFinish": 2.8,
+                  "daysSinceRun": 292,
+                  "trainerFormPoints": 0,
+                  "jockeyOnDebutantPoints": 0,
+                  "jockeyWonOutsiderPoints": 5
+                }
+              },
+              "market": {
+                "engine": "market",
+                "score": 50,
+                "confidence": "Medium",
+                "reasons": [
+                  "Market Rank 9",
+                  "Odds 22/1"
+                ],
+                "metrics": {
+                  "rank": 9,
+                  "odds": "22/1",
+                  "decimal_odds": 23,
+                  "favourite": false,
+                  "runners_with_prices": 11
+                }
+              },
+              "verdict": {
+                "engine": "verdict",
+                "score": 40,
+                "confidence": "Low",
+                "reasons": [],
+                "metrics": {
+                  "mentioned": false,
+                  "analystRank": 0
+                }
+              }
+            },
+            "checklist_rating": 37.7,
+            "checklist_breakdown": {
+              "class": {
+                "points": 0,
+                "max": 3,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "No qualifying class history recorded"
+              },
+              "classChange": {
+                "points": 0,
+                "max": 0.25,
+                "answer": "Up",
+                "evidence": "5th, 13/03/2026, Class 4 → 3 today"
+              },
+              "tripChange": {
+                "points": 0,
+                "max": 0,
+                "answer": "Down",
+                "evidence": "-0.9f vs last run (20.8f → 19.9f)"
+              },
+              "recentForm": {
+                "points": 0.6,
+                "max": 3,
+                "answer": "Mid-field",
+                "evidence": "5th, 13/03/2026, finished 5th last time"
+              },
+              "speed": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "No speed figure in the last year for comparison"
+              },
+              "classDropRatingEdge": {
+                "points": 0,
+                "max": 1,
+                "answer": "No",
+                "evidence": "OR 115 vs highest in race 129 - not the field's top rating"
+              },
+              "draw": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null
+              },
+              "fitness": {
+                "points": 0,
+                "max": 1,
+                "answer": "No",
+                "evidence": "292 days since last run (13/03/2026)"
+              },
+              "firstTimeAids": {
+                "points": 1,
+                "max": 1,
+                "answer": "No",
+                "evidence": null
+              },
+              "jockey": {
+                "points": 1,
+                "max": 1,
+                "answer": "Yes",
+                "evidence": "1st, 19/03/2025, Sean Quinlan"
+              },
+              "jockeyForm": {
+                "points": 1,
+                "max": 1,
+                "answer": "Yes",
+                "evidence": "8 of 32 rides placed in the last 14 days"
+              },
+              "trainer": {
+                "points": 0,
+                "max": 1,
+                "answer": "No",
+                "evidence": "2 of 8 runners placed in the last 14 days"
+              },
+              "weightChange": {
+                "points": 0.25,
+                "max": 0.25,
+                "answer": "Down",
+                "evidence": "5th, 13/03/2026, 6lb less than last time"
+              },
+              "trainerCourse": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "Fewer than 10 runs at this course on record"
+              },
+              "jockeyCourse": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "Fewer than 10 runs at this course on record"
+              },
+              "jockeyTrainerCombo": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "Fewer than 10 runs recorded for this trainer-jockey pairing"
+              },
+              "jockeyOnDebutant": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null,
+                "note": "Not a debutant - see jockey/jockeyForm instead"
+              },
+              "marketMove": {
+                "points": 0,
+                "max": 1,
+                "answer": "Steady",
+                "evidence": "20/1 → 22/1 (24 snapshots)"
+              },
+              "winningMark": {
+                "points": 1,
+                "max": 1,
+                "answer": "Yes",
+                "evidence": "Currently rated 115, 4lb below best winning mark of 119"
+              },
+              "runningStyle": {
+                "points": 1,
+                "max": 1,
+                "answer": "Stays On",
+                "evidence": "2 stayed-on, 1 faded, of last 3 classifiable runs"
+              },
+              "beatenFavourite": {
+                "points": 0,
+                "max": 0,
+                "answer": "N/A",
+                "evidence": null
+              }
+            },
+            "rated_weight_advantage": {
+              "runnerOR": 115,
+              "medianOR": 120,
+              "declaredWeight": 154,
+              "jockeyClaim": 0,
+              "effectiveWeight": 154,
+              "medianEffectiveWeight": 156,
+              "orAdvantage": -5,
+              "weightAdvantage": 2,
+              "combined": -3
+            },
+            "checklist_points": "5.85/15.5",
+            "checklist_earned_points": 5.85,
+            "stat_rating": 16.44,
+            "meta_rating": 4.73,
+            "trainer_trend": "hot",
+            "form_chance": 0.039,
+            "form_facts": {
+              "runs": 17,
+              "wins": 5,
+              "lastPos": 5,
+              "lastRunners": 7,
+              "daysOff": 292,
+              "course": [
+                2,
+                2
+              ],
+              "dist": [
+                5,
+                15
+              ],
+              "going": [
+                5,
+                15
+              ],
+              "cd": true,
+              "type": "Chase",
+              "typeWins": 3,
+              "lastClass": 4,
+              "todayClass": 3,
+              "or": 119
+            }
+          },
+          {
             "name": "LURON D'OUDAIRIES",
             "id": 1187311,
             "formsummary": "P4-64P3",
@@ -20744,7 +21734,7 @@
             "checklist_points": "7.05/16.5",
             "checklist_earned_points": 7.05,
             "stat_rating": 11.91,
-            "meta_rating": 9.26,
+            "meta_rating": 8.48,
             "trainer_trend": "flat",
             "form_chance": 0.098,
             "form_facts": {
@@ -20774,996 +21764,6 @@
             }
           },
           {
-            "name": "YEALAND",
-            "id": 1097965,
-            "formsummary": "31132/5-",
-            "official_no": 9,
-            "draw": "",
-            "weight": "11-0",
-            "age": 7,
-            "foaled": "2019-04-10",
-            "sex": "g",
-            "trainer": "G Hanmer",
-            "trainer_id": 2161,
-            "jockey": "Sean Quinlan",
-            "jockey_id": 729,
-            "jockey_claim": 0,
-            "current_class": "3",
-            "ride_status": "RUNNER",
-            "current_odds": "25/1",
-            "historical_odds": [],
-            "race_history_stats": [
-              {
-                "type": "CourseDistance",
-                "value": "1"
-              }
-            ],
-            "horse_lifetime_stats": [],
-            "medication": [],
-            "insights": [],
-            "past_results": [
-              {
-                "date": "2026-03-13",
-                "pos": 5,
-                "win": false,
-                "place": false,
-                "runners": 7,
-                "course": "Doncaster",
-                "course_code": "DON",
-                "dist": "2m 4f 181y",
-                "distance_furlongs": 20.82,
-                "class": 4,
-                "weight": 160,
-                "weight_st": "11-6",
-                "going": "Good to Soft",
-                "odds": "11/2",
-                "draw": null,
-                "official_rating": 112,
-                "bha": 112,
-                "trainer": "G Hanmer",
-                "trainer_id": 2161,
-                "jockey": "Benjamin Macey",
-                "jockey_id": 33244,
-                "ride_description": "Prominent, outpaced and lost ground 3 out, detached before 2 out, weakened before last",
-                "beaten_lengths": "11l",
-                "beaten_to_winner": 23.5,
-                "race_id": 907614,
-                "race_name": "Virgin Bet Handicap Hurdle",
-                "position_in_market": 5,
-                "favourite": false,
-                "race_type": "Hurdle",
-                "handicap": true,
-                "novice": false,
-                "mares": false,
-                "prize": 4066,
-                "days_since_previous_run": 335
-              },
-              {
-                "date": "2025-04-12",
-                "pos": 2,
-                "win": false,
-                "place": true,
-                "runners": 5,
-                "course": "Bangor-on-Dee",
-                "course_code": "BAN",
-                "dist": "2m 4f 72y",
-                "distance_furlongs": 20.33,
-                "class": 4,
-                "weight": 168,
-                "weight_st": "12-0",
-                "going": "Good",
-                "odds": "5/2",
-                "draw": null,
-                "official_rating": 119,
-                "bha": 119,
-                "trainer": "J Candlish",
-                "trainer_id": 170,
-                "jockey": "Darragh O'Keeffe",
-                "jockey_id": 24535,
-                "ride_description": "Tracked front pair, ridden and lost position 3 out, rallied 2 out, disputing 2nd when switched left approaching last, stayed on and every chance run-in, no extra closing stages",
-                "beaten_lengths": "1 1/2 length",
-                "beaten_to_winner": 1.5,
-                "race_id": 852839,
-                "race_name": "Weatherbys nhstallions.co.uk Handicap Chase (GBB Race)",
-                "position_in_market": 2,
-                "favourite": false,
-                "race_type": "Chase",
-                "handicap": true,
-                "novice": false,
-                "mares": false,
-                "prize": 6337,
-                "days_since_previous_run": 20
-              },
-              {
-                "date": "2025-03-23",
-                "pos": 3,
-                "win": false,
-                "place": true,
-                "runners": 9,
-                "course": "Carlisle",
-                "course_code": "CAR",
-                "dist": "2m 3f 210y",
-                "distance_furlongs": 19.95,
-                "class": 2,
-                "weight": 157,
-                "weight_st": "11-3",
-                "going": "Good (Good to Soft in places)",
-                "odds": "10/3",
-                "draw": null,
-                "official_rating": 119,
-                "bha": 119,
-                "trainer": "J Candlish",
-                "trainer_id": 170,
-                "jockey": "Sean Quinlan",
-                "jockey_id": 729,
-                "ride_description": "Mid-division, not fluent 2nd, awkward 4 out and pushed along, ridden before last, kept on run-in, never threatened",
-                "beaten_lengths": "5 1/2l",
-                "beaten_to_winner": null,
-                "race_id": 849183,
-                "race_name": "Racing Post Go North Monet's Garden Series Final Handicap Chase (GBB Race)",
-                "position_in_market": 1,
-                "favourite": true,
-                "race_type": "Chase",
-                "handicap": true,
-                "novice": false,
-                "mares": false,
-                "prize": 15432,
-                "days_since_previous_run": 4
-              },
-              {
-                "date": "2025-03-19",
-                "pos": 1,
-                "win": true,
-                "place": true,
-                "runners": 1,
-                "course": "Haydock",
-                "course_code": "HAY",
-                "dist": "2m 3f 203y",
-                "distance_furlongs": 19.92,
-                "class": 3,
-                "weight": 149,
-                "weight_st": "10-9",
-                "going": "Good (Good to Soft in places)",
-                "odds": "11/8",
-                "draw": null,
-                "official_rating": 119,
-                "bha": 119,
-                "trainer": "J Candlish",
-                "trainer_id": 170,
-                "jockey": "Sean Quinlan",
-                "jockey_id": 729,
-                "ride_description": "Walkover",
-                "beaten_lengths": "null",
-                "beaten_to_winner": 0,
-                "race_id": 848613,
-                "race_name": "Racing To School Novices' Limited Handicap Chase (GBB Race)",
-                "position_in_market": "null",
-                "favourite": false,
-                "race_type": "Chase",
-                "handicap": true,
-                "novice": true,
-                "mares": false,
-                "prize": 7922,
-                "days_since_previous_run": 34
-              },
-              {
-                "date": "2025-02-13",
-                "pos": 1,
-                "win": true,
-                "place": true,
-                "runners": 5,
-                "course": "Newcastle",
-                "course_code": "NCL",
-                "dist": "2m 4f 19y",
-                "distance_furlongs": 20.09,
-                "class": 4,
-                "weight": 166,
-                "weight_st": "11-12",
-                "going": "Good to Soft (Soft in places)",
-                "odds": "13/8",
-                "draw": null,
-                "official_rating": 116,
-                "bha": 116,
-                "trainer": "J Candlish",
-                "trainer_id": 170,
-                "jockey": "Sean Quinlan",
-                "jockey_id": 729,
-                "ride_description": "Held up behind leaders, not fluent 9th, mistake next, went 2nd after 3 out, not fluent 2 out, stayed on well flat, led close home",
-                "beaten_lengths": "null",
-                "beaten_to_winner": 0,
-                "race_id": 843469,
-                "race_name": "LiveScore Bet Best Odds Daily Novices' Handicap Chase (GBB Race)",
-                "position_in_market": 1,
-                "favourite": true,
-                "race_type": "Chase",
-                "handicap": true,
-                "novice": true,
-                "mares": false,
-                "prize": 4700,
-                "days_since_previous_run": 20
-              },
-              {
-                "date": "2025-01-24",
-                "pos": 3,
-                "win": false,
-                "place": true,
-                "runners": 8,
-                "course": "Doncaster",
-                "course_code": "DON",
-                "dist": "2m 3f 31y",
-                "distance_furlongs": 19.14,
-                "class": 4,
-                "weight": 167,
-                "weight_st": "11-13",
-                "going": "Good to Soft (Good in places)",
-                "odds": "7/2",
-                "draw": null,
-                "official_rating": 116,
-                "bha": 116,
-                "trainer": "J Candlish",
-                "trainer_id": 170,
-                "jockey": "Sean Quinlan",
-                "jockey_id": 729,
-                "ride_description": "Held up in rear, not always fluent, headway 4 out, bumped 3 out, went 3rd 2 out, no impression, kept on",
-                "beaten_lengths": "1 3/4 length",
-                "beaten_to_winner": null,
-                "race_id": 840879,
-                "race_name": "LiveScore Bet Best Odds Daily Novices' Handicap Chase (GBB Race)",
-                "position_in_market": 1,
-                "favourite": true,
-                "race_type": "Chase",
-                "handicap": true,
-                "novice": true,
-                "mares": false,
-                "prize": 5281,
-                "days_since_previous_run": 29
-              },
-              {
-                "date": "2024-12-26",
-                "pos": 2,
-                "win": false,
-                "place": true,
-                "runners": 8,
-                "course": "Sedgefield",
-                "course_code": "SED",
-                "dist": "2m 3f 65y",
-                "distance_furlongs": 19.3,
-                "class": 4,
-                "weight": 168,
-                "weight_st": "12-0",
-                "going": "Good to Soft (Good in places)",
-                "odds": "13/8",
-                "draw": null,
-                "official_rating": 115,
-                "bha": 115,
-                "trainer": "J Candlish",
-                "trainer_id": 170,
-                "jockey": "Sean Quinlan",
-                "jockey_id": 729,
-                "ride_description": "Held up towards rear, headway from 9th, went third home turn, ridden when not fluent 2 out, rallied and chased leader before last, kept on but always held run-in",
-                "beaten_lengths": "2l",
-                "beaten_to_winner": 2,
-                "race_id": 836155,
-                "race_name": "Fairlight Studios Merry Christmas To All Handicap Chase",
-                "position_in_market": 1,
-                "favourite": true,
-                "race_type": "Chase",
-                "handicap": true,
-                "novice": false,
-                "mares": false,
-                "prize": 4700,
-                "days_since_previous_run": 13
-              },
-              {
-                "date": "2024-12-13",
-                "pos": 1,
-                "win": true,
-                "place": true,
-                "runners": 8,
-                "course": "Doncaster",
-                "course_code": "DON",
-                "dist": "2m 4f 115y",
-                "distance_furlongs": 20.52,
-                "class": 4,
-                "weight": 157,
-                "weight_st": "11-3",
-                "going": "Good to Soft (Good in places)",
-                "odds": "9/2",
-                "draw": null,
-                "official_rating": 111,
-                "bha": 111,
-                "trainer": "J Candlish",
-                "trainer_id": 170,
-                "jockey": "Sean Quinlan",
-                "jockey_id": 729,
-                "ride_description": "In rear, pushed along 4 out, ridden and steady headway from 3 out, went 4th 2 out, pressed leaders last, soon led run-in and stayed on well",
-                "beaten_lengths": "null",
-                "beaten_to_winner": 0,
-                "race_id": 834140,
-                "race_name": "Grace And Dotty Handicap Chase",
-                "position_in_market": 3,
-                "favourite": false,
-                "race_type": "Chase",
-                "handicap": true,
-                "novice": false,
-                "mares": false,
-                "prize": 4700,
-                "days_since_previous_run": 19
-              },
-              {
-                "date": "2024-11-24",
-                "pos": 6,
-                "win": false,
-                "place": false,
-                "runners": 7,
-                "course": "Uttoxeter",
-                "course_code": "UTT",
-                "dist": "2m 3f 207y",
-                "distance_furlongs": 19.94,
-                "class": 4,
-                "weight": 160,
-                "weight_st": "11-6",
-                "going": "Soft",
-                "odds": "5/1",
-                "draw": null,
-                "official_rating": 112,
-                "bha": 112,
-                "trainer": "J Candlish",
-                "trainer_id": 170,
-                "jockey": "Sean Quinlan",
-                "jockey_id": 729,
-                "ride_description": "Mid-division, hit 6th, outpaced 3 out, well beaten 2 out",
-                "beaten_lengths": "1 1/4 length",
-                "beaten_to_winner": null,
-                "race_id": 831004,
-                "race_name": "Paul Webb Sexagesimal Handicap Hurdle",
-                "position_in_market": 3,
-                "favourite": false,
-                "race_type": "Hurdle",
-                "handicap": true,
-                "novice": false,
-                "mares": false,
-                "prize": 4066,
-                "days_since_previous_run": 218
-              },
-              {
-                "date": "2024-04-20",
-                "pos": 3,
-                "win": false,
-                "place": true,
-                "runners": 11,
-                "course": "Bangor-on-Dee",
-                "course_code": "BAN",
-                "dist": "2m 3f 123y",
-                "distance_furlongs": 19.56,
-                "class": 4,
-                "weight": 170,
-                "weight_st": "12-2",
-                "going": "Soft (Good To Soft In Places)",
-                "odds": "9/2",
-                "draw": null,
-                "official_rating": 112,
-                "bha": 112,
-                "trainer": "J Candlish",
-                "trainer_id": 170,
-                "jockey": "Luke Scott",
-                "jockey_id": 27096,
-                "ride_description": "Off the pace towards rear, headway before 2 out, stayed on into never nearer 3rd towards finish",
-                "beaten_lengths": "3 3/4l",
-                "beaten_to_winner": null,
-                "race_id": 793205,
-                "race_name": "weatherbysshop.co.uk Handicap Hurdle",
-                "position_in_market": 2,
-                "favourite": false,
-                "race_type": "Hurdle",
-                "handicap": true,
-                "novice": false,
-                "mares": false,
-                "prize": 5281,
-                "days_since_previous_run": 31
-              },
-              {
-                "date": "2024-03-20",
-                "pos": 1,
-                "win": true,
-                "place": true,
-                "runners": 8,
-                "course": "Haydock",
-                "course_code": "HAY",
-                "dist": "2m 2f 191y",
-                "distance_furlongs": 18.87,
-                "class": 4,
-                "weight": 155,
-                "weight_st": "11-1",
-                "going": "Soft",
-                "odds": "5/2",
-                "draw": null,
-                "official_rating": 106,
-                "bha": 106,
-                "trainer": "J Candlish",
-                "trainer_id": 170,
-                "jockey": "Sean Quinlan",
-                "jockey_id": 729,
-                "ride_description": "Soon chasing leaders on inside, jumped right 1st, not fluent 7th, challenged 3 out, led 2 out, held on",
-                "beaten_lengths": "null",
-                "beaten_to_winner": 0,
-                "race_id": 788290,
-                "race_name": "Here's To Another Greyland 25 Years Handicap Hurdle",
-                "position_in_market": 2,
-                "favourite": false,
-                "race_type": "Hurdle",
-                "handicap": true,
-                "novice": false,
-                "mares": false,
-                "prize": 6337,
-                "days_since_previous_run": 13
-              },
-              {
-                "date": "2024-03-07",
-                "pos": 5,
-                "win": false,
-                "place": false,
-                "runners": 12,
-                "course": "Carlisle",
-                "course_code": "CAR",
-                "dist": "2m 3f 61y",
-                "distance_furlongs": 19.28,
-                "class": 4,
-                "weight": 164,
-                "weight_st": "11-10",
-                "going": "Soft (Good to Soft in places)",
-                "odds": "6/4",
-                "draw": null,
-                "official_rating": 106,
-                "bha": 106,
-                "trainer": "J Candlish",
-                "trainer_id": 170,
-                "jockey": "Gearoid Harney",
-                "jockey_id": 31317,
-                "ride_description": "Tracked leader, ridden 2 out, weakened flat",
-                "beaten_lengths": "4 1/4l",
-                "beaten_to_winner": null,
-                "race_id": 786347,
-                "race_name": "Racing TV 'Hands And Heels' Handicap Hurdle (Conditional Jockeys' And Amateur Riders')",
-                "position_in_market": 1,
-                "favourite": true,
-                "race_type": "Hurdle",
-                "handicap": true,
-                "novice": false,
-                "mares": false,
-                "prize": 5281,
-                "days_since_previous_run": 21
-              },
-              {
-                "date": "2024-02-15",
-                "pos": 2,
-                "win": false,
-                "place": true,
-                "runners": 9,
-                "course": "Newcastle",
-                "course_code": "NCL",
-                "dist": "2m 4f 62y",
-                "distance_furlongs": 20.28,
-                "class": 4,
-                "weight": 162,
-                "weight_st": "11-8",
-                "going": "Heavy",
-                "odds": "2/1",
-                "draw": null,
-                "official_rating": 103,
-                "bha": 103,
-                "trainer": "J Candlish",
-                "trainer_id": 170,
-                "jockey": "Sean Quinlan",
-                "jockey_id": 729,
-                "ride_description": "Mid-division, disputed 3rd before 3 out, pushed along before 2 out where not fluent, ridden before last, chased winner run-in, no impression",
-                "beaten_lengths": "3 1/4l",
-                "beaten_to_winner": 3.25,
-                "race_id": 783104,
-                "race_name": "QuinnBet Best Odds Guaranteed Handicap Hurdle",
-                "position_in_market": 1,
-                "favourite": true,
-                "race_type": "Hurdle",
-                "handicap": true,
-                "novice": false,
-                "mares": false,
-                "prize": 4066,
-                "days_since_previous_run": 40
-              },
-              {
-                "date": "2024-01-06",
-                "pos": 1,
-                "win": true,
-                "place": true,
-                "runners": 9,
-                "course": "Newcastle",
-                "course_code": "NCL",
-                "dist": "2m 4f 62y",
-                "distance_furlongs": 20.28,
-                "class": 5,
-                "weight": 159,
-                "weight_st": "11-5",
-                "going": "Soft (Heavy in places)",
-                "odds": "15/8",
-                "draw": null,
-                "official_rating": 96,
-                "bha": 96,
-                "trainer": "J Candlish",
-                "trainer_id": 170,
-                "jockey": "Sean Quinlan",
-                "jockey_id": 729,
-                "ride_description": "Mid-division on inside, closed 3 out, challenged 2 out, soon led, edged right towards finish, driven out",
-                "beaten_lengths": "null",
-                "beaten_to_winner": 0,
-                "race_id": 777113,
-                "race_name": "quinnbet.com Handicap Hurdle",
-                "position_in_market": 1,
-                "favourite": true,
-                "race_type": "Hurdle",
-                "handicap": true,
-                "novice": false,
-                "mares": false,
-                "prize": 3248,
-                "days_since_previous_run": 22
-              },
-              {
-                "date": "2023-12-15",
-                "pos": 4,
-                "win": false,
-                "place": false,
-                "runners": 10,
-                "course": "Bangor-on-Dee",
-                "course_code": "BAN",
-                "dist": "2m",
-                "distance_furlongs": 16,
-                "class": 4,
-                "weight": 154,
-                "weight_st": "11-0",
-                "going": "Heavy",
-                "odds": "8/1",
-                "draw": null,
-                "official_rating": "null",
-                "bha": "null",
-                "trainer": "J Candlish",
-                "trainer_id": 170,
-                "jockey": "Sean Quinlan",
-                "jockey_id": 729,
-                "ride_description": "Held up in midfield, travelling okay 3 out, soon ridden, no impression 2 out, kept on same pace approaching last, stayed into 4th near finish",
-                "beaten_lengths": "3 1/2l",
-                "beaten_to_winner": null,
-                "race_id": 773830,
-                "race_name": "Corbettsports Novices' Hurdle (GBB Race)",
-                "position_in_market": 4,
-                "favourite": false,
-                "race_type": "Hurdle",
-                "handicap": false,
-                "novice": true,
-                "mares": false,
-                "prize": 4225,
-                "days_since_previous_run": 40
-              },
-              {
-                "date": "2023-11-05",
-                "pos": 5,
-                "win": false,
-                "place": false,
-                "runners": 11,
-                "course": "Carlisle",
-                "course_code": "CAR",
-                "dist": "2m 3f 218y",
-                "distance_furlongs": 19.99,
-                "class": 4,
-                "weight": 153,
-                "weight_st": "10-13",
-                "going": "Soft",
-                "odds": "12/1",
-                "draw": null,
-                "official_rating": "null",
-                "bha": "null",
-                "trainer": "J Candlish",
-                "trainer_id": 170,
-                "jockey": "Sean Quinlan",
-                "jockey_id": 729,
-                "ride_description": "Towards rear, ridden and some headway 4 out, never on terms",
-                "beaten_lengths": "17l",
-                "beaten_to_winner": null,
-                "race_id": 767069,
-                "race_name": "Beaumont Novices' Hurdle (GBB Race)",
-                "position_in_market": 5,
-                "favourite": false,
-                "race_type": "Hurdle",
-                "handicap": false,
-                "novice": true,
-                "mares": false,
-                "prize": 4955,
-                "days_since_previous_run": 204
-              },
-              {
-                "date": "2023-04-15",
-                "pos": 2,
-                "win": false,
-                "place": true,
-                "runners": 6,
-                "course": "Chepstow",
-                "course_code": "CHP",
-                "dist": "2m",
-                "distance_furlongs": 16,
-                "class": 4,
-                "weight": 154,
-                "weight_st": "11-0",
-                "going": "Soft",
-                "odds": "7/2",
-                "draw": null,
-                "official_rating": "null",
-                "bha": "null",
-                "trainer": "J Candlish",
-                "trainer_id": 170,
-                "jockey": "Sean Quinlan",
-                "jockey_id": 729,
-                "ride_description": "Held up in last, shaken up to improve after 4 out, went third shaken up approaching 3 out, ridden along in second 2 out, edged left under pressure approaching last where not fluent, ran on but no match for winner",
-                "beaten_lengths": "6l",
-                "beaten_to_winner": 6,
-                "race_id": 733042,
-                "race_name": "DragonBet The Bookmaker Of Wales Junior 'National Hunt' Hurdle (GBB Race)",
-                "position_in_market": 3,
-                "favourite": false,
-                "race_type": "Hurdle",
-                "handicap": false,
-                "novice": false,
-                "mares": false,
-                "prize": 4383,
-                "days_since_previous_run": null
-              }
-            ],
-            "is_unexposed": false,
-            "silk_url": "https://www.sportinglife.com/images/silks/20261230hdo134509.png",
-            "headgear": [
-              {
-                "symbol": "p",
-                "name": "Cheek pieces",
-                "count": 3
-              }
-            ],
-            "race_course": "Haydock",
-            "race_going": "Good to Soft (Soft in places)",
-            "race_distance": "2m 3f 203y",
-            "race_time": "13:45",
-            "race_class": "3",
-            "race_id": 955519,
-            "non_runner": false,
-            "or_today": 115,
-            "timeform_stars": 3,
-            "historical_runs": 17,
-            "days_since_run": 292,
-            "last_run_date_used": "2026-03-13",
-            "history": {
-              "averageOR": 116,
-              "wins": 5,
-              "places": 7,
-              "averageFinish": 2.8,
-              "daysSinceRun": 292
-            },
-            "form": {
-              "raw": "31132/5-",
-              "runs": 6,
-              "wins": 2,
-              "places": 3,
-              "strikeRate": 33,
-              "placeRate": 83,
-              "nonFinishers": 0,
-              "lastRun": 5,
-              "trend": "Declining",
-              "momentum": 73,
-              "consistency": 85,
-              "positions": [
-                5,
-                2,
-                3,
-                1,
-                1,
-                3
-              ]
-            },
-            "speed_figure": null,
-            "horse_profile": {
-              "running_style": "HELD_UP",
-              "running_style_confidence": 62,
-              "style_scores": {
-                "LEADER": 20,
-                "PROMINENT": 11,
-                "MIDFIELD": 15,
-                "HELD_UP": 76,
-                "UNKNOWN": 0
-              },
-              "style_distribution": {
-                "LEADER": 16,
-                "PROMINENT": 9,
-                "MIDFIELD": 12,
-                "HELD_UP": 62
-              },
-              "sample_size": 17
-            },
-            "v2_score": 55.4,
-            "power_rating": 55.4,
-            "confidence": 40,
-            "confidence_grade": "CAUTIOUS",
-            "rating_breakdown": {
-              "form": {
-                "score": 69,
-                "weight": 0.3,
-                "weighted": 20.7
-              },
-              "context": {
-                "score": 78,
-                "weight": 0.15,
-                "weighted": 11.7
-              },
-              "market": {
-                "score": 45,
-                "weight": 0.2,
-                "weighted": 9
-              },
-              "verdict": {
-                "score": 40,
-                "weight": 0.35,
-                "weighted": 14
-              },
-              "stars": {
-                "score": 60,
-                "weight": 4,
-                "weighted": 0,
-                "stars": 3
-              }
-            },
-            "engine_details": {
-              "form": {
-                "engine": "form",
-                "score": 69,
-                "confidence": "High",
-                "reasons": [
-                  "Recent form: 31132/5-"
-                ],
-                "metrics": {
-                  "runs": 6,
-                  "wins": 2,
-                  "places": 3,
-                  "strikeRate": 33,
-                  "placeRate": 83,
-                  "trend": "Declining",
-                  "momentum": 73,
-                  "consistency": 85,
-                  "nonFinishers": 0
-                }
-              },
-              "context": {
-                "engine": "context",
-                "score": 78,
-                "confidence": "High",
-                "reasons": [
-                  "Average OR 116",
-                  "5 wins",
-                  "7 places",
-                  "Average finish 2.8",
-                  "Ran 292 days ago",
-                  "Booked jockey previously won on this horse (market rank 10)"
-                ],
-                "metrics": {
-                  "averageOR": 116,
-                  "wins": 5,
-                  "places": 7,
-                  "averageFinish": 2.8,
-                  "daysSinceRun": 292,
-                  "trainerFormPoints": 0,
-                  "jockeyOnDebutantPoints": 0,
-                  "jockeyWonOutsiderPoints": 5
-                }
-              },
-              "market": {
-                "engine": "market",
-                "score": 45,
-                "confidence": "Medium",
-                "reasons": [
-                  "Market Rank 10",
-                  "Odds 25/1"
-                ],
-                "metrics": {
-                  "rank": 10,
-                  "odds": "25/1",
-                  "decimal_odds": 26,
-                  "favourite": false,
-                  "runners_with_prices": 11
-                }
-              },
-              "verdict": {
-                "engine": "verdict",
-                "score": 40,
-                "confidence": "Low",
-                "reasons": [],
-                "metrics": {
-                  "mentioned": false,
-                  "analystRank": 0
-                }
-              }
-            },
-            "checklist_rating": 37.7,
-            "checklist_breakdown": {
-              "class": {
-                "points": 0,
-                "max": 3,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "No qualifying class history recorded"
-              },
-              "classChange": {
-                "points": 0,
-                "max": 0.25,
-                "answer": "Up",
-                "evidence": "5th, 13/03/2026, Class 4 → 3 today"
-              },
-              "tripChange": {
-                "points": 0,
-                "max": 0,
-                "answer": "Down",
-                "evidence": "-0.9f vs last run (20.8f → 19.9f)"
-              },
-              "recentForm": {
-                "points": 0.6,
-                "max": 3,
-                "answer": "Mid-field",
-                "evidence": "5th, 13/03/2026, finished 5th last time"
-              },
-              "speed": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "No speed figure in the last year for comparison"
-              },
-              "classDropRatingEdge": {
-                "points": 0,
-                "max": 1,
-                "answer": "No",
-                "evidence": "OR 115 vs highest in race 129 - not the field's top rating"
-              },
-              "draw": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null
-              },
-              "fitness": {
-                "points": 0,
-                "max": 1,
-                "answer": "No",
-                "evidence": "292 days since last run (13/03/2026)"
-              },
-              "firstTimeAids": {
-                "points": 1,
-                "max": 1,
-                "answer": "No",
-                "evidence": null
-              },
-              "jockey": {
-                "points": 1,
-                "max": 1,
-                "answer": "Yes",
-                "evidence": "1st, 19/03/2025, Sean Quinlan"
-              },
-              "jockeyForm": {
-                "points": 1,
-                "max": 1,
-                "answer": "Yes",
-                "evidence": "8 of 32 rides placed in the last 14 days"
-              },
-              "trainer": {
-                "points": 0,
-                "max": 1,
-                "answer": "No",
-                "evidence": "2 of 8 runners placed in the last 14 days"
-              },
-              "weightChange": {
-                "points": 0.25,
-                "max": 0.25,
-                "answer": "Down",
-                "evidence": "5th, 13/03/2026, 6lb less than last time"
-              },
-              "trainerCourse": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "Fewer than 10 runs at this course on record"
-              },
-              "jockeyCourse": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "Fewer than 10 runs at this course on record"
-              },
-              "jockeyTrainerCombo": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "Fewer than 10 runs recorded for this trainer-jockey pairing"
-              },
-              "jockeyOnDebutant": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null,
-                "note": "Not a debutant - see jockey/jockeyForm instead"
-              },
-              "marketMove": {
-                "points": 0,
-                "max": 1,
-                "answer": "Drifter",
-                "evidence": "20/1 → 25/1 (24 snapshots)"
-              },
-              "winningMark": {
-                "points": 1,
-                "max": 1,
-                "answer": "Yes",
-                "evidence": "Currently rated 115, 4lb below best winning mark of 119"
-              },
-              "runningStyle": {
-                "points": 1,
-                "max": 1,
-                "answer": "Stays On",
-                "evidence": "2 stayed-on, 1 faded, of last 3 classifiable runs"
-              },
-              "beatenFavourite": {
-                "points": 0,
-                "max": 0,
-                "answer": "N/A",
-                "evidence": null
-              }
-            },
-            "rated_weight_advantage": {
-              "runnerOR": 115,
-              "medianOR": 120,
-              "declaredWeight": 154,
-              "jockeyClaim": 0,
-              "effectiveWeight": 154,
-              "medianEffectiveWeight": 156,
-              "orAdvantage": -5,
-              "weightAdvantage": 2,
-              "combined": -3
-            },
-            "checklist_points": "5.85/15.5",
-            "checklist_earned_points": 5.85,
-            "stat_rating": 16.44,
-            "meta_rating": 3.8,
-            "trainer_trend": "hot",
-            "form_chance": 0.039,
-            "form_facts": {
-              "runs": 17,
-              "wins": 5,
-              "lastPos": 5,
-              "lastRunners": 7,
-              "daysOff": 292,
-              "course": [
-                2,
-                2
-              ],
-              "dist": [
-                5,
-                15
-              ],
-              "going": [
-                5,
-                15
-              ],
-              "cd": true,
-              "type": "Chase",
-              "typeWins": 3,
-              "lastClass": 4,
-              "todayClass": 3,
-              "or": 119
-            }
-          },
-          {
             "name": "RODNEY",
             "id": 1110893,
             "formsummary": "51112-8",
@@ -21780,7 +21780,7 @@
             "jockey_claim": 0,
             "current_class": "3",
             "ride_status": "RUNNER",
-            "current_odds": "17/2",
+            "current_odds": "8/1",
             "historical_odds": [],
             "race_history_stats": [
               {
@@ -22660,12 +22660,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 5",
-                  "Odds 17/2"
+                  "Odds 8/1"
                 ],
                 "metrics": {
                   "rank": 5,
-                  "odds": "17/2",
-                  "decimal_odds": 9.5,
+                  "odds": "8/1",
+                  "decimal_odds": 9,
                   "favourite": false,
                   "runners_with_prices": 11
                 }
@@ -22793,7 +22793,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Steamer",
-                "evidence": "10/1 → 17/2 (24 snapshots)"
+                "evidence": "10/1 → 8/1 (24 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -22874,7 +22874,7 @@
             "jockey_claim": 0,
             "current_class": "3",
             "ride_status": "RUNNER",
-            "current_odds": "22/1",
+            "current_odds": "25/1",
             "historical_odds": [],
             "race_history_stats": [
               {
@@ -24291,8 +24291,8 @@
               },
               "sample_size": 37
             },
-            "v2_score": 45.8,
-            "power_rating": 45.8,
+            "v2_score": 44.8,
+            "power_rating": 44.8,
             "confidence": 40,
             "confidence_grade": "CAUTIOUS",
             "rating_breakdown": {
@@ -24307,9 +24307,9 @@
                 "weighted": 11.25
               },
               "market": {
-                "score": 50,
+                "score": 45,
                 "weight": 0.2,
-                "weighted": 10
+                "weighted": 9
               },
               "verdict": {
                 "score": 40,
@@ -24352,7 +24352,7 @@
                   "5 wins",
                   "9 places",
                   "Ran 17 days ago",
-                  "Booked jockey previously won on this horse (market rank 9)"
+                  "Booked jockey previously won on this horse (market rank 10)"
                 ],
                 "metrics": {
                   "averageOR": 141,
@@ -24367,16 +24367,16 @@
               },
               "market": {
                 "engine": "market",
-                "score": 50,
+                "score": 45,
                 "confidence": "Medium",
                 "reasons": [
-                  "Market Rank 9",
-                  "Odds 22/1"
+                  "Market Rank 10",
+                  "Odds 25/1"
                 ],
                 "metrics": {
-                  "rank": 9,
-                  "odds": "22/1",
-                  "decimal_odds": 23,
+                  "rank": 10,
+                  "odds": "25/1",
+                  "decimal_odds": 26,
                   "favourite": false,
                   "runners_with_prices": 11
                 }
@@ -24504,7 +24504,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Steady",
-                "evidence": "25/1 → 22/1 (24 snapshots)"
+                "evidence": "25/1 → 25/1 (24 snapshots)"
               },
               "winningMark": {
                 "points": 1,
@@ -24539,7 +24539,7 @@
             "checklist_points": "6.1/17.5",
             "checklist_earned_points": 6.1,
             "stat_rating": 8.91,
-            "meta_rating": 3.36,
+            "meta_rating": 2.96,
             "trainer_trend": null,
             "form_chance": 0.044,
             "form_facts": {
@@ -25912,7 +25912,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "3/1",
+            "current_odds": "11/4",
             "historical_odds": [],
             "race_history_stats": [
               {
@@ -26210,13 +26210,13 @@
                 "confidence": "High",
                 "reasons": [
                   "Market Rank 1",
-                  "Odds 3/1",
+                  "Odds 11/4",
                   "Current favourite"
                 ],
                 "metrics": {
                   "rank": 1,
-                  "odds": "3/1",
-                  "decimal_odds": 4,
+                  "odds": "11/4",
+                  "decimal_odds": 3.75,
                   "favourite": true,
                   "runners_with_prices": 8
                 }
@@ -26344,7 +26344,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Steamer",
-                "evidence": "4/1 → 3/1 (24 snapshots)"
+                "evidence": "4/1 → 11/4 (24 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -29651,7 +29651,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "11/1",
+            "current_odds": "10/1",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -30089,12 +30089,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 6",
-                  "Odds 11/1"
+                  "Odds 10/1"
                 ],
                 "metrics": {
                   "rank": 6,
-                  "odds": "11/1",
-                  "decimal_odds": 12,
+                  "odds": "10/1",
+                  "decimal_odds": 11,
                   "favourite": false,
                   "runners_with_prices": 8
                 }
@@ -30221,8 +30221,8 @@
               "marketMove": {
                 "points": 0,
                 "max": 1,
-                "answer": "Drifter",
-                "evidence": "9/1 → 11/1 (24 snapshots)"
+                "answer": "Steady",
+                "evidence": "9/1 → 10/1 (24 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -31898,7 +31898,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "7/1",
+            "current_odds": "15/2",
             "historical_odds": [],
             "race_history_stats": [],
             "horse_lifetime_stats": [],
@@ -32196,12 +32196,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 5",
-                  "Odds 7/1"
+                  "Odds 15/2"
                 ],
                 "metrics": {
                   "rank": 5,
-                  "odds": "7/1",
-                  "decimal_odds": 8,
+                  "odds": "15/2",
+                  "decimal_odds": 8.5,
                   "favourite": false,
                   "runners_with_prices": 8
                 }
@@ -32329,7 +32329,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Steady",
-                "evidence": "15/2 → 7/1 (24 snapshots)"
+                "evidence": "15/2 → 15/2 (24 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -51640,7 +51640,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "10/3 → 4/1 (18 snapshots)"
+                "evidence": "10/3 → 4/1 (17 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -74684,7 +74684,7 @@
             "jockey_claim": 0,
             "current_class": "1",
             "ride_status": "RUNNER",
-            "current_odds": "1/1",
+            "current_odds": "5/4",
             "historical_odds": [],
             "race_history_stats": [
               {
@@ -75018,13 +75018,13 @@
                 "confidence": "High",
                 "reasons": [
                   "Market Rank 1",
-                  "Odds 1/1",
+                  "Odds 5/4",
                   "Current favourite"
                 ],
                 "metrics": {
                   "rank": 1,
-                  "odds": "1/1",
-                  "decimal_odds": 2,
+                  "odds": "5/4",
+                  "decimal_odds": 2.25,
                   "favourite": true,
                   "runners_with_prices": 6
                 }
@@ -75155,7 +75155,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Drifter",
-                "evidence": "4/7 → 1/1 (24 snapshots)"
+                "evidence": "4/7 → 5/4 (24 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -75236,7 +75236,7 @@
             "jockey_claim": 0,
             "current_class": "1",
             "ride_status": "RUNNER",
-            "current_odds": "10/3",
+            "current_odds": "7/2",
             "historical_odds": [],
             "race_history_stats": [
               {
@@ -75609,8 +75609,8 @@
               },
               "sample_size": 8
             },
-            "v2_score": 82.3,
-            "power_rating": 82.3,
+            "v2_score": 81,
+            "power_rating": 81,
             "confidence": 54,
             "confidence_grade": "MODERATE",
             "rating_breakdown": {
@@ -75625,9 +75625,9 @@
                 "weighted": 11.85
               },
               "market": {
-                "score": 92,
+                "score": 86,
                 "weight": 0.2,
-                "weighted": 18.4
+                "weighted": 17.2
               },
               "verdict": {
                 "score": 60,
@@ -75686,16 +75686,16 @@
               },
               "market": {
                 "engine": "market",
-                "score": 92,
+                "score": 86,
                 "confidence": "High",
                 "reasons": [
-                  "Market Rank 2",
-                  "Odds 10/3"
+                  "Market Rank 3",
+                  "Odds 7/2"
                 ],
                 "metrics": {
-                  "rank": 2,
-                  "odds": "10/3",
-                  "decimal_odds": 4.333333333333334,
+                  "rank": 3,
+                  "odds": "7/2",
+                  "decimal_odds": 4.5,
                   "favourite": false,
                   "runners_with_prices": 6
                 }
@@ -75825,7 +75825,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Steady",
-                "evidence": "10/3 → 10/3 (24 snapshots)"
+                "evidence": "10/3 → 7/2 (24 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -75861,7 +75861,7 @@
             "checklist_points": "10.65/17.5",
             "checklist_earned_points": 10.65,
             "stat_rating": 22.35,
-            "meta_rating": 16.65,
+            "meta_rating": 13.34,
             "trainer_trend": "cold",
             "form_chance": 0.232,
             "form_facts": {
@@ -76565,7 +76565,7 @@
             "jockey_claim": 0,
             "current_class": "1",
             "ride_status": "RUNNER",
-            "current_odds": "7/2",
+            "current_odds": "5/2",
             "historical_odds": [],
             "race_history_stats": [
               {
@@ -76861,8 +76861,8 @@
               },
               "sample_size": 6
             },
-            "v2_score": 66,
-            "power_rating": 66,
+            "v2_score": 67.2,
+            "power_rating": 67.2,
             "confidence": 54,
             "confidence_grade": "MODERATE",
             "rating_breakdown": {
@@ -76877,9 +76877,9 @@
                 "weighted": 10.8
               },
               "market": {
-                "score": 86,
+                "score": 92,
                 "weight": 0.2,
-                "weighted": 17.2
+                "weighted": 18.4
               },
               "verdict": {
                 "score": 40,
@@ -76938,16 +76938,16 @@
               },
               "market": {
                 "engine": "market",
-                "score": 86,
+                "score": 92,
                 "confidence": "High",
                 "reasons": [
-                  "Market Rank 3",
-                  "Odds 7/2"
+                  "Market Rank 2",
+                  "Odds 5/2"
                 ],
                 "metrics": {
-                  "rank": 3,
-                  "odds": "7/2",
-                  "decimal_odds": 4.5,
+                  "rank": 2,
+                  "odds": "5/2",
+                  "decimal_odds": 3.5,
                   "favourite": false,
                   "runners_with_prices": 6
                 }
@@ -77074,7 +77074,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Steamer",
-                "evidence": "9/2 → 7/2 (24 snapshots)"
+                "evidence": "9/2 → 5/2 (24 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -77109,7 +77109,7 @@
             "checklist_points": "9/18.5",
             "checklist_earned_points": 9,
             "stat_rating": 18.04,
-            "meta_rating": 8.87,
+            "meta_rating": 11.21,
             "trainer_trend": "flat",
             "form_chance": 0.175,
             "form_facts": {
@@ -77672,7 +77672,7 @@
             "jockey_claim": 0,
             "current_class": "1",
             "ride_status": "RUNNER",
-            "current_odds": "70/1",
+            "current_odds": "110/1",
             "historical_odds": [],
             "race_history_stats": [
               {
@@ -77975,12 +77975,12 @@
                 "confidence": "Medium",
                 "reasons": [
                   "Market Rank 6",
-                  "Odds 70/1"
+                  "Odds 110/1"
                 ],
                 "metrics": {
                   "rank": 6,
-                  "odds": "70/1",
-                  "decimal_odds": 71,
+                  "odds": "110/1",
+                  "decimal_odds": 111,
                   "favourite": false,
                   "runners_with_prices": 6
                 }
@@ -78109,7 +78109,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Steamer",
-                "evidence": "150/1 → 70/1 (24 snapshots)"
+                "evidence": "150/1 → 110/1 (24 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -123597,7 +123597,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "11/8",
+            "current_odds": "5/4",
             "historical_odds": [],
             "race_history_stats": [
               {
@@ -124444,13 +124444,13 @@
                 "confidence": "High",
                 "reasons": [
                   "Market Rank 1",
-                  "Odds 11/8",
+                  "Odds 5/4",
                   "Current favourite"
                 ],
                 "metrics": {
                   "rank": 1,
-                  "odds": "11/8",
-                  "decimal_odds": 2.375,
+                  "odds": "5/4",
+                  "decimal_odds": 2.25,
                   "favourite": true,
                   "runners_with_prices": 12
                 }
@@ -124580,7 +124580,7 @@
                 "points": 1,
                 "max": 1,
                 "answer": "Steamer",
-                "evidence": "2/1 → 11/8 (24 snapshots)"
+                "evidence": "2/1 → 5/4 (24 snapshots)"
               },
               "winningMark": {
                 "points": 0,
@@ -131233,7 +131233,7 @@
             "jockey_claim": 0,
             "current_class": "4",
             "ride_status": "RUNNER",
-            "current_odds": "4/1",
+            "current_odds": "7/2",
             "historical_odds": [],
             "race_history_stats": [
               {
@@ -132142,12 +132142,12 @@
                 "confidence": "High",
                 "reasons": [
                   "Market Rank 2",
-                  "Odds 4/1"
+                  "Odds 7/2"
                 ],
                 "metrics": {
                   "rank": 2,
-                  "odds": "4/1",
-                  "decimal_odds": 5,
+                  "odds": "7/2",
+                  "decimal_odds": 4.5,
                   "favourite": false,
                   "runners_with_prices": 12
                 }
@@ -132272,7 +132272,7 @@
                 "points": 0,
                 "max": 1,
                 "answer": "Steady",
-                "evidence": "4/1 → 4/1 (24 snapshots)"
+                "evidence": "4/1 → 7/2 (24 snapshots)"
               },
               "winningMark": {
                 "points": 0,
