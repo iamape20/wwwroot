@@ -6144,8 +6144,46 @@
       "pl": -1.89,
       "potAfter": 73.92,
       "settledAt": "2026-12-30T15:40:58.448Z"
+    },
+    {
+      "id": "2026-12-30|Newcastle|18:25|TRIP|KEOGIE",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-12-30",
+      "course": "Newcastle",
+      "time": "18:25",
+      "horse": "KEOGIE",
+      "decidedAt": "2026-12-30T18:10:50.059Z",
+      "minutesBeforeOff": 14,
+      "potBefore": 73.92,
+      "claude": {
+        "action": "skip",
+        "reason": "Not a real drop: the last run was over this same course and distance."
+      },
+      "eventId": "35250098152501023",
+      "marketId": "35250098237605023",
+      "runnerId": "35250098238411023",
+      "price": 5.8,
+      "available": 88.76,
+      "lay": 5.9,
+      "depth": [
+        [
+          5.8,
+          88.76
+        ],
+        [
+          5.7,
+          471.57
+        ],
+        [
+          5.6,
+          196.22
+        ]
+      ],
+      "status": "skipped",
+      "reason": "Claude decided not to bet: Not a real drop: the last run was over this same course and distance."
     }
   ],
-  "updatedAt": "2026-12-30T18:00:45.260Z",
+  "updatedAt": "2026-12-30T18:10:50.059Z",
   "bankPeak": 109.65222
 }
