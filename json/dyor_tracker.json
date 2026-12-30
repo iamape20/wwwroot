@@ -39055,10 +39055,18 @@
       "fav": {
         "horse": "TITAINIUM",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-30T15:10:55.483Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-30|Haydock|15:28",
@@ -39074,10 +39082,14 @@
       "fav": {
         "horse": "STATIC",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "15/8"
       },
       "recordedAt": "2026-12-30T15:21:04.220Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "15/8"
     },
     {
       "id": "2026-12-30|Taunton|15:45",
@@ -39097,21 +39109,40 @@
       },
       "recordedAt": "2026-12-30T15:30:57.202Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-30|Newcastle|15:55",
+      "date": "2026-12-30",
+      "course": "Newcastle",
+      "time": "15:55",
+      "horse": "HUWA BAREE",
+      "price": "7/1",
+      "runners": 9,
+      "liveHorse": "ONE FLASH",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "ONE FLASH",
+        "price": "11/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-30T15:41:00.775Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1421,
+    "recorded": 1422,
     "pick": {
-      "settled": 1413,
+      "settled": 1414,
       "won": 286,
-      "pl": -259.36,
+      "pl": -260.36,
       "roi": -18.4
     },
     "favourite": {
-      "settled": 1410,
+      "settled": 1411,
       "won": 484,
-      "pl": -70.37,
-      "roi": -5
+      "pl": -71.37,
+      "roi": -5.1
     },
     "agree": {
       "settled": 417,
@@ -39120,10 +39151,10 @@
       "roi": -3.5
     },
     "disagree": {
-      "settled": 996,
+      "settled": 997,
       "won": 124,
-      "pl": -244.82,
-      "roi": -24.6
+      "pl": -245.82,
+      "roi": -24.7
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
