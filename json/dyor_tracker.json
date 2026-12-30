@@ -38768,10 +38768,18 @@
       "fav": {
         "horse": "GYPSY BEAT",
         "price": "11/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-30T12:21:03.507Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "8/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-30|Haydock|12:45",
@@ -38791,21 +38799,40 @@
       },
       "recordedAt": "2026-12-30T12:31:06.460Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-30|Taunton|13:00",
+      "date": "2026-12-30",
+      "course": "Taunton",
+      "time": "13:00",
+      "horse": "SKEETER ROCK",
+      "price": "3/1",
+      "runners": 13,
+      "liveHorse": "MOORE BRION",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MOORE BRION",
+        "price": "8/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-30T12:51:08.765Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1409,
+    "recorded": 1410,
     "pick": {
-      "settled": 1403,
+      "settled": 1404,
       "won": 286,
-      "pl": -249.36,
+      "pl": -250.36,
       "roi": -17.8
     },
     "favourite": {
-      "settled": 1403,
+      "settled": 1404,
       "won": 484,
-      "pl": -63.37,
-      "roi": -4.5
+      "pl": -64.37,
+      "roi": -4.6
     },
     "agree": {
       "settled": 415,
@@ -38814,9 +38841,9 @@
       "roi": -3
     },
     "disagree": {
-      "settled": 988,
+      "settled": 989,
       "won": 124,
-      "pl": -236.82,
+      "pl": -237.82,
       "roi": -24
     }
   },
