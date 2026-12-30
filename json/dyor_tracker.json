@@ -39105,10 +39105,16 @@
       "fav": {
         "horse": "POET LAUREATE",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "7/4"
       },
       "recordedAt": "2026-12-30T15:30:57.202Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-30|Newcastle|15:55",
@@ -39133,10 +39139,10 @@
   "stats": {
     "recorded": 1422,
     "pick": {
-      "settled": 1414,
+      "settled": 1415,
       "won": 286,
-      "pl": -260.36,
-      "roi": -18.4
+      "pl": -261.36,
+      "roi": -18.5
     },
     "favourite": {
       "settled": 1411,
@@ -39151,9 +39157,9 @@
       "roi": -3.5
     },
     "disagree": {
-      "settled": 997,
+      "settled": 998,
       "won": 124,
-      "pl": -245.82,
+      "pl": -246.82,
       "roi": -24.7
     }
   },
