@@ -38741,10 +38741,18 @@
       "fav": {
         "horse": "LOST FREQUENCIES",
         "price": "4/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-30T12:01:29.095Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-30|Taunton|12:30",
@@ -38764,21 +38772,40 @@
       },
       "recordedAt": "2026-12-30T12:21:03.507Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-30|Haydock|12:45",
+      "date": "2026-12-30",
+      "course": "Haydock",
+      "time": "12:45",
+      "horse": "A LIKEABLE ROGUE",
+      "price": "11/8",
+      "runners": 12,
+      "liveHorse": "A LIKEABLE ROGUE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "A LIKEABLE ROGUE",
+        "price": "11/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-30T12:31:06.460Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1408,
+    "recorded": 1409,
     "pick": {
-      "settled": 1402,
+      "settled": 1403,
       "won": 286,
-      "pl": -248.36,
-      "roi": -17.7
+      "pl": -249.36,
+      "roi": -17.8
     },
     "favourite": {
-      "settled": 1402,
+      "settled": 1403,
       "won": 484,
-      "pl": -62.37,
-      "roi": -4.4
+      "pl": -63.37,
+      "roi": -4.5
     },
     "agree": {
       "settled": 415,
@@ -38787,10 +38814,10 @@
       "roi": -3
     },
     "disagree": {
-      "settled": 987,
+      "settled": 988,
       "won": 124,
-      "pl": -235.82,
-      "roi": -23.9
+      "pl": -236.82,
+      "roi": -24
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
