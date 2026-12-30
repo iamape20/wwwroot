@@ -39130,24 +39130,51 @@
       "fav": {
         "horse": "ONE FLASH",
         "price": "11/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "3/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-30T15:41:00.775Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "10/1",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2026-12-30|Newcastle|16:25",
+      "date": "2026-12-30",
+      "course": "Newcastle",
+      "time": "16:25",
+      "horse": "BIG RICHARD",
+      "price": "66/1",
+      "runners": 5,
+      "liveHorse": "MIAMI TO IBIZA",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MIAMI TO IBIZA",
+        "price": "4/7",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-30T16:10:50.015Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1422,
+    "recorded": 1423,
     "pick": {
-      "settled": 1415,
+      "settled": 1416,
       "won": 286,
-      "pl": -261.36,
+      "pl": -262.36,
       "roi": -18.5
     },
     "favourite": {
-      "settled": 1411,
+      "settled": 1412,
       "won": 484,
-      "pl": -71.37,
+      "pl": -72.37,
       "roi": -5.1
     },
     "agree": {
@@ -39157,10 +39184,10 @@
       "roi": -3.5
     },
     "disagree": {
-      "settled": 998,
+      "settled": 999,
       "won": 124,
-      "pl": -246.82,
-      "roi": -24.7
+      "pl": -247.82,
+      "roi": -24.8
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
