@@ -89,7 +89,7 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
     if (bt.roiPct != null) document.getElementById("btMorning").textContent = "+" + bt.roiPct + "% on " + bt.bets + " bets, in profit every year";
     if (bt.lateRoiPct != null) document.getElementById("btLate").textContent = bt.lateRoiPct + "% on " + bt.lateBets + " bets";
 
-    document.getElementById("realCard").innerHTML = '<h2>Real money since ' + (R.from ? day(R.from) : "-") + '</h2><div class="stats">' +
+    document.getElementById("realCard").innerHTML = '<h2>Real money since ' + (R.from ? day(R.from) : "-") + ' (main 1.30+ line)</h2><div class="stats">' +
         '<div class="stat"><div class="v">' + (R.bets || 0) + '</div><div class="l">bets settled</div></div>' +
         '<div class="stat"><div class="v">' + (R.placed || 0) + '</div><div class="l">placed (' + (R.bets ? Math.round(100 * R.placed / R.bets) : 0) + '%)</div></div>' +
         '<div class="stat"><div class="v">' + (R.expected != null ? R.expected : "-") + '</div><div class="l">placings the prices expected</div></div>' +
@@ -100,7 +100,7 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
     if (cp) {
         var c = document.getElementById("checkCard"), n = R.bets || 0;
         c.innerHTML = '<h2>The 100-bet checkpoint</h2><div class="bar"><div style="width:' + Math.min(100, n) + '%"></div></div>' +
-            '<div class="muted">' + n + ' of ' + cp.at + ' real bets. Set on ' + day(cp.set) + ', before the results it will judge: ' + esc(cp.rule) + '. ' +
+            '<div class="muted">' + n + ' of ' + cp.at + ' real bets. Set on ' + day(cp.set) + ' when 58 of these bets had already settled: ' + esc(cp.rule) + '. ' +
             (n ? 'So far: ' + R.placed + ' placed against ' + R.expected + ' expected - ' + (R.placed > R.expected ? 'ahead of the prices.' : 'not ahead of the prices.') : '') + '</div>';
         c.style.display = "";
     }
@@ -108,7 +108,7 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
     var rows = function (a) { return a.map(function (m) { return '<tr><td>' + esc(new Date(m.month + "-15T12:00:00Z").toLocaleDateString("en-GB", { month: "long", year: "numeric" })) + '</td><td class="n">' + m.bets + '</td><td class="n">' + m.placed + '</td><td class="n">' + m.expected + '</td><td class="n ' + cls(m.pl) + '">' + pts(m.pl) + '</td><td class="n">' + pct(m.roiPct) + '</td></tr>'; }).join(""); };
     if ((R.months || []).length) {
         var mc = document.getElementById("monthCard");
-        mc.innerHTML = '<h2>Month by month (real money)</h2><table><thead><tr><th>Month</th><th class="n">Bets</th><th class="n">Placed</th><th class="n">Expected</th><th class="n">Points</th><th class="n">Per bet</th></tr></thead><tbody>' + rows(R.months) + '</tbody></table>';
+        mc.innerHTML = '<h2>Month by month (real money, main line)</h2><table><thead><tr><th>Month</th><th class="n">Bets</th><th class="n">Placed</th><th class="n">Expected</th><th class="n">Points</th><th class="n">Per bet</th></tr></thead><tbody>' + rows(R.months) + '</tbody></table>';
         mc.style.display = "";
     }
 
@@ -116,7 +116,7 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
     var o = document.getElementById("otherCard");
     o.innerHTML = '<h2>Everything else we record</h2><div class="tablewrap"><table><thead><tr><th></th><th class="n">Bets</th><th class="n">Placed</th><th class="n">Expected</th><th class="n">Points</th><th class="n">Per bet</th><th></th></tr></thead><tbody>' +
         line("Paper (not backed)", P, "seen after 11:00, outside the win-price band, or no money free - kept to show what we skip") +
-        line("Lower line 1.25-1.30, real", L.real, "added 28 Dec, &pound;2 a bet, its own stop") +
+        line("Lower line 1.25-1.30, real", L.real, "14-16 Dec, then again from 28 Dec; its own stop") +
         line("Lower line 1.25-1.30, paper", L.paper, "") + '</tbody></table></div>';
     o.style.display = "";
 
@@ -124,7 +124,7 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
     if (rec.length) {
         var rc = document.getElementById("recentCard");
         rc.innerHTML = '<h2>Latest bets</h2><table><thead><tr><th>Day</th><th>Race</th><th>Horse</th><th class="n">Places</th><th class="n">Price</th><th class="n">Value</th><th>Result</th><th class="n">Points</th></tr></thead><tbody>' +
-            rec.map(function (b) { var ord = b.pos && b.pos < 99 ? b.pos + ({ 1: "st", 2: "nd", 3: "rd" }[b.pos] || "th") : ""; return '<tr><td>' + day(b.date) + '</td><td>' + esc(b.time) + ' ' + esc(b.course) + '</td><td><b>' + esc(String(b.horse).toUpperCase()) + '</b>' + (b.paper ? ' <span class="pill paper">paper</span>' : '') + (b.lower ? ' <span class="pill paper">lower line</span>' : '') + '</td><td class="n">' + b.places + '</td><td class="n">' + b.price + '</td><td class="n">' + Number(b.value).toFixed(2) + 'x</td><td><span class="pill ' + (b.outcome === "placed" ? "placed" : "lost") + '">' + (b.outcome === "placed" ? "placed " + ord : (ord ? ord : "unplaced")) + '</span></td><td class="n ' + cls(b.pl) + '">' + pts(b.pl) + '</td></tr>'; }).join("") + '</tbody></table>';
+            rec.map(function (b) { var ord = b.pos && b.pos < 99 ? b.pos + ((b.pos < 11 || b.pos > 13) && { 1: "st", 2: "nd", 3: "rd" }[b.pos % 10] || "th") : ""; return '<tr><td>' + day(b.date) + '</td><td>' + esc(b.time) + ' ' + esc(b.course) + '</td><td><b>' + esc(String(b.horse).toUpperCase()) + '</b>' + (b.paper ? ' <span class="pill paper">paper</span>' : '') + (b.lower ? ' <span class="pill paper">lower line</span>' : '') + '</td><td class="n">' + b.places + '</td><td class="n">' + b.price + '</td><td class="n">' + Number(b.value).toFixed(2) + 'x</td><td><span class="pill ' + (b.outcome === "placed" ? "placed" : "lost") + '">' + (b.outcome === "placed" ? "placed " + ord : (ord ? ord : "unplaced")) + '</span></td><td class="n ' + cls(b.pl) + '">' + pts(b.pl) + '</td></tr>'; }).join("") + '</tbody></table>';
         rc.style.display = "";
     }
 })();
