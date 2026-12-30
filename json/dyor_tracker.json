@@ -38924,10 +38924,16 @@
       "fav": {
         "horse": "METS TA CEINTURE",
         "price": "6/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/4"
       },
       "recordedAt": "2026-12-30T13:51:01.644Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "10/3",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-30|Haydock|14:18",
@@ -38947,15 +38953,34 @@
       },
       "recordedAt": "2026-12-30T14:11:19.468Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-30|Taunton|14:35",
+      "date": "2026-12-30",
+      "course": "Taunton",
+      "time": "14:35",
+      "horse": "COOLER THAN ME",
+      "price": "3/1",
+      "runners": 14,
+      "liveHorse": "DALCASSIAN GIRL",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "DALCASSIAN GIRL",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-30T14:21:11.789Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1415,
+    "recorded": 1416,
     "pick": {
-      "settled": 1409,
+      "settled": 1410,
       "won": 286,
-      "pl": -255.36,
-      "roi": -18.1
+      "pl": -256.36,
+      "roi": -18.2
     },
     "favourite": {
       "settled": 1406,
@@ -38970,9 +38995,9 @@
       "roi": -3.3
     },
     "disagree": {
-      "settled": 993,
+      "settled": 994,
       "won": 124,
-      "pl": -241.82,
+      "pl": -242.82,
       "roi": -24.4
     }
   },
