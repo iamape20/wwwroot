@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Place record - Placed</title>
+<link rel="icon" href="images/placed-logo.svg?v=1" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/placed-180.png?v=1">
+<script>
+/* Same theme logic as index.html: saved choice, else the system setting. */
+(function () {
+    var t = null;
+    try { t = localStorage.getItem("epr-theme"); } catch (e) {}
+    if (t !== "light" && t !== "dark") t = (window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches) ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", t);
+})();
+</script>
+<style>
+/* Place record (user 2026-12-30 "option 1": rebuild the site around place value). Data: data/place-value.json
+   (js/buildStaticSite.js buildPlaceValue). Points = profit per GBP1 stake at the price taken, after 2% commission. */
+:root {
+    --bg: #0A120E; --card: #0F1A14; --card2: #14231B; --text: #f7f8fa; --muted: #94a0b2; --line: rgba(255,255,255,.1);
+    --gold: #3EC98A; --green: #2ecc71; --red: #ef4444;
+}
+:root[data-theme="light"] {
+    --bg: #f6f7f9; --card: #ffffff; --card2: #f1f3f6; --text: #16181d; --muted: #5d6470; --line: #e3e6ea;
+    --gold: #0F7B4F; --green: #11743b; --red: #b3261e;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 980px; margin: 0 auto; padding: 16px; }
+a { color: var(--gold); }
+header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
+h1 { font-size: 1.4rem; margin: 4px 0; }
+h2 { font-size: 1.05rem; margin: 0 0 8px; }
+.muted { color: var(--muted); font-size: .88rem; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 10px 0; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.stat { background: var(--card2); border-radius: 10px; padding: 10px 12px; }
+.stat .v { font-size: 1.45rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.stat .l { color: var(--muted); font-size: .8rem; }
+.plus { color: var(--green); } .minus { color: var(--red); }
+table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+th, td { text-align: left; padding: 6px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+td.muted { white-space: normal; min-width: 14em; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+.tablewrap { overflow-x: auto; }
+.bar { height: 10px; background: var(--card2); border-radius: 99px; overflow: hidden; margin: 6px 0; }
+.bar > div { height: 100%; background: var(--gold); }
+.pill { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: .75rem; font-weight: 800; }
+.pill.placed { background: rgba(62,201,138,.18); color: var(--gold); }
+.pill.lost { background: rgba(239,68,68,.15); color: var(--red); }
+.pill.paper { background: rgba(148,160,178,.18); color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<header>
+    <div>
+        <h1>Place record</h1>
+        <div class="muted">Every place-value bet, real money and paper kept apart, losses included. Points are profit per &pound;1 stake at the price taken, after commission.</div>
+    </div>
+    <a href="./">&larr; Back to the cards</a>
+</header>
+
+<div class="card" id="realCard"><div class="muted">Loading&hellip;</div></div>
+<div class="card" id="checkCard" style="display:none"></div>
+<div class="card tablewrap" id="monthCard" style="display:none"></div>
+<div class="card" id="otherCard" style="display:none"></div>
+<div class="card tablewrap" id="recentCard" style="display:none"></div>
+<div class="card" id="howCard">
+    <h2>How it works</h2>
+    <p>Every horse has two prices: to <b>win</b> and to <b>place</b> (finish in the first 2, 3, 4 or 5, depending on the race). The win market is the bigger, sharper market. From its prices we work out each horse's real chance of finishing in the places. When the place price on offer pays at least 30% more than that chance is worth, we back it to place.</p>
+    <p>We only bet <b>before 11:00</b>. Early in the day the place market is soft; by the off it has caught up. Over 2021-26 the same rule made <span id="btMorning">+61%</span> at morning prices but <span id="btLate">-5.6%</span> on prices near the off.</p>
+    <p>About two in three of these bets place, so losing days still happen - often. The record above is the only judge, and it is shown whether it is good or bad.</p>
+</div>
+</main>
+<script>
+(async function () {
+    var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+    var pts = function (x) { return (x >= 0 ? "+" : "-") + Math.abs(x).toFixed(2); };
+    var pct = function (x) { return x == null ? "-" : (x >= 0 ? "+" : "") + Number(x).toFixed(1) + "%"; };
+    var cls = function (x) { return x >= 0 ? "plus" : "minus"; };
+    var day = function (d) { return new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short" }); };
+    var v;
+    try { var r = await fetch("data/place-value.json?t=" + Date.now(), { cache: "no-store" }); v = await r.json(); }
+    catch (e) { document.getElementById("realCard").innerHTML = '<div class="muted">The record could not be loaded. Try again in a minute.</div>'; return; }
+    var R = v.real || {}, bt = v.backtest || {};
+    if (bt.roiPct != null) document.getElementById("btMorning").textContent = "+" + bt.roiPct + "% on " + bt.bets + " bets, in profit every year";
+    if (bt.lateRoiPct != null) document.getElementById("btLate").textContent = bt.lateRoiPct + "% on " + bt.lateBets + " bets";
+
+    document.getElementById("realCard").innerHTML = '<h2>Real money since ' + (R.from ? day(R.from) : "-") + '</h2><div class="stats">' +
+        '<div class="stat"><div class="v">' + (R.bets || 0) + '</div><div class="l">bets settled</div></div>' +
+        '<div class="stat"><div class="v">' + (R.placed || 0) + '</div><div class="l">placed (' + (R.bets ? Math.round(100 * R.placed / R.bets) : 0) + '%)</div></div>' +
+        '<div class="stat"><div class="v">' + (R.expected != null ? R.expected : "-") + '</div><div class="l">placings the prices expected</div></div>' +
+        '<div class="stat"><div class="v ' + cls(R.pl || 0) + '">' + pts(R.pl || 0) + '</div><div class="l">points (' + pct(R.roiPct) + ' per bet)</div></div></div>' +
+        '<div class="muted" style="margin-top:8px">If the edge is real, our horses place more often than their prices expected. Points treat every bet as &pound;1; real stakes varied with value and the bank, so the money result differs.</div>';
+
+    var cp = R.checkpoint;
+    if (cp) {
+        var c = document.getElementById("checkCard"), n = R.bets || 0;
+        c.innerHTML = '<h2>The 100-bet checkpoint</h2><div class="bar"><div style="width:' + Math.min(100, n) + '%"></div></div>' +
+            '<div class="muted">' + n + ' of ' + cp.at + ' real bets. Set on ' + day(cp.set) + ', before the results it will judge: ' + esc(cp.rule) + '. ' +
+            (n ? 'So far: ' + R.placed + ' placed against ' + R.expected + ' expected - ' + (R.placed > R.expected ? 'ahead of the prices.' : 'not ahead of the prices.') : '') + '</div>';
+        c.style.display = "";
+    }
+
+    var rows = function (a) { return a.map(function (m) { return '<tr><td>' + esc(new Date(m.month + "-15T12:00:00Z").toLocaleDateString("en-GB", { month: "long", year: "numeric" })) + '</td><td class="n">' + m.bets + '</td><td class="n">' + m.placed + '</td><td class="n">' + m.expected + '</td><td class="n ' + cls(m.pl) + '">' + pts(m.pl) + '</td><td class="n">' + pct(m.roiPct) + '</td></tr>'; }).join(""); };
+    if ((R.months || []).length) {
+        var mc = document.getElementById("monthCard");
+        mc.innerHTML = '<h2>Month by month (real money)</h2><table><thead><tr><th>Month</th><th class="n">Bets</th><th class="n">Placed</th><th class="n">Expected</th><th class="n">Points</th><th class="n">Per bet</th></tr></thead><tbody>' + rows(R.months) + '</tbody></table>';
+        mc.style.display = "";
+    }
+
+    var P = v.paper || {}, L = v.low || {}, line = function (lab, s, note) { return s && s.bets ? '<tr><td>' + lab + '</td><td class="n">' + s.bets + '</td><td class="n">' + s.placed + '</td><td class="n">' + s.expected + '</td><td class="n ' + cls(s.pl) + '">' + pts(s.pl) + '</td><td class="n">' + pct(s.roiPct) + '</td><td class="muted">' + note + '</td></tr>' : ""; };
+    var o = document.getElementById("otherCard");
+    o.innerHTML = '<h2>Everything else we record</h2><div class="tablewrap"><table><thead><tr><th></th><th class="n">Bets</th><th class="n">Placed</th><th class="n">Expected</th><th class="n">Points</th><th class="n">Per bet</th><th></th></tr></thead><tbody>' +
+        line("Paper (not backed)", P, "seen after 11:00, outside the win-price band, or no money free - kept to show what we skip") +
+        line("Lower line 1.25-1.30, real", L.real, "added 28 Dec, &pound;2 a bet, its own stop") +
+        line("Lower line 1.25-1.30, paper", L.paper, "") + '</tbody></table></div>';
+    o.style.display = "";
+
+    var rec = v.recent || [];
+    if (rec.length) {
+        var rc = document.getElementById("recentCard");
+        rc.innerHTML = '<h2>Latest bets</h2><table><thead><tr><th>Day</th><th>Race</th><th>Horse</th><th class="n">Places</th><th class="n">Price</th><th class="n">Value</th><th>Result</th><th class="n">Points</th></tr></thead><tbody>' +
+            rec.map(function (b) { var ord = b.pos && b.pos < 99 ? b.pos + ({ 1: "st", 2: "nd", 3: "rd" }[b.pos] || "th") : ""; return '<tr><td>' + day(b.date) + '</td><td>' + esc(b.time) + ' ' + esc(b.course) + '</td><td><b>' + esc(String(b.horse).toUpperCase()) + '</b>' + (b.paper ? ' <span class="pill paper">paper</span>' : '') + (b.lower ? ' <span class="pill paper">lower line</span>' : '') + '</td><td class="n">' + b.places + '</td><td class="n">' + b.price + '</td><td class="n">' + Number(b.value).toFixed(2) + 'x</td><td><span class="pill ' + (b.outcome === "placed" ? "placed" : "lost") + '">' + (b.outcome === "placed" ? "placed " + ord : (ord ? ord : "unplaced")) + '</span></td><td class="n ' + cls(b.pl) + '">' + pts(b.pl) + '</td></tr>'; }).join("") + '</tbody></table>';
+        rc.style.display = "";
+    }
+})();
+</script>
+</body>
+</html>

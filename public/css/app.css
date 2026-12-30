@@ -2940,3 +2940,11 @@ button {
 .runner-rule-badge.is-live { color: #1e9e57; border-style: solid; font-weight: 700; }
 .runner-value-badge { display: inline-block; margin-left: 6px; padding: 1px 6px; border-radius: 4px; font-size: 10px; font-weight: 700;
     color: rgb(var(--epr-meet-rgb)); border: 1px solid rgba(var(--epr-meet-rgb), .6); vertical-align: middle; }
+
+/* Site rebuilt around place value (user 2026-12-30 "option 1"): today's place bets lead the page, full width,
+   above the race cards. Same card as the NAP; bigger heading, roomier lines. */
+.place-hero { display: block; margin: 12px 0 16px; padding: 16px 20px; }
+.place-hero .nap-label { font-size: 1.05rem; letter-spacing: .02em; margin-bottom: 6px; }
+.place-hero .nap-meta { font-size: .95rem; line-height: 1.5; margin: 4px 0; }
+.place-hero .nap-why { max-width: 70em; }
+.place-hero a { color: var(--epr-gold); font-weight: 600; }

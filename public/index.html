@@ -5,7 +5,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="description" content="Placed — horse racing ratings, with every betting angle tested against the Betfair price.">
+    <meta name="description" content="Placed â€” horse racing ratings, with every betting angle tested against the Betfair price.">
 
     <!-- Sets data-theme before first paint so there's no flash of the
          wrong theme - must run synchronously here, not as a deferred
@@ -40,13 +40,13 @@
          browser's module cache treats a different query string as a
          different module and busting the entry point alone does not
          bust what it imports. -->
-    <link rel="stylesheet" href="css/app.css?v=20261226b">
+    <link rel="stylesheet" href="css/app.css?v=20261230a">
 	<link rel="icon" href="images/placed-logo.svg?v=1" type="image/svg+xml">
 <link rel="apple-touch-icon" href="images/placed-180.png?v=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
     <script src="js/clock.js?v=20261218a" defer></script>
     <script src="js/theme.js?v=20260925" defer></script>
-    <script type="module" src="js/app.js?v=20261229b"></script>
+    <script type="module" src="js/app.js?v=20261230a"></script>
 
 <link rel="stylesheet" href="css/brand.css?v=20261220a">
 </head>
@@ -72,12 +72,11 @@
 
 	<div class="topbar-right">
 		<div class="topbar-actions">
+			<a href="place-record.html" class="topbar-link" title="Every place-value bet, real money and paper apart, losses included">Place record</a>
 			<a href="results.html" class="topbar-link" title="Results of every race on our card">Results</a>
 			<a href="formguide.html" class="topbar-link" title="Why each featured pick rates, and the risks">Form guide</a>
-			<a href="tests.html" class="topbar-link" title="The NAP rule, Best Odds Guaranteed and extra places paper tests">Tests</a>
-			<a href="progress.html" class="topbar-link" title="How the NAP Matchbook paper test is going">Progress</a>
-			<a href="https://claude.ai/artifact/Rt4pTXLRo53mGqXQNddMN4" class="topbar-link" target="_blank" rel="noopener" title="What staking 1/10 of the pot on the NAP each day would have done">NAP staking</a>
-			<button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">🌙</button>
+			<a href="tests.html" class="topbar-link" title="Rules being recorded on paper before any money goes on them">Tests</a>
+			<button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">ðŸŒ™</button>
 		</div>
 		<div id="live-day" class="topbar-day"></div>
 		<div id="live-clock" class="topbar-clock"></div>
@@ -93,6 +92,10 @@
          info; right column is the best-opportunity badge and today's
          picks, tier-sorted into one list. Stacks to a single column
          on mobile via CSS. -->
+
+    <!-- user 2026-12-30 "option 1": the site is built around place value - today's place bets lead the page, full
+         width; the race cards, Our pick and the NAP follow. -->
+    <section id="placeValueBox" class="nap-callout place-value-callout place-hero" style="display:none;" aria-label="Today's place bets"></section>
 
     <section id="hero">
         <div class="top-strip">
@@ -116,7 +119,6 @@
             <section id="pickBoard" class="pick-board" aria-label="Today's betting candidates">
                 <!-- user 2026-11-22: place-value bets first (the only selections with a proven edge); Value NAP and
                      Daily Double removed as clutter (no edge in 2021-26 tests); then the NAP, its result, the record -->
-                <div id="placeValueBox" class="nap-callout place-value-callout" style="display:none;"></div>
                 <div id="napCallout" class="nap-callout"></div>
                 <div id="napYesterday" class="nap-yesterday"></div>
                 <div id="recordBlock" class="record-block" style="display:none;"></div>
@@ -160,7 +162,7 @@
 
 <footer>
     <p style="padding-left:20px">
-        Placed © 2026 · Back the places the market misprices
+        Placed Â© 2026 Â· Back the places the market misprices
     </p>
 </footer>
 

@@ -334,22 +334,34 @@ async function renderPlaceValue() {
     const pts = x => `${x >= 0 ? "+" : "-"}${Math.abs(x).toFixed(2)}`;
     const ord = n => n + (["th", "st", "nd", "rd"][(n % 100 - 20) % 10] || ["th", "st", "nd", "rd"][n % 100] || "th");
     const res = b => b.outcome === "placed" ? ` <span class="record-plus">${b.pos ? ord(b.pos) : "placed"} ${pts(b.pl)}</span>`
-        : b.outcome === "lost" ? ` <span class="record-minus">${b.pos && b.pos < 99 ? ord(b.pos) : "unplaced"} ${pts(b.pl)}</span>`
+        : b.outcome === "lost" ? ` <span class="record-minus">${b.pos && b.pos < 99 ? `${ord(b.pos)}${b.places && b.pos > b.places ? ` (${b.places} paid)` : ""}` : "unplaced"} ${pts(b.pl)}</span>`
         : b.outcome === "void" ? " void" : "";
     const line = b => `<div class="nap-meta"><b>${escapeHtml(String(b.horse || "").toUpperCase())}</b> to place (${b.places} places) at ${b.price} • ${escapeHtml(b.course || "")} ${escapeHtml(b.time || "")} • worth ${Number(b.value).toFixed(2)}x${b.paper ? " • paper" : ""}${res(b)}</div>`;
-    const today = v.today || [];
+    // Site rebuilt around place value (user 2026-12-30 "option 1"): this box leads the page, full width. Today's bets
+    // from both lines (1.30+ and the lower 1.25-1.30 line), a plain how-it-works line, the REAL-money record, and a link
+    // to place-record.html. Our pick, the NAP and the race cards stay below, unchanged.
+    const today = [...(v.today || []), ...(v.lowToday || []).map(b => ({ ...b, lower: true }))].sort((a, b) => String(a.time).localeCompare(String(b.time)));
     const blank = !today.length && await noRacingToday();
-    let html = `<div class="nap-label">Place-value bets${today.length ? ` • ${today.length} today` : ""}</div>`;
-    html += today.length ? today.map(line).join("")
-        : `<div class="daily-double-empty-text">${blank ? NO_RACING_TEXT : "None yet today. Every race is checked through the day; a few qualify on most days."}</div>`;
-    html += `<div class="nap-meta nap-why"><strong>Why:</strong> the win market's prices give the horse a better chance of finishing in the places than the place price allows. Bets like this made +${v.backtest.roiPct}% over ${v.backtest.bets} bets at Betfair's place SP in ${v.backtest.years}, in profit every year. About half place, so expect losing runs.${v.backtest.live ? ` From ${new Date(v.backtest.live.from + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short" })} real bets are only placed when ${escapeHtml(v.backtest.live.rule)} (those made +${v.backtest.live.roiPct}% over ${v.backtest.live.bets} bets, with a smaller worst losing run); the others are recorded on paper.` : ""}</div>`;
-    if (v.last?.bets?.length) {
+    const ukHour = Number(new Date().toLocaleTimeString("en-GB", { timeZone: "Europe/London", hour: "2-digit", hourCycle: "h23" }));
+    let html = `<div class="nap-label">Today's place bets${today.length ? ` • ${today.length}` : ""}</div>`;
+    html += today.length ? today.map(b => line(b).replace("</div>", `${b.lower ? " • lower line" : ""}</div>`)).join("")
+        : `<div class="daily-double-empty-text">${blank ? NO_RACING_TEXT : ukHour < 11 ? "None yet today. Every race is checked every few minutes until 11:00; a few qualify on most days." : "None today. Bets are only placed before 11:00, when the place market is softest."}</div>`;
+    html += `<div class="nap-meta nap-why"><strong>How it works:</strong> the win market's prices give each horse a chance of finishing in the places. When the place price pays at least 30% more than that chance is worth, we back it to place, before 11:00 only. The same rule made +${v.backtest.roiPct}% over ${v.backtest.bets} bets at morning prices in ${v.backtest.years}, in profit every year (but ${v.backtest.lateRoiPct}% on prices near the off). About two in three place, so losing days still happen.</div>`;
+    const R = v.real;
+    if (R?.bets) html += `<div class="nap-meta">Real money since ${new Date(R.from + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short" })}: <b>${R.placed} placed of ${R.bets}</b> (the prices expected ${R.expected}), <span class="${R.pl < 0 ? "record-minus" : "record-plus"}">${pts(R.pl)} pts</span> to £1 stakes. <a href="place-record.html">Full record &rarr;</a></div>`;
+    // Last settled day: REAL bets from both lines by name; paper ones only counted (30 Dec: the line listed 7 paper
+    // bets as if backed, and left out the day's real lower-line bets).
+    const lastAll = [...(v.last?.bets || []), ...(v.lowLast || []).map(b => ({ ...b, lower: true }))];
+    if (lastAll.length) {
         const y = new Date(Date.now() - 86400000).toLocaleDateString("en-CA", { timeZone: "Europe/London" });
-        const lab = v.last.date === y ? "Yesterday" : new Date(v.last.date + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
-        html += `<div class="nap-meta"><span class="results-strip-label">${lab}</span> ${v.last.bets.map(b => `${escapeHtml(String(b.horse).toUpperCase())}${res(b)}`).join(" • ")}</div>`;
+        const dDay = (v.last?.date || lastAll[0].date);
+        const lab = dDay === y ? "Yesterday" : new Date(dDay + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
+        const realB = lastAll.filter(b => !b.paper), paperN = lastAll.length - realB.length;
+        const dayPts = realB.reduce((t, b) => t + Number(b.pl || 0), 0);
+        html += `<div class="nap-meta"><span class="results-strip-label">${lab}</span> ${realB.length
+            ? realB.map(b => `${escapeHtml(String(b.horse).toUpperCase())}${res(b)}${b.lower ? " (lower line)" : ""}`).join(" • ") + ` • day <span class="${dayPts < 0 ? "record-minus" : "record-plus"}">${pts(dayPts)} pts</span>`
+            : "no real bets"}${paperN ? ` • ${paperN} more on paper (not backed)` : ""}</div>`;
     }
-    const rec = v.record;
-    if (rec?.settled) html += `<div class="nap-meta">Record since ${new Date(rec.from + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short" })}: ${rec.placed} placed of ${rec.settled}, <span class="${rec.pl < 0 ? "record-minus" : "record-plus"}">${pts(rec.pl)} pts</span> to £1 stakes (${rec.roiPct >= 0 ? "+" : ""}${rec.roiPct}%).</div>`;
     el.innerHTML = html;
     el.style.display = "";
     showPlaceNap(v.placeNap, res);
