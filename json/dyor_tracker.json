@@ -39207,19 +39207,44 @@
       "fav": {
         "horse": "MYTHICAL ISLE",
         "price": "8/11",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/6"
       },
       "recordedAt": "2026-12-30T17:10:46.197Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "15/2",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2026-12-30|Newcastle|17:55",
+      "date": "2026-12-30",
+      "course": "Newcastle",
+      "time": "17:55",
+      "horse": "TASEVER",
+      "price": "6/4",
+      "runners": 10,
+      "liveHorse": "TASEVER",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "TASEVER",
+        "price": "6/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-30T17:40:48.288Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1425,
+    "recorded": 1426,
     "pick": {
-      "settled": 1418,
+      "settled": 1419,
       "won": 286,
-      "pl": -264.36,
-      "roi": -18.6
+      "pl": -265.36,
+      "roi": -18.7
     },
     "favourite": {
       "settled": 1412,
@@ -39234,9 +39259,9 @@
       "roi": -3.5
     },
     "disagree": {
-      "settled": 1001,
+      "settled": 1002,
       "won": 124,
-      "pl": -249.82,
+      "pl": -250.82,
       "roi": -25
     }
   },
