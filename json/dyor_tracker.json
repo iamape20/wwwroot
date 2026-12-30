@@ -39157,19 +39157,44 @@
       "fav": {
         "horse": "MIAMI TO IBIZA",
         "price": "4/7",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/6"
       },
       "recordedAt": "2026-12-30T16:10:50.015Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "50/1",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2026-12-30|Newcastle|16:55",
+      "date": "2026-12-30",
+      "course": "Newcastle",
+      "time": "16:55",
+      "horse": "FLOWSTATE",
+      "price": "10/1",
+      "runners": 12,
+      "liveHorse": "ATMOSPHERE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "ATMOSPHERE",
+        "price": "5/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-30T16:41:26.923Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1423,
+    "recorded": 1424,
     "pick": {
-      "settled": 1416,
+      "settled": 1417,
       "won": 286,
-      "pl": -262.36,
-      "roi": -18.5
+      "pl": -263.36,
+      "roi": -18.6
     },
     "favourite": {
       "settled": 1412,
@@ -39184,12 +39209,12 @@
       "roi": -3.5
     },
     "disagree": {
-      "settled": 999,
+      "settled": 1000,
       "won": 124,
-      "pl": -247.82,
-      "roi": -24.8
+      "pl": -248.82,
+      "roi": -24.9
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
-  "lastBackfill": 1798637512123
+  "lastBackfill": 1798648886968
 }
