@@ -39030,10 +39030,16 @@
       "fav": {
         "horse": "JUKEBOX D'EDDY",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-30T15:01:09.754Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "12/1"
     },
     {
       "id": "2026-12-30|Newcastle|15:20",
@@ -39072,10 +39078,29 @@
       },
       "recordedAt": "2026-12-30T15:21:04.220Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-30|Taunton|15:45",
+      "date": "2026-12-30",
+      "course": "Taunton",
+      "time": "15:45",
+      "horse": "SIAM PARK",
+      "price": "9/2",
+      "runners": 7,
+      "liveHorse": "POET LAUREATE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "POET LAUREATE",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-30T15:30:57.202Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1420,
+    "recorded": 1421,
     "pick": {
       "settled": 1413,
       "won": 286,
@@ -39083,10 +39108,10 @@
       "roi": -18.4
     },
     "favourite": {
-      "settled": 1409,
+      "settled": 1410,
       "won": 484,
-      "pl": -69.37,
-      "roi": -4.9
+      "pl": -70.37,
+      "roi": -5
     },
     "agree": {
       "settled": 417,
