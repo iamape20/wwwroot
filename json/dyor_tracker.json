@@ -38795,10 +38795,18 @@
       "fav": {
         "horse": "A LIKEABLE ROGUE",
         "price": "11/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-30T12:31:06.460Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-30|Taunton|13:00",
@@ -38818,27 +38826,46 @@
       },
       "recordedAt": "2026-12-30T12:51:08.765Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-30|Haydock|13:15",
+      "date": "2026-12-30",
+      "course": "Haydock",
+      "time": "13:15",
+      "horse": "INVINO HONNETETE",
+      "price": "9/4",
+      "runners": 5,
+      "liveHorse": "BUMP AND RUN",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "BUMP AND RUN",
+        "price": "4/7",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-30T13:01:10.494Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1410,
+    "recorded": 1411,
     "pick": {
-      "settled": 1404,
+      "settled": 1405,
       "won": 286,
-      "pl": -250.36,
-      "roi": -17.8
+      "pl": -251.36,
+      "roi": -17.9
     },
     "favourite": {
-      "settled": 1404,
+      "settled": 1405,
       "won": 484,
-      "pl": -64.37,
-      "roi": -4.6
+      "pl": -65.37,
+      "roi": -4.7
     },
     "agree": {
-      "settled": 415,
+      "settled": 416,
       "won": 162,
-      "pl": -12.53,
-      "roi": -3
+      "pl": -13.53,
+      "roi": -3.3
     },
     "disagree": {
       "settled": 989,

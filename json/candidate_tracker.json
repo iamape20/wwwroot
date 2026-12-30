@@ -13542,7 +13542,11 @@
       "rating": 86.2,
       "runners": 12,
       "recordedAt": "2026-12-30T12:31:05.228Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "9/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-30|Taunton|13:00",
@@ -13555,14 +13559,26 @@
       "runners": 13,
       "recordedAt": "2026-12-30T12:51:07.590Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-30|Haydock|13:15",
+      "date": "2026-12-30",
+      "course": "Haydock",
+      "time": "13:15",
+      "horse": "BUMP AND RUN",
+      "price": "4/7",
+      "rating": 73.8,
+      "runners": 5,
+      "recordedAt": "2026-12-30T13:01:09.441Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 823,
-    "settled": 815,
+    "recorded": 824,
+    "settled": 816,
     "won": 400,
-    "pl": -37.72,
-    "roi": -4.6
+    "pl": -38.72,
+    "roi": -4.7
   },
   "lastBackfill": 1798614074349
 }
