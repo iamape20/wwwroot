@@ -2001,8 +2001,15 @@ async function loadRace(
         window.currentRaceContext.hasResult = !!resultDetail;
         const resultPlacesList = resultDetail ? resultFinishers(resultDetail) : [];
         const nonFinishersList = (resultDetail && Array.isArray(resultDetail.nonFinishers)) ? resultDetail.nonFinishers : [];
+        // A horse withdrawn at the start stays on the frozen card and had no label at all (30 Dec 2026, HIGH POINT).
+        // Only from a full result, and at most 2 missing: more than that is a cut-short result (same rule as placeTerms.js).
+        const missing = resultDetail && resultDetail.fullField === true && resultPlacesList.length
+            ? (response.race.runners || []).map(r => resultKey(r.name)).filter(k => ![...resultPlacesList, ...nonFinishersList].some(x => resultKey(x.name) === k))
+            : [];
+        const didNotRun = new Set(missing.length <= 2 ? missing : []);
         const finishPill = name => {
             if (!resultDetail) return "";
+            if (didNotRun.has(resultKey(name))) return `<span class="runner-finish-pill runner-finish-x" title="Withdrawn before the race started">Did not run</span>`;
             const p = resultPlacesList.find(x => resultKey(x.name) === resultKey(name));
             if (p) {
                 return `<span class="runner-finish-pill runner-finish-${p.position <= 3 ? p.position : "x"}" title="Finished ${ordinal(p.position)}${p.odds ? " at " + escapeHtml(p.odds) : ""}">${ordinal(p.position)}${p.odds ? " &middot; " + escapeHtml(p.odds) : ""}</span>`;
