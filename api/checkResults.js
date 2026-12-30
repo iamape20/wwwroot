@@ -221,6 +221,25 @@ async function fetchTodaysResults() {
 
 }
 
+/*
+ * A race is scored once, often just after the weigh-in, when Sporting Life's page can still lack horses it adds later:
+ * AIRE SPRAY (fell) and LA ZOUBIDA (brought down), Haydock 12:15 on 30 Dec 2026, had no label on the race page, and
+ * LOVELY HURLING's fall on 27 Dec was left out of the return on our picks. js/a1results.js keeps re-reading such races,
+ * so the lists shown come from its feed once it holds the full result (fullField also lets the race page say which
+ * horses did not run). Display only: the stored tally and every outcome stay as scored.
+ */
+function completeDetails(details, date) {
+    let day = null;
+    try { day = (json.load("results_feed.json")?.days || []).find(d => d.date === date); } catch { /* shown as scored */ }
+    if (!day || !Array.isArray(details)) return details;
+    return details.map(d => {
+        const f = (day.races || []).find(r => r.time === d.time && normaliseHorseName(r.course) === normaliseHorseName(d.course));
+        if (!f || f.fullField !== true || !f.finishers?.length) return d;
+        if (normaliseHorseName(f.winner) !== normaliseHorseName(d.actualWinner)) return d;
+        return { ...d, finishers: f.finishers, nonFinishers: f.nonFinishers || [], fullField: true };
+    });
+}
+
 function loadPredictions() {
 
     try {
@@ -291,7 +310,7 @@ module.exports = async (req, res) => {
                 racesChecked: yesterdayStored.racesChecked,
                 topPickWins: yesterdayStored.topPickWins || 0,
                 topPickPlaces: yesterdayStored.topPickPlaces || 0,
-                pickReturn: pickReturn(yesterdayStored.details)
+                pickReturn: pickReturn(completeDetails(yesterdayStored.details, yesterdayDate))
             }
             : null;
 
@@ -311,7 +330,8 @@ module.exports = async (req, res) => {
                 success: true,
                 fresh: false,
                 ...existing,
-                pickReturn: pickReturn(existing.details),
+                details: completeDetails(existing.details, today),
+                pickReturn: pickReturn(completeDetails(existing.details, today)),
                 yesterday
             });
 
@@ -334,7 +354,8 @@ module.exports = async (req, res) => {
                     topPickPlaces: 0,
                     details: []
                 }),
-                pickReturn: pickReturn(existing?.details),
+                ...(existing?.details ? { details: completeDetails(existing.details, today) } : {}),
+                pickReturn: pickReturn(completeDetails(existing?.details, today)),
                 yesterday
             });
 
@@ -652,7 +673,8 @@ module.exports = async (req, res) => {
             predictionsLoaded,
             predictionsError,
             ...tally,
-            pickReturn: pickReturn(tally.details),
+            details: completeDetails(tally.details, today),
+            pickReturn: pickReturn(completeDetails(tally.details, today)),
             yesterday
         });
 
