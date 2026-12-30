@@ -91,16 +91,18 @@ function legNoBetReason(p) {
         : "Market has moved since 09:00 - no clear pick in this race now, so no bet.";
 }
 
+// Sporting Life's non-finisher codes as words: "PulledUp" -> "Pulled up".
+const reasonWords = s => String(s || "").replace(/([a-z])([A-Z])/g, "$1 $2").toLowerCase().replace(/^./, c => c.toUpperCase());
+
 // "WON at 5/4" / "Lost - finished 4th of 9. Won by X (3/1)" for a horse whose
 // race has a result (dashboardService raceResult; user 2026-11-05).
 function resultLineHtml(res) {
     if (!res) return "";
     const ord = n => n + (n % 100 >= 11 && n % 100 <= 13 ? "th" : ({ 1: "st", 2: "nd", 3: "rd" }[n % 10] || "th"));
-    const words = s => String(s || "").replace(/([a-z])([A-Z])/g, "$1 $2").toLowerCase().replace(/^./, c => c.toUpperCase());
     const wonBy = res.winner ? `. Won by ${escapeHtml(res.winner)}${res.winnerOdds ? ` (${escapeHtml(res.winnerOdds)})` : ""}` : "";
     if (res.position === 1) return `<div class="nap-result nap-result-won">WON${res.odds ? ` at ${escapeHtml(res.odds)}` : ""}</div>`;
     if (res.position > 1) return `<div class="nap-result nap-result-lost">Lost - finished ${ord(res.position)}${res.runners ? ` of ${res.runners}` : ""}${wonBy}</div>`;
-    return `<div class="nap-result nap-result-lost">Lost - ${escapeHtml(words(res.reason) || "did not finish")}${wonBy}</div>`;
+    return `<div class="nap-result nap-result-lost">Lost - ${escapeHtml(reasonWords(res.reason) || "did not finish")}${wonBy}</div>`;
 }
 
 // The Daily Double's state after racing (user 2026-11-05): void legs
@@ -2007,7 +2009,7 @@ async function loadRace(
             }
             const nf = nonFinishersList.find(x => resultKey(x.name) === resultKey(name));
             if (nf) {
-                return `<span class="runner-finish-pill runner-finish-nf" title="Did not finish: ${escapeHtml(nf.reason || "")}">${escapeHtml(nonFinisherCode(nf.reason))}</span>`;
+                return `<span class="runner-finish-pill runner-finish-nf" title="Did not finish: ${escapeHtml(reasonWords(nf.reason))}">${escapeHtml(nonFinisherCode(nf.reason))}</span>`;
             }
             if (resultKey(resultDetail.ourPick) === resultKey(name) && resultDetail.ourPickPosition) {
                 return `<span class="runner-finish-pill runner-finish-x" title="Finished ${ordinal(resultDetail.ourPickPosition)}">${ordinal(resultDetail.ourPickPosition)}</span>`;

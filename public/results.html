@@ -104,6 +104,8 @@ summary { cursor: pointer; color: var(--muted); font-size: .82rem; }
     function ord(n) { var s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
     function ukTime(date, hhmm) { return UK.format(new Date(date + "T" + hhmm + ":00Z")); }
     function pct(a, b) { return b ? (100 * a / b).toFixed(1) + "%" : "-"; }
+    // Sporting Life's codes as words: "PulledUp" -> "Pulled up".
+    function words(s) { return String(s || "").replace(/([a-z])([A-Z])/g, "$1 $2").toLowerCase().replace(/^./, function (c) { return c.toUpperCase(); }); }
     function key(s) { return String(s || "").toUpperCase().replace(/[^A-Z0-9]/g, ""); }
     function get(url) { return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
 
@@ -129,7 +131,7 @@ summary { cursor: pointer; color: var(--muted); font-size: .82rem; }
                     return "<li class='" + (ours ? "ours" : "") + "'><span class='pos p" + p.position + "'>" + ord(p.position) + "</span>" + esc(p.name) + (p.odds ? " <span class='sp'>" + esc(p.odds) + "</span>" : "") + (ours ? " &larr; our pick" : "") + "</li>";
                 }).join("") + (r.nonFinishers || []).map(function (p) {
                     var ours = key(p.name) === key(r.ourPick);
-                    return "<li class='" + (ours ? "ours" : "") + "'><span class='pos'>-</span>" + esc(p.name) + " <span class='sp'>" + esc(p.reason) + "</span>" + (ours ? " &larr; our pick" : "") + "</li>";
+                    return "<li class='" + (ours ? "ours" : "") + "'><span class='pos'>-</span>" + esc(p.name) + " <span class='sp'>" + esc(words(p.reason)) + "</span>" + (ours ? " &larr; our pick" : "") + "</li>";
                 }).join("");
                 return "<div class='race'>" +
                     "<div class='race-head'><span class='race-time'>" + esc(ukTime(day.date, r.time)) + "</span><span>" + esc(r.course) + "</span><span class='race-title'>" + esc(r.title || "") + "</span></div>" +
