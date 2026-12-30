@@ -39255,25 +39255,52 @@
       "fav": {
         "horse": "YOU SEXY THING",
         "price": "4/5",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "6/5",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-30T18:10:51.732Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "8/1",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2026-12-30|Newcastle|18:55",
+      "date": "2026-12-30",
+      "course": "Newcastle",
+      "time": "18:55",
+      "horse": "GENEROUS RASCAL",
+      "price": "6/1",
+      "runners": 13,
+      "liveHorse": "KIMBARA",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "KIMBARA",
+        "price": "11/10",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-30T18:40:50.580Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1427,
+    "recorded": 1428,
     "pick": {
-      "settled": 1419,
+      "settled": 1420,
       "won": 286,
-      "pl": -265.36,
-      "roi": -18.7
+      "pl": -266.36,
+      "roi": -18.8
     },
     "favourite": {
-      "settled": 1412,
+      "settled": 1413,
       "won": 484,
-      "pl": -72.37,
-      "roi": -5.1
+      "pl": -73.37,
+      "roi": -5.2
     },
     "agree": {
       "settled": 417,
@@ -39282,10 +39309,10 @@
       "roi": -3.5
     },
     "disagree": {
-      "settled": 1002,
+      "settled": 1003,
       "won": 124,
-      "pl": -250.82,
-      "roi": -25
+      "pl": -251.82,
+      "roi": -25.1
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
