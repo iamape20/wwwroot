@@ -6067,8 +6067,46 @@
       "pl": 3.26,
       "potAfter": 75.81,
       "settledAt": "2026-12-30T13:22:48.496Z"
+    },
+    {
+      "id": "2026-12-30|Haydock|14:18|TRIP|SENATOR",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2026-12-30",
+      "course": "Haydock",
+      "time": "14:18",
+      "horse": "SENATOR",
+      "decidedAt": "2026-12-30T14:11:17.419Z",
+      "minutesBeforeOff": 7,
+      "potBefore": 75.81,
+      "claude": {
+        "action": "skip",
+        "reason": "False match: the drop in trip was last time, and today he goes up from 2m4f to over 3m1f."
+      },
+      "eventId": "35250099046102002",
+      "marketId": "35250099119302023",
+      "runnerId": "35250099121308023",
+      "price": 5.7,
+      "available": 162.3,
+      "lay": 5.8,
+      "depth": [
+        [
+          5.7,
+          162.3
+        ],
+        [
+          5.6,
+          426.44
+        ],
+        [
+          5.5,
+          422.72
+        ]
+      ],
+      "status": "skipped",
+      "reason": "Claude decided not to bet: False match: the drop in trip was last time, and today he goes up from 2m4f to over 3m1f."
     }
   ],
-  "updatedAt": "2026-12-30T14:01:40.773Z",
+  "updatedAt": "2026-12-30T14:11:17.419Z",
   "bankPeak": 109.65222
 }
