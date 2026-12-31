@@ -39673,10 +39673,14 @@
       "fav": {
         "horse": "ABRAHAMSEN",
         "price": "5/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "11/8"
       },
       "recordedAt": "2026-12-31T13:11:08.092Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "11/8"
     },
     {
       "id": "2026-12-31|Punchestown|13:31",
@@ -39715,10 +39719,29 @@
       },
       "recordedAt": "2026-12-31T13:31:05.718Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-31|Warwick|13:50",
+      "date": "2026-12-31",
+      "course": "Warwick",
+      "time": "13:50",
+      "horse": "IMPERIAL BEDE",
+      "price": "5/2",
+      "runners": 10,
+      "liveHorse": "IMPERIAL BEDE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "IMPERIAL BEDE",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-31T13:41:14.430Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1444,
+    "recorded": 1445,
     "pick": {
       "settled": 1432,
       "won": 289,
