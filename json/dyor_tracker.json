@@ -39696,10 +39696,18 @@
       "fav": {
         "horse": "FALLACY",
         "price": "5/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-31T13:21:19.605Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/8",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-31|Uttoxeter|13:40",
@@ -39738,27 +39746,65 @@
       },
       "recordedAt": "2026-12-31T13:41:14.430Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-31|Punchestown|14:06",
+      "date": "2026-12-31",
+      "course": "Punchestown",
+      "time": "14:06",
+      "horse": "EL FABIOLO",
+      "price": "4/6",
+      "runners": 5,
+      "liveHorse": "EL FABIOLO",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "EL FABIOLO",
+        "price": "4/6",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-31T13:51:05.344Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-31|Lingfield|14:00",
+      "date": "2026-12-31",
+      "course": "Lingfield",
+      "time": "14:00",
+      "horse": "HEART OF GLASS",
+      "price": "1/1",
+      "runners": 10,
+      "liveHorse": "HEART OF GLASS",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "HEART OF GLASS",
+        "price": "1/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-31T13:51:05.369Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1445,
+    "recorded": 1447,
     "pick": {
-      "settled": 1432,
+      "settled": 1433,
       "won": 289,
-      "pl": -255.02,
-      "roi": -17.8
+      "pl": -256.02,
+      "roi": -17.9
     },
     "favourite": {
-      "settled": 1431,
+      "settled": 1432,
       "won": 494,
-      "pl": -66.5,
-      "roi": -4.6
+      "pl": -67.5,
+      "roi": -4.7
     },
     "agree": {
-      "settled": 421,
+      "settled": 422,
       "won": 164,
-      "pl": -12.35,
-      "roi": -2.9
+      "pl": -13.35,
+      "roi": -3.2
     },
     "disagree": {
       "settled": 1011,
