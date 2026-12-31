@@ -2004,7 +2004,8 @@ async function loadRace(
         // A horse withdrawn at the start stays on the frozen card and had no label at all (30 Dec 2026, HIGH POINT).
         // Only from a full result, and at most 2 missing: more than that is a cut-short result (same rule as placeTerms.js).
         const missing = resultDetail && resultDetail.fullField === true && resultPlacesList.length
-            ? (response.race.runners || []).map(r => resultKey(r.name)).filter(k => ![...resultPlacesList, ...nonFinishersList].some(x => resultKey(x.name) === k))
+            // runners, not response.race.runners: two earlier non-runners plus one at the start made 3 and hid the label (31 Dec).
+            ? runners.map(r => resultKey(r.name)).filter(k =>![...resultPlacesList, ...nonFinishersList].some(x => resultKey(x.name) === k))
             : [];
         const didNotRun = new Set(missing.length <= 2 ? missing : []);
         const finishPill = name => {
