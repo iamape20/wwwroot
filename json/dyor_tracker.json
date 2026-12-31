@@ -40002,10 +40002,18 @@
       "fav": {
         "horse": "COLONNADE",
         "price": "7/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-31T15:01:15.410Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-31|Uttoxeter|15:25",
@@ -40044,27 +40052,46 @@
       },
       "recordedAt": "2026-12-31T15:20:48.270Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-31|Lingfield|15:40",
+      "date": "2026-12-31",
+      "course": "Lingfield",
+      "time": "15:40",
+      "horse": "THUNDERING BREEZE",
+      "price": "7/4",
+      "runners": 12,
+      "liveHorse": "THUNDERING BREEZE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "THUNDERING BREEZE",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-31T15:30:43.511Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1457,
+    "recorded": 1458,
     "pick": {
-      "settled": 1440,
+      "settled": 1441,
       "won": 289,
-      "pl": -263.02,
+      "pl": -264.02,
       "roi": -18.3
     },
     "favourite": {
-      "settled": 1438,
+      "settled": 1439,
       "won": 494,
-      "pl": -73.5,
-      "roi": -5.1
+      "pl": -74.5,
+      "roi": -5.2
     },
     "agree": {
-      "settled": 422,
+      "settled": 423,
       "won": 164,
-      "pl": -13.35,
-      "roi": -3.2
+      "pl": -14.35,
+      "roi": -3.4
     },
     "disagree": {
       "settled": 1018,
