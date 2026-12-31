@@ -39956,10 +39956,18 @@
       "fav": {
         "horse": "KOUROSH",
         "price": "10/3",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "10/3",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-31T14:50:51.730Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "17/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-31|Punchestown|15:16",
@@ -40017,21 +40025,40 @@
       },
       "recordedAt": "2026-12-31T15:10:51.720Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-31|Warwick|15:35",
+      "date": "2026-12-31",
+      "course": "Warwick",
+      "time": "15:35",
+      "horse": "SLAVETOTHERHYTHM",
+      "price": "9/1",
+      "runners": 15,
+      "liveHorse": "WALKONSEAS",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "WALKONSEAS",
+        "price": "8/11",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-31T15:20:48.270Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1456,
+    "recorded": 1457,
     "pick": {
-      "settled": 1439,
+      "settled": 1440,
       "won": 289,
-      "pl": -262.02,
-      "roi": -18.2
+      "pl": -263.02,
+      "roi": -18.3
     },
     "favourite": {
-      "settled": 1437,
+      "settled": 1438,
       "won": 494,
-      "pl": -72.5,
-      "roi": -5
+      "pl": -73.5,
+      "roi": -5.1
     },
     "agree": {
       "settled": 422,
@@ -40040,9 +40067,9 @@
       "roi": -3.2
     },
     "disagree": {
-      "settled": 1017,
+      "settled": 1018,
       "won": 125,
-      "pl": -248.67,
+      "pl": -249.67,
       "roi": -24.5
     }
   },
