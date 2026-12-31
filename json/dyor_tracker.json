@@ -39502,10 +39502,16 @@
       "fav": {
         "horse": "SPINNINGAYARN",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "2/1"
       },
       "recordedAt": "2026-12-31T12:11:16.561Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-31|Uttoxeter|12:30",
@@ -39544,14 +39550,52 @@
       },
       "recordedAt": "2026-12-31T12:31:10.023Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-31|Punchestown|12:56",
+      "date": "2026-12-31",
+      "course": "Punchestown",
+      "time": "12:56",
+      "horse": "KOBALT ST GEORGES",
+      "price": "4/1",
+      "runners": 14,
+      "liveHorse": "THREE IN A ROW",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "THREE IN A ROW",
+        "price": "3/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-31T12:41:18.466Z",
+      "stake": 1
+    },
+    {
+      "id": "2026-12-31|Lingfield|12:50",
+      "date": "2026-12-31",
+      "course": "Lingfield",
+      "time": "12:50",
+      "horse": "BACHA",
+      "price": "8/13",
+      "runners": 9,
+      "liveHorse": "BACHA",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "BACHA",
+        "price": "8/13",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-31T12:41:18.490Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1437,
+    "recorded": 1439,
     "pick": {
-      "settled": 1428,
+      "settled": 1429,
       "won": 289,
-      "pl": -251.02,
+      "pl": -252.02,
       "roi": -17.6
     },
     "favourite": {
@@ -39567,10 +39611,10 @@
       "roi": -2.7
     },
     "disagree": {
-      "settled": 1008,
+      "settled": 1009,
       "won": 125,
-      "pl": -239.67,
-      "roi": -23.8
+      "pl": -240.67,
+      "roi": -23.9
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
