@@ -39754,10 +39754,14 @@
       "fav": {
         "horse": "IMPERIAL BEDE",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "9/4"
       },
       "recordedAt": "2026-12-31T13:41:14.430Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "9/4"
     },
     {
       "id": "2026-12-31|Punchestown|14:06",
@@ -39815,10 +39819,29 @@
       },
       "recordedAt": "2026-12-31T14:01:46.344Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-31|Warwick|14:25",
+      "date": "2026-12-31",
+      "course": "Warwick",
+      "time": "14:25",
+      "horse": "BALLYMOREEN",
+      "price": "4/1",
+      "runners": 13,
+      "liveHorse": "SO YOU KNOW",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SO YOU KNOW",
+        "price": "10/3",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-31T14:11:16.405Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1448,
+    "recorded": 1449,
     "pick": {
       "settled": 1434,
       "won": 289,
