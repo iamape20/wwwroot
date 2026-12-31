@@ -39402,10 +39402,14 @@
       "fav": {
         "horse": "TRIBE",
         "price": "8/13",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "4/9"
       },
       "recordedAt": "2026-12-31T11:31:47.973Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "4/9"
     },
     {
       "id": "2026-12-31|Uttoxeter|11:55",
@@ -39425,10 +39429,29 @@
       },
       "recordedAt": "2026-12-31T11:41:20.422Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-31|Warwick|12:05",
+      "date": "2026-12-31",
+      "course": "Warwick",
+      "time": "12:05",
+      "horse": "AWAYTHELAD",
+      "price": "15/2",
+      "runners": 9,
+      "liveHorse": "IN THE AGE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "IN THE AGE",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-31T11:51:32.323Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1432,
+    "recorded": 1433,
     "pick": {
       "settled": 1426,
       "won": 289,
