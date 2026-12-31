@@ -39527,10 +39527,14 @@
       "fav": {
         "horse": "TRIAL BY JURY",
         "price": "2/7",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "1/3"
       },
       "recordedAt": "2026-12-31T12:21:23.906Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "1/3"
     },
     {
       "id": "2026-12-31|Warwick|12:40",
@@ -39588,10 +39592,29 @@
       },
       "recordedAt": "2026-12-31T12:41:18.490Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-31|Uttoxeter|13:05",
+      "date": "2026-12-31",
+      "course": "Uttoxeter",
+      "time": "13:05",
+      "horse": "KARMA POLICE",
+      "price": "7/4",
+      "runners": 8,
+      "liveHorse": "KARMA POLICE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "KARMA POLICE",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-31T12:51:23.996Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1439,
+    "recorded": 1440,
     "pick": {
       "settled": 1429,
       "won": 289,
