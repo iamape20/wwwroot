@@ -39550,10 +39550,18 @@
       "fav": {
         "horse": "VRHELIGONNE",
         "price": "7/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "6/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-31T12:31:10.023Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "8/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-31|Punchestown|12:56",
@@ -39588,10 +39596,14 @@
       "fav": {
         "horse": "BACHA",
         "price": "8/13",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "4/7"
       },
       "recordedAt": "2026-12-31T12:41:18.490Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "4/7"
     },
     {
       "id": "2026-12-31|Uttoxeter|13:05",
@@ -39611,21 +39623,40 @@
       },
       "recordedAt": "2026-12-31T12:51:23.996Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-31|Warwick|13:15",
+      "date": "2026-12-31",
+      "course": "Warwick",
+      "time": "13:15",
+      "horse": "CHURCHMAN",
+      "price": "11/1",
+      "runners": 13,
+      "liveHorse": "DEBRAVE SOLDIER",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "DEBRAVE SOLDIER",
+        "price": "11/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-31T13:01:22.157Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1440,
+    "recorded": 1441,
     "pick": {
-      "settled": 1429,
+      "settled": 1430,
       "won": 289,
-      "pl": -252.02,
-      "roi": -17.6
+      "pl": -253.02,
+      "roi": -17.7
     },
     "favourite": {
-      "settled": 1428,
+      "settled": 1429,
       "won": 494,
-      "pl": -63.5,
-      "roi": -4.4
+      "pl": -64.5,
+      "roi": -4.5
     },
     "agree": {
       "settled": 420,
@@ -39634,9 +39665,9 @@
       "roi": -2.7
     },
     "disagree": {
-      "settled": 1009,
+      "settled": 1010,
       "won": 125,
-      "pl": -240.67,
+      "pl": -241.67,
       "roi": -23.9
     }
   },
