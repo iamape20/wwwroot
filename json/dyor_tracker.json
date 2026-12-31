@@ -39448,10 +39448,18 @@
       "fav": {
         "horse": "IN THE AGE",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "15/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-31T11:51:32.323Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "13/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-31|Lingfield|12:15",
@@ -39467,10 +39475,18 @@
       "fav": {
         "horse": "SEVEN QUESTIONS",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-31T12:01:53.323Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "6/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-31|Punchestown|12:21",
@@ -39509,21 +39525,40 @@
       },
       "recordedAt": "2026-12-31T12:21:23.906Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-31|Warwick|12:40",
+      "date": "2026-12-31",
+      "course": "Warwick",
+      "time": "12:40",
+      "horse": "LADIES DAY",
+      "price": "13/2",
+      "runners": 18,
+      "liveHorse": "VRHELIGONNE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "VRHELIGONNE",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-31T12:31:10.023Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1436,
+    "recorded": 1437,
     "pick": {
-      "settled": 1426,
+      "settled": 1428,
       "won": 289,
-      "pl": -249.02,
-      "roi": -17.5
+      "pl": -251.02,
+      "roi": -17.6
     },
     "favourite": {
-      "settled": 1426,
+      "settled": 1428,
       "won": 494,
-      "pl": -61.5,
-      "roi": -4.3
+      "pl": -63.5,
+      "roi": -4.4
     },
     "agree": {
       "settled": 420,
@@ -39532,10 +39567,10 @@
       "roi": -2.7
     },
     "disagree": {
-      "settled": 1006,
+      "settled": 1008,
       "won": 125,
-      "pl": -237.67,
-      "roi": -23.6
+      "pl": -239.67,
+      "roi": -23.8
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
