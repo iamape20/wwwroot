@@ -39425,10 +39425,14 @@
       "fav": {
         "horse": "KELIJOE",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "11/4"
       },
       "recordedAt": "2026-12-31T11:41:20.422Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "11/4"
     },
     {
       "id": "2026-12-31|Warwick|12:05",
@@ -39467,10 +39471,29 @@
       },
       "recordedAt": "2026-12-31T12:01:53.323Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-31|Punchestown|12:21",
+      "date": "2026-12-31",
+      "course": "Punchestown",
+      "time": "12:21",
+      "horse": "BUILT BY BALLYMORE",
+      "price": "7/2",
+      "runners": 10,
+      "liveHorse": "SPINNINGAYARN",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SPINNINGAYARN",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-31T12:11:16.561Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1434,
+    "recorded": 1435,
     "pick": {
       "settled": 1426,
       "won": 289,
