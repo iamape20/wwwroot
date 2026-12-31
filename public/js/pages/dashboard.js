@@ -337,7 +337,7 @@ async function renderPlaceValue() {
     const ord = n => n + (["th", "st", "nd", "rd"][(n % 100 - 20) % 10] || ["th", "st", "nd", "rd"][n % 100] || "th");
     const res = b => b.outcome === "placed" ? ` <span class="record-plus">${b.pos ? ord(b.pos) : "placed"} ${pts(b.pl)}</span>`
         : b.outcome === "lost" ? ` <span class="record-minus">${b.pos && b.pos < 99 ? `${ord(b.pos)}${b.places && b.pos > b.places ? ` (${b.places} paid)` : ""}` : "unplaced"} ${pts(b.pl)}</span>`
-        : b.outcome === "void" ? " void" : "";
+        : b.outcome === "void" ? " void" : b.out ? ` ${escapeHtml(b.out)}, void` : "";
     const line = b => `<div class="nap-meta"><b>${escapeHtml(String(b.horse || "").toUpperCase())}</b> to place (${b.places} places) at ${b.price} • ${escapeHtml(b.course || "")} ${escapeHtml(b.time || "")} • worth ${Number(b.value).toFixed(2)}x${b.paper ? " • paper" : ""}${res(b)}</div>`;
     // Site rebuilt around place value (user 2026-12-30 "option 1"): this box leads the page, full width. Today's bets
     // from both lines (1.30+ and the lower 1.25-1.30 line), a plain how-it-works line, the REAL-money record, and a link
