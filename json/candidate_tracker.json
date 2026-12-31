@@ -13739,7 +13739,9 @@
       "rating": 78.8,
       "runners": 9,
       "recordedAt": "2026-12-31T15:10:48.625Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "1/2"
     },
     {
       "id": "2026-12-31|Warwick|15:35",
@@ -13751,15 +13753,19 @@
       "rating": 80.6,
       "runners": 15,
       "recordedAt": "2026-12-31T15:20:47.218Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "8/11",
+      "pl": -1,
+      "settledAt": "lost"
     }
   ],
   "stats": {
     "recorded": 836,
-    "settled": 821,
+    "settled": 822,
     "won": 403,
-    "pl": -37.85,
-    "roi": -4.6
+    "pl": -38.85,
+    "roi": -4.7
   },
   "lastBackfill": 1798729848666
 }
