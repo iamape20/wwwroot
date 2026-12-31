@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:21:06.964Z",
+  "generatedAt": "2026-12-31T14:30:50.796Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2026-12-31",
       "course": "Punchestown",
       "off": "14:06",
-      "horse": "EL FABIOLO"
-    }
-  ],
-  "recent": [
+      "horse": "EL FABIOLO",
+      "phase": "STOPPED",
+      "result": "won",
+      "bsp": null,
+      "pl": null,
+      "settledAt": null
+    },
     {
       "date": "2026-12-31",
       "course": "Lingfield",
@@ -174,21 +179,10 @@
       "bsp": null,
       "pl": 0,
       "settledAt": "lost"
-    },
-    {
-      "date": "2026-12-28",
-      "course": "Catterick",
-      "off": "13:17",
-      "horse": "L'AMANDINE",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 1.1856795,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2026-12-31T14:21:06.815Z",
+    "updatedAt": "2026-12-31T14:30:50.670Z",
     "claude": {
       "races": 38,
       "won": 7,
