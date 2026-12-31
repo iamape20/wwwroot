@@ -39654,10 +39654,16 @@
       "fav": {
         "horse": "DEBRAVE SOLDIER",
         "price": "11/4",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "15/8"
       },
       "recordedAt": "2026-12-31T13:01:22.157Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "12/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-31|Lingfield|13:25",
@@ -39723,10 +39729,16 @@
       "fav": {
         "horse": "ONE FOR RIAN",
         "price": "11/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-31T13:31:05.718Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "15/2"
     },
     {
       "id": "2026-12-31|Warwick|13:50",
@@ -39784,21 +39796,40 @@
       },
       "recordedAt": "2026-12-31T13:51:05.369Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-31|Uttoxeter|14:15",
+      "date": "2026-12-31",
+      "course": "Uttoxeter",
+      "time": "14:15",
+      "horse": "BERRY EDGE",
+      "price": "9/2",
+      "runners": 12,
+      "liveHorse": "AMBERELLI",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "AMBERELLI",
+        "price": "13/8",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-31T14:01:46.344Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1447,
+    "recorded": 1448,
     "pick": {
-      "settled": 1433,
+      "settled": 1434,
       "won": 289,
-      "pl": -256.02,
+      "pl": -257.02,
       "roi": -17.9
     },
     "favourite": {
-      "settled": 1432,
+      "settled": 1433,
       "won": 494,
-      "pl": -67.5,
-      "roi": -4.7
+      "pl": -68.5,
+      "roi": -4.8
     },
     "agree": {
       "settled": 422,
@@ -39807,10 +39838,10 @@
       "roi": -3.2
     },
     "disagree": {
-      "settled": 1011,
+      "settled": 1012,
       "won": 125,
-      "pl": -242.67,
-      "roi": -24
+      "pl": -243.67,
+      "roi": -24.1
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
