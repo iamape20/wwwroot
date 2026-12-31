@@ -39577,10 +39577,18 @@
       "fav": {
         "horse": "THREE IN A ROW",
         "price": "3/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/2",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-31T12:41:18.466Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-31|Lingfield|12:50",
@@ -39619,10 +39627,18 @@
       "fav": {
         "horse": "KARMA POLICE",
         "price": "7/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "2/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-31T12:51:23.996Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "2/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-31|Warwick|13:15",
@@ -39661,33 +39677,52 @@
       },
       "recordedAt": "2026-12-31T13:11:08.092Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-31|Punchestown|13:31",
+      "date": "2026-12-31",
+      "course": "Punchestown",
+      "time": "13:31",
+      "horse": "FALLACY",
+      "price": "5/4",
+      "runners": 16,
+      "liveHorse": "FALLACY",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "FALLACY",
+        "price": "5/4",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-31T13:21:19.605Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1442,
+    "recorded": 1443,
     "pick": {
-      "settled": 1430,
+      "settled": 1432,
       "won": 289,
-      "pl": -253.02,
-      "roi": -17.7
+      "pl": -255.02,
+      "roi": -17.8
     },
     "favourite": {
-      "settled": 1429,
+      "settled": 1431,
       "won": 494,
-      "pl": -64.5,
-      "roi": -4.5
+      "pl": -66.5,
+      "roi": -4.6
     },
     "agree": {
-      "settled": 420,
+      "settled": 421,
       "won": 164,
-      "pl": -11.35,
-      "roi": -2.7
+      "pl": -12.35,
+      "roi": -2.9
     },
     "disagree": {
-      "settled": 1010,
+      "settled": 1011,
       "won": 125,
-      "pl": -241.67,
-      "roi": -23.9
+      "pl": -242.67,
+      "roi": -24
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
