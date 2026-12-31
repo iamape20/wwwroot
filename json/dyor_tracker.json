@@ -39929,10 +39929,18 @@
       "fav": {
         "horse": "STREAMSFORTH LAD",
         "price": "10/3",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "3/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2026-12-31T14:41:01.400Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "6/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2026-12-31|Warwick|15:00",
@@ -39990,20 +39998,39 @@
       },
       "recordedAt": "2026-12-31T15:01:15.410Z",
       "stake": 1
+    },
+    {
+      "id": "2026-12-31|Uttoxeter|15:25",
+      "date": "2026-12-31",
+      "course": "Uttoxeter",
+      "time": "15:25",
+      "horse": "GREY DAY",
+      "price": "100/1",
+      "runners": 9,
+      "liveHorse": "MIFA D'AIRY",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MIFA D'AIRY",
+        "price": "4/7",
+        "stake": 1
+      },
+      "recordedAt": "2026-12-31T15:10:51.720Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1455,
+    "recorded": 1456,
     "pick": {
-      "settled": 1438,
+      "settled": 1439,
       "won": 289,
-      "pl": -261.02,
+      "pl": -262.02,
       "roi": -18.2
     },
     "favourite": {
-      "settled": 1436,
+      "settled": 1437,
       "won": 494,
-      "pl": -71.5,
+      "pl": -72.5,
       "roi": -5
     },
     "agree": {
@@ -40013,12 +40040,12 @@
       "roi": -3.2
     },
     "disagree": {
-      "settled": 1016,
+      "settled": 1017,
       "won": 125,
-      "pl": -247.67,
-      "roi": -24.4
+      "pl": -248.67,
+      "roi": -24.5
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
-  "lastBackfill": 1798718513367
+  "lastBackfill": 1798729851738
 }
