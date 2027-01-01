@@ -41246,25 +41246,52 @@
       "fav": {
         "horse": "UNCLE SAM",
         "price": "10/11",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "1/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-01T16:51:08.708Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "16/1",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2027-01-01|Newcastle|17:30",
+      "date": "2027-01-01",
+      "course": "Newcastle",
+      "time": "17:30",
+      "horse": "AUNTIE JO",
+      "price": "11/4",
+      "runners": 7,
+      "liveHorse": "AUNTIE JO",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "AUNTIE JO",
+        "price": "11/4",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T17:21:12.474Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1500,
+    "recorded": 1501,
     "pick": {
-      "settled": 1487,
+      "settled": 1488,
       "won": 298,
-      "pl": -280.53,
+      "pl": -281.53,
       "roi": -18.9
     },
     "favourite": {
-      "settled": 1483,
+      "settled": 1484,
       "won": 506,
-      "pl": -91.05,
-      "roi": -6.1
+      "pl": -92.05,
+      "roi": -6.2
     },
     "agree": {
       "settled": 440,
@@ -41273,10 +41300,10 @@
       "roi": -3.1
     },
     "disagree": {
-      "settled": 1047,
+      "settled": 1048,
       "won": 126,
-      "pl": -267.07,
-      "roi": -25.5
+      "pl": -268.07,
+      "roi": -25.6
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",

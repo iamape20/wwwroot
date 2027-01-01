@@ -6298,8 +6298,46 @@
       "pl": 21.73,
       "potAfter": 93.81,
       "settledAt": "2027-01-01T15:11:14.058Z"
+    },
+    {
+      "id": "2027-01-01|Newcastle|17:30|TRIP|BIBENDUM",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2027-01-01",
+      "course": "Newcastle",
+      "time": "17:30",
+      "horse": "BIBENDUM",
+      "decidedAt": "2027-01-01T17:21:09.648Z",
+      "minutesBeforeOff": 9,
+      "potBefore": 93.81,
+      "claude": {
+        "action": "skip",
+        "reason": "False match: the drop in trip was last time, and today's race is over the same course and distance."
+      },
+      "eventId": "35267271553102002",
+      "marketId": "35267271629201002",
+      "runnerId": "35267271630210002",
+      "price": 5.4,
+      "available": 269.26,
+      "lay": 5.5,
+      "depth": [
+        [
+          5.4,
+          269.26
+        ],
+        [
+          5.3,
+          251.93
+        ],
+        [
+          5.2,
+          223.64
+        ]
+      ],
+      "status": "skipped",
+      "reason": "Claude decided not to bet: False match: the drop in trip was last time, and today's race is over the same course and distance."
     }
   ],
-  "updatedAt": "2027-01-01T17:11:04.023Z",
+  "updatedAt": "2027-01-01T17:21:09.648Z",
   "bankPeak": 109.65222
 }
