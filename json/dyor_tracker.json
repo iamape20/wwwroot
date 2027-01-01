@@ -40358,10 +40358,18 @@
       "fav": {
         "horse": "LANZHOU",
         "price": "6/5",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/10",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-01T12:31:27.160Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/10",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Exeter|12:55",
@@ -40381,27 +40389,65 @@
       },
       "recordedAt": "2027-01-01T12:41:42.577Z",
       "stake": 1
+    },
+    {
+      "id": "2027-01-01|Musselburgh|13:00",
+      "date": "2027-01-01",
+      "course": "Musselburgh",
+      "time": "13:00",
+      "horse": "JERICOACOARA",
+      "price": "4/1",
+      "runners": 6,
+      "liveHorse": "SOLDIER IN MAYO",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SOLDIER IN MAYO",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T12:51:44.807Z",
+      "stake": 1
+    },
+    {
+      "id": "2027-01-01|Windsor|13:05",
+      "date": "2027-01-01",
+      "course": "Windsor",
+      "time": "13:05",
+      "horse": "GUARD DUTY",
+      "price": "14/1",
+      "runners": 11,
+      "liveHorse": "MANLAGA",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MANLAGA",
+        "price": "7/2",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T12:51:44.855Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1467,
+    "recorded": 1469,
     "pick": {
-      "settled": 1460,
+      "settled": 1461,
       "won": 298,
-      "pl": -253.53,
+      "pl": -254.53,
       "roi": -17.4
     },
     "favourite": {
-      "settled": 1459,
+      "settled": 1460,
       "won": 506,
-      "pl": -67.05,
-      "roi": -4.6
+      "pl": -68.05,
+      "roi": -4.7
     },
     "agree": {
-      "settled": 434,
+      "settled": 435,
       "won": 172,
-      "pl": -7.45,
-      "roi": -1.7
+      "pl": -8.45,
+      "roi": -1.9
     },
     "disagree": {
       "settled": 1026,
