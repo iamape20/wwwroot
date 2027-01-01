@@ -40578,10 +40578,16 @@
       "fav": {
         "horse": "THE COBBLERS WIFE",
         "price": "7/2",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "7/2"
       },
       "recordedAt": "2027-01-01T13:31:41.108Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Newcastle|13:44",
@@ -40597,10 +40603,18 @@
       "fav": {
         "horse": "GEO",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-01T13:31:41.137Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Windsor|13:38",
@@ -40635,10 +40649,18 @@
       "fav": {
         "horse": "AEQUITAS",
         "price": "11/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "3/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-01T13:41:19.420Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Exeter|14:05",
@@ -40658,21 +40680,59 @@
       },
       "recordedAt": "2027-01-01T13:51:31.056Z",
       "stake": 1
+    },
+    {
+      "id": "2027-01-01|Musselburgh|14:10",
+      "date": "2027-01-01",
+      "course": "Musselburgh",
+      "time": "14:10",
+      "horse": "GO WEST",
+      "price": "11/10",
+      "runners": 5,
+      "liveHorse": "GO WEST",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "GO WEST",
+        "price": "11/10",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T14:03:05.139Z",
+      "stake": 1
+    },
+    {
+      "id": "2027-01-01|Windsor|14:13",
+      "date": "2027-01-01",
+      "course": "Windsor",
+      "time": "14:13",
+      "horse": "KADO SACREE",
+      "price": "13/2",
+      "runners": 11,
+      "liveHorse": "LE TIEP'S SACRE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "LE TIEP'S SACRE",
+        "price": "7/2",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T14:03:06.431Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1478,
+    "recorded": 1480,
     "pick": {
-      "settled": 1468,
+      "settled": 1471,
       "won": 298,
-      "pl": -261.53,
-      "roi": -17.8
+      "pl": -264.53,
+      "roi": -18
     },
     "favourite": {
-      "settled": 1467,
+      "settled": 1469,
       "won": 506,
-      "pl": -75.05,
-      "roi": -5.1
+      "pl": -77.05,
+      "roi": -5.2
     },
     "agree": {
       "settled": 437,
@@ -40681,10 +40741,10 @@
       "roi": -2.4
     },
     "disagree": {
-      "settled": 1031,
+      "settled": 1034,
       "won": 126,
-      "pl": -251.07,
-      "roi": -24.4
+      "pl": -254.07,
+      "roi": -24.6
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
