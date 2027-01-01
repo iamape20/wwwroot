@@ -2959,3 +2959,6 @@ button {
     #placeValueBox:not(.m-open) > .nap-label, #glanceBox:not(.m-open) #glanceTitle { margin-bottom: 0; }
     #placeValueBox.place-hero:not(.m-open) { padding-top: 12px; padding-bottom: 12px; }
 }
+/* Phones (user 2027-01-01 "and MarketWatch hide also"): Market watch (bookmaker price moves, not a tip) is left off
+   phones completely; it stays folded on wider screens. */
+@media (max-width: 700px) { #marketStrip { display: none !important; } }
