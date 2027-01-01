@@ -40420,10 +40420,18 @@
       "fav": {
         "horse": "SOLDIER IN MAYO",
         "price": "7/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-01T12:51:44.807Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "4/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Windsor|13:05",
@@ -40481,21 +40489,59 @@
       },
       "recordedAt": "2027-01-01T13:01:27.025Z",
       "stake": 1
+    },
+    {
+      "id": "2027-01-01|Musselburgh|13:35",
+      "date": "2027-01-01",
+      "course": "Musselburgh",
+      "time": "13:35",
+      "horse": "SANILAM",
+      "price": "9/4",
+      "runners": 6,
+      "liveHorse": "WISE EAGLE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "WISE EAGLE",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T13:21:27.779Z",
+      "stake": 1
+    },
+    {
+      "id": "2027-01-01|Exeter|13:30",
+      "date": "2027-01-01",
+      "course": "Exeter",
+      "time": "13:30",
+      "horse": "GINGERBRED",
+      "price": "3/1",
+      "runners": 5,
+      "liveHorse": "SNAPDANCE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "SNAPDANCE",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T13:21:27.807Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1471,
+    "recorded": 1473,
     "pick": {
-      "settled": 1463,
+      "settled": 1464,
       "won": 298,
-      "pl": -256.53,
-      "roi": -17.5
+      "pl": -257.53,
+      "roi": -17.6
     },
     "favourite": {
-      "settled": 1462,
+      "settled": 1463,
       "won": 506,
-      "pl": -70.05,
-      "roi": -4.8
+      "pl": -71.05,
+      "roi": -4.9
     },
     "agree": {
       "settled": 436,
@@ -40504,9 +40550,9 @@
       "roi": -2.2
     },
     "disagree": {
-      "settled": 1027,
+      "settled": 1028,
       "won": 126,
-      "pl": -247.07,
+      "pl": -248.07,
       "roi": -24.1
     }
   },
