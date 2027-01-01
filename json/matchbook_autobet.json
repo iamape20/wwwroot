@@ -2,7 +2,7 @@
   "mode": "DRY RUN",
   "startedAt": "2026-10-29T08:35:35.463Z",
   "startPot": 100,
-  "pot": 73.92,
+  "pot": 72.08,
   "bets": [
     {
       "id": "2026-10-30|Uttoxeter|13:07",
@@ -6254,7 +6254,11 @@
       ],
       "status": "placed",
       "stake": 1.84,
-      "matched": 1.84
+      "matched": 1.84,
+      "result": "lost",
+      "pl": -1.84,
+      "potAfter": 72.08,
+      "settledAt": "2027-01-01T14:50:59.918Z"
     },
     {
       "id": "2027-01-01|Tramore|14:55",
@@ -6292,6 +6296,6 @@
       "matched": 7.39
     }
   ],
-  "updatedAt": "2027-01-01T14:41:18.657Z",
+  "updatedAt": "2027-01-01T14:51:00.217Z",
   "bankPeak": 109.65222
 }
