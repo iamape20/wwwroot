@@ -40855,10 +40855,18 @@
       "fav": {
         "horse": "IN LIMBO",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-01T14:31:07.595Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "18/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Tramore|14:55",
@@ -40935,21 +40943,40 @@
       },
       "recordedAt": "2027-01-01T14:51:02.188Z",
       "stake": 1
+    },
+    {
+      "id": "2027-01-01|Exeter|15:15",
+      "date": "2027-01-01",
+      "course": "Exeter",
+      "time": "15:15",
+      "horse": "ICED SPIRIT",
+      "price": "33/1",
+      "runners": 15,
+      "liveHorse": "OAKWORTH",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "OAKWORTH",
+        "price": "9/4",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T15:01:10.644Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1489,
+    "recorded": 1490,
     "pick": {
-      "settled": 1476,
+      "settled": 1477,
       "won": 298,
-      "pl": -269.53,
+      "pl": -270.53,
       "roi": -18.3
     },
     "favourite": {
-      "settled": 1473,
+      "settled": 1474,
       "won": 506,
-      "pl": -81.05,
-      "roi": -5.5
+      "pl": -82.05,
+      "roi": -5.6
     },
     "agree": {
       "settled": 438,
@@ -40958,9 +40985,9 @@
       "roi": -2.6
     },
     "disagree": {
-      "settled": 1038,
+      "settled": 1039,
       "won": 126,
-      "pl": -258.07,
+      "pl": -259.07,
       "roi": -24.9
     }
   },
