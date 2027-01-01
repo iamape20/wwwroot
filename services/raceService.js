@@ -109,6 +109,10 @@ async function getRace(meetingId, raceIndex) {
             class: race.race_class,
             verdict: race.verdict,
             bettingForecast: race.betting_forecast,
+            // Withdrawn horses the two-hourly card rebuild has left off the card: the page never said they were out while
+            // the analyst's verdict still tipped one (1 Jan 2027: JONZAC, Tramore 13:45). Names only, for the page's list.
+            withdrawn: [...new Set((oddsHistory?.nonRunners || []).map(n => String(n).toUpperCase()))]
+                .filter(n => !(ratingsRace ? ratingsRace.runners : race.runners).some(r => String(r?.name || "").toUpperCase() === n)),
             // Single race abandoned (24 Dec, js/dropAbandoned.js): kept on the card, every runner a non-runner.
             abandoned: !!(ratingsRace?.abandoned || race.abandoned),
             drawAdvantage: ratingsRace?.draw_advantage || "None",

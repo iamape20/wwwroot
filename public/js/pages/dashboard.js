@@ -1298,7 +1298,8 @@ function renderResultBanner(detail) {
             cards.sort((a, b) => toFinish
                 ? (pos.get(a.dataset.horse) ?? 999) - (pos.get(b.dataset.horse) ?? 999) || Number(a.dataset.idx) - Number(b.dataset.idx)
                 : Number(a.dataset.idx) - Number(b.dataset.idx));
-            const ref = cont.querySelector(".runner-card-nonrunner");
+            // Before the heading, not the first card under it, or the heading ends up above the runners.
+            const ref = cont.querySelector(".non-runners-header");
             cards.forEach(c => cont.insertBefore(c, ref));
             btn.dataset.mode = toFinish ? "finish" : "ratings";
             btn.textContent = toFinish ? "Show in rating order" : "Show in finishing order";
@@ -2460,7 +2461,10 @@ async function loadRace(
             runnerFragment
         );
 
-        if (nonRunners.length) {
+        // Withdrawn horses no longer on the card come as names only (raceService.js, 1 Jan 2027).
+        const withdrawn = response.race.withdrawn || [];
+
+        if (nonRunners.length || withdrawn.length) {
 
             const nrFragment =
                 document.createDocumentFragment();
@@ -2474,11 +2478,18 @@ async function loadRace(
                 "non-runners-header";
 
             nrHeader.textContent =
-                `Non-Runners (${nonRunners.length})`;
+                `Non-Runners (${nonRunners.length + withdrawn.length})`;
 
             nrFragment.appendChild(
                 nrHeader
             );
+
+            if (withdrawn.length) {
+                const names = document.createElement("div");
+                names.className = "runner-meta non-runners-names";
+                names.textContent = `${nonRunners.length ? "Also out: " : ""}${withdrawn.join(", ")}`;
+                nrFragment.appendChild(names);
+            }
 
             nonRunners.forEach(
                 runner => {
