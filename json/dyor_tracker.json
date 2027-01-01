@@ -41192,10 +41192,18 @@
       "fav": {
         "horse": "CONCERT BOY",
         "price": "7/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "85/40",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-01T16:21:11.093Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "10/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Southwell|16:45",
@@ -41220,16 +41228,16 @@
   "stats": {
     "recorded": 1499,
     "pick": {
-      "settled": 1485,
+      "settled": 1486,
       "won": 298,
-      "pl": -278.53,
+      "pl": -279.53,
       "roi": -18.8
     },
     "favourite": {
-      "settled": 1481,
+      "settled": 1482,
       "won": 506,
-      "pl": -89.05,
-      "roi": -6
+      "pl": -90.05,
+      "roi": -6.1
     },
     "agree": {
       "settled": 440,
@@ -41238,9 +41246,9 @@
       "roi": -3.1
     },
     "disagree": {
-      "settled": 1045,
+      "settled": 1046,
       "won": 126,
-      "pl": -265.07,
+      "pl": -266.07,
       "roi": -25.4
     }
   },
