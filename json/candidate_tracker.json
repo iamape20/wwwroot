@@ -13793,7 +13793,11 @@
       "rating": 75,
       "runners": 4,
       "recordedAt": "2027-01-01T11:41:46.056Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "1/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Tramore|12:02",
@@ -13838,10 +13842,10 @@
   ],
   "stats": {
     "recorded": 840,
-    "settled": 831,
+    "settled": 832,
     "won": 411,
-    "pl": -34.5,
-    "roi": -4.2
+    "pl": -35.5,
+    "roi": -4.3
   },
   "lastBackfill": 1798786944010
 }
