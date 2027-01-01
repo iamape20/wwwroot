@@ -40630,10 +40630,18 @@
       "fav": {
         "horse": "SACCARY",
         "price": "1/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "10/11",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-01T13:31:41.148Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "10/11",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Southwell|13:50",
@@ -40718,27 +40726,84 @@
       },
       "recordedAt": "2027-01-01T14:03:06.431Z",
       "stake": 1
+    },
+    {
+      "id": "2027-01-01|Tramore|14:20",
+      "date": "2027-01-01",
+      "course": "Tramore",
+      "time": "14:20",
+      "horse": "CHAMP KIELY",
+      "price": "7/2",
+      "runners": 8,
+      "liveHorse": "THE BIG WESTERNER",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "THE BIG WESTERNER",
+        "price": "4/5",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T14:11:42.659Z",
+      "stake": 1
+    },
+    {
+      "id": "2027-01-01|Newcastle|14:19",
+      "date": "2027-01-01",
+      "course": "Newcastle",
+      "time": "14:19",
+      "horse": "ALPINE SIERRA",
+      "price": "12/1",
+      "runners": 12,
+      "liveHorse": "TITAINIUM",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "TITAINIUM",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T14:11:42.707Z",
+      "stake": 1
+    },
+    {
+      "id": "2027-01-01|Southwell|14:25",
+      "date": "2027-01-01",
+      "course": "Southwell",
+      "time": "14:25",
+      "horse": "HITCHED",
+      "price": "11/8",
+      "runners": 6,
+      "liveHorse": "HITCHED",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "HITCHED",
+        "price": "11/8",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T14:11:42.718Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1480,
+    "recorded": 1483,
     "pick": {
-      "settled": 1471,
+      "settled": 1472,
       "won": 298,
-      "pl": -264.53,
+      "pl": -265.53,
       "roi": -18
     },
     "favourite": {
-      "settled": 1469,
+      "settled": 1470,
       "won": 506,
-      "pl": -77.05,
-      "roi": -5.2
+      "pl": -78.05,
+      "roi": -5.3
     },
     "agree": {
-      "settled": 437,
+      "settled": 438,
       "won": 172,
-      "pl": -10.45,
-      "roi": -2.4
+      "pl": -11.45,
+      "roi": -2.6
     },
     "disagree": {
       "settled": 1034,
