@@ -40684,10 +40684,18 @@
       "fav": {
         "horse": "CRYSTAL ORCHARD",
         "price": "3/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "10/3",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-01T13:51:31.056Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "12/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Musselburgh|14:10",
@@ -40788,16 +40796,16 @@
   "stats": {
     "recorded": 1483,
     "pick": {
-      "settled": 1472,
+      "settled": 1473,
       "won": 298,
-      "pl": -265.53,
-      "roi": -18
+      "pl": -266.53,
+      "roi": -18.1
     },
     "favourite": {
-      "settled": 1470,
+      "settled": 1471,
       "won": 506,
-      "pl": -78.05,
-      "roi": -5.3
+      "pl": -79.05,
+      "roi": -5.4
     },
     "agree": {
       "settled": 438,
@@ -40806,9 +40814,9 @@
       "roi": -2.6
     },
     "disagree": {
-      "settled": 1034,
+      "settled": 1035,
       "won": 126,
-      "pl": -254.07,
+      "pl": -255.07,
       "roi": -24.6
     }
   },
