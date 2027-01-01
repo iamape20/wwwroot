@@ -40,7 +40,7 @@
          browser's module cache treats a different query string as a
          different module and busting the entry point alone does not
          bust what it imports. -->
-    <link rel="stylesheet" href="css/app.css?v=20261230a">
+    <link rel="stylesheet" href="css/app.css?v=20270101a">
 	<link rel="icon" href="images/placed-logo.svg?v=1" type="image/svg+xml">
 <link rel="apple-touch-icon" href="images/placed-180.png?v=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
@@ -166,6 +166,27 @@
     </p>
 </footer>
 
+<script>
+/* Phones: fold Today's place bets and Today's races to their title (user 2027-01-01). Folded unless the reader opened
+   it before; the section elements are never re-rendered, so the class survives the 10-minute refreshes. */
+(function () {
+    var MQ = window.matchMedia ? matchMedia("(max-width: 700px)") : null;
+    var boxes = { placeValueBox: "#placeValueBox > .nap-label", glanceBox: "#glanceTitle" };
+    function key(id) { return "epr-open-" + id; }
+    Object.keys(boxes).forEach(function (id) {
+        var el = document.getElementById(id); if (!el) return;
+        var open = false; try { open = localStorage.getItem(key(id)) === "1"; } catch (e) {}
+        el.classList.toggle("m-open", open);
+        el.addEventListener("click", function (ev) {
+            if (!MQ || !MQ.matches) return;
+            var head = ev.target.closest(boxes[id]); if (!head || ev.target.closest("a")) return;
+            var now = !el.classList.contains("m-open");
+            el.classList.toggle("m-open", now);
+            try { localStorage.setItem(key(id), now ? "1" : "0"); } catch (e) {}
+        });
+    });
+})();
+</script>
 </body>
 
 </html>

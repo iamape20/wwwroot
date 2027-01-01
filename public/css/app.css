@@ -2948,3 +2948,14 @@ button {
 .place-hero .nap-meta { font-size: .95rem; line-height: 1.5; margin: 4px 0; }
 .place-hero .nap-why { max-width: 70em; }
 .place-hero a { color: var(--epr-gold); font-weight: 600; }
+
+/* Phones (user 2027-01-01 "on webpage for Iphone its a lot to read, hide placeValueBox ... GlanceBox"): Today's place
+   bets and Today's races fold to their title bar; tap the title to open or close (choice remembered, index.html). */
+@media (max-width: 700px) {
+    #placeValueBox > .nap-label, #glanceTitle { cursor: pointer; user-select: none; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    #placeValueBox > .nap-label::after, #glanceTitle::after { content: "Show \25BE"; font-size: .78rem; font-weight: 600; letter-spacing: 0; text-transform: none; opacity: .75; white-space: nowrap; }
+    #placeValueBox.m-open > .nap-label::after, #glanceBox.m-open #glanceTitle::after { content: "Hide \25B4"; }
+    #placeValueBox:not(.m-open) > :not(.nap-label), #glanceBox:not(.m-open) > :not(#glanceTitle) { display: none !important; }
+    #placeValueBox:not(.m-open) > .nap-label, #glanceBox:not(.m-open) #glanceTitle { margin-bottom: 0; }
+    #placeValueBox.place-hero:not(.m-open) { padding-top: 12px; padding-bottom: 12px; }
+}
