@@ -295,13 +295,15 @@ async function renderAngleNapFallback(napEl) {
 // A NAP whose race has dropped to Open carries the engine's own note ("Would be Moderate (...), but ... calib z=-3.16,
 // p=0.002), downgraded"); readers get the lead and the plain reason instead (1 Jan 2027: COURTBRACK BOY).
 function plainTierReason(reason) {
+    // The pick is the market favourite, rated below our top horse: "Only -14.4 pts separates the top two" means nothing.
+    if (/^Only -/.test(reason)) return "";
     const m = /^Would be \w+ \((.*?)\), (but the market|clear market)/.exec(reason);
     return (!m ? reason : `${m[1]}, but ${m[2] === "but the market" ? "the betting is close at the top" : "it is a handicap"}, so it no longer counts as a bet`)
         .replace(/\bpts\b/, "points");
 }
 function napWhyHtml(nap) {
     const s = [];
-    const lead = nap.tierReason ? ` (${escapeHtml(plainTierReason(nap.tierReason))})` : "";
+    const plain = nap.tierReason ? plainTierReason(nap.tierReason) : "", lead = plain ? ` (${escapeHtml(plain)})` : "";
     const aTier = `${/^open$/i.test(nap.tier || "") ? "an" : "a"} ${escapeHtml(String(nap.tier || "").toLowerCase()) || "rated"}`;
     if (nap.modelTop?.name)
         s.push(`This is ${aTier} race where our top-rated horse, ${escapeHtml(nap.modelTop.name)}, stands clear${lead}, but the NAP goes with the market favourite instead.`);
