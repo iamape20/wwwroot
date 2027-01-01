@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:31:02.140Z",
+  "generatedAt": "2027-01-01T14:41:14.961Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2027-01-01",
       "course": "Tramore",
       "off": "14:20",
-      "horse": "THE BIG WESTERNER"
-    }
-  ],
-  "recent": [
+      "horse": "THE BIG WESTERNER",
+      "phase": "STOPPED",
+      "result": "won",
+      "bsp": null,
+      "pl": null,
+      "settledAt": null
+    },
     {
       "date": "2027-01-01",
       "course": "Tramore",
@@ -174,21 +179,10 @@
       "bsp": 1.96,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-29",
-      "course": "Leopardstown",
-      "off": "14:40",
-      "horse": "LOSSIEMOUTH",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 1.22,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2027-01-01T14:31:02.006Z",
+    "updatedAt": "2027-01-01T14:41:14.827Z",
     "claude": {
       "races": 38,
       "won": 7,

@@ -40753,10 +40753,16 @@
       "fav": {
         "horse": "THE BIG WESTERNER",
         "price": "4/5",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "4/5"
       },
       "recordedAt": "2027-01-01T14:11:42.659Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "3/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Newcastle|14:19",
@@ -40772,10 +40778,18 @@
       "fav": {
         "horse": "TITAINIUM",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-01T14:11:42.707Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "16/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Southwell|14:25",
@@ -40833,20 +40847,77 @@
       },
       "recordedAt": "2027-01-01T14:31:07.595Z",
       "stake": 1
+    },
+    {
+      "id": "2027-01-01|Tramore|14:55",
+      "date": "2027-01-01",
+      "course": "Tramore",
+      "time": "14:55",
+      "horse": "COURTBRACK BOY",
+      "price": "2/1",
+      "runners": 9,
+      "liveHorse": "COURTBRACK BOY",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "COURTBRACK BOY",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T14:41:23.275Z",
+      "stake": 1
+    },
+    {
+      "id": "2027-01-01|Newcastle|14:53",
+      "date": "2027-01-01",
+      "course": "Newcastle",
+      "time": "14:53",
+      "horse": "GOLDTRADER",
+      "price": "15/8",
+      "runners": 9,
+      "liveHorse": "GOLDTRADER",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "GOLDTRADER",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T14:41:23.300Z",
+      "stake": 1
+    },
+    {
+      "id": "2027-01-01|Windsor|14:48",
+      "date": "2027-01-01",
+      "course": "Windsor",
+      "time": "14:48",
+      "horse": "KAYDENCE",
+      "price": "9/1",
+      "runners": 8,
+      "liveHorse": "INDANNYA",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "INDANNYA",
+        "price": "3/1",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T14:41:23.305Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1485,
+    "recorded": 1488,
     "pick": {
-      "settled": 1473,
+      "settled": 1475,
       "won": 298,
-      "pl": -266.53,
-      "roi": -18.1
+      "pl": -268.53,
+      "roi": -18.2
     },
     "favourite": {
-      "settled": 1471,
+      "settled": 1472,
       "won": 506,
-      "pl": -79.05,
+      "pl": -80.05,
       "roi": -5.4
     },
     "agree": {
@@ -40856,10 +40927,10 @@
       "roi": -2.6
     },
     "disagree": {
-      "settled": 1035,
+      "settled": 1037,
       "won": 126,
-      "pl": -255.07,
-      "roi": -24.6
+      "pl": -257.07,
+      "roi": -24.8
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
