@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:01:20.821Z",
+  "generatedAt": "2027-01-01T13:11:35.482Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -15,12 +15,23 @@
   "today": [],
   "awaitingResult": [
     {
-      "course": "Exeter",
-      "off": "12:55",
-      "horse": "QUICKKICK"
+      "course": "Tramore",
+      "off": "13:10",
+      "horse": "MANUSCRIT"
     }
   ],
   "recent": [
+    {
+      "date": "2027-01-01",
+      "course": "Exeter",
+      "off": "12:55",
+      "horse": "QUICKKICK",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2027-01-01",
       "course": "Musselburgh",
@@ -174,21 +185,10 @@
       "bsp": null,
       "pl": 0,
       "settledAt": "lost"
-    },
-    {
-      "date": "2026-12-29",
-      "course": "Doncaster",
-      "off": "12:20",
-      "horse": "KELLY BURN",
-      "phase": "STOPPED",
-      "result": "lost",
-      "bsp": null,
-      "pl": 0,
-      "settledAt": "lost"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2027-01-01T13:01:20.683Z",
+    "updatedAt": "2027-01-01T13:11:35.364Z",
     "claude": {
       "races": 38,
       "won": 7,
