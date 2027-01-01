@@ -17,6 +17,7 @@ const CHECKLIST_LABELS = {
     distance: "Distance",
     recentForm: "Last Run",   // scores the last run only (2026-12-20: was "Recent Form", read as clashing with "% on form")
     speed: "Speed",
+    classDropRatingEdge: "Top Official Rating, Down in Class",   // 2027-01-01: had no label, so read "classDropRatingEdge" / "cl"
     going: "Going",
     draw: "Badly Drawn?",   // the checklist asks a question: Yes = badly drawn = 0 points (2026-12-20)
     fitness: "Fitness",
@@ -44,6 +45,7 @@ const CHECKLIST_SHORT = {
     distance: "Di",
     recentForm: "RF",
     speed: "Sp",
+    classDropRatingEdge: "TR",
     going: "Go",
     draw: "Dr",
     fitness: "Fi",
