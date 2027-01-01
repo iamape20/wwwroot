@@ -40206,10 +40206,16 @@
       "fav": {
         "horse": "PURPLE OWL",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/2"
       },
       "recordedAt": "2027-01-01T11:32:15.978Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Windsor|11:55",
@@ -40253,9 +40259,9 @@
   "stats": {
     "recorded": 1462,
     "pick": {
-      "settled": 1455,
+      "settled": 1456,
       "won": 298,
-      "pl": -248.53,
+      "pl": -249.53,
       "roi": -17.1
     },
     "favourite": {
@@ -40271,9 +40277,9 @@
       "roi": -1.3
     },
     "disagree": {
-      "settled": 1023,
+      "settled": 1024,
       "won": 126,
-      "pl": -243.07,
+      "pl": -244.07,
       "roi": -23.8
     }
   },
