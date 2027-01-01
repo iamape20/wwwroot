@@ -40447,10 +40447,18 @@
       "fav": {
         "horse": "MANLAGA",
         "price": "7/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "3/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-01T12:51:44.855Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "20/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Tramore|13:10",
@@ -40466,10 +40474,16 @@
       "fav": {
         "horse": "MANUSCRIT",
         "price": "1/2",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "8/11"
       },
       "recordedAt": "2027-01-01T13:01:27.005Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "15/8",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Southwell|13:15",
@@ -40592,21 +40606,40 @@
       },
       "recordedAt": "2027-01-01T13:31:41.148Z",
       "stake": 1
+    },
+    {
+      "id": "2027-01-01|Southwell|13:50",
+      "date": "2027-01-01",
+      "course": "Southwell",
+      "time": "13:50",
+      "horse": "SIBLING RIVELRY",
+      "price": "7/1",
+      "runners": 8,
+      "liveHorse": "AEQUITAS",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "AEQUITAS",
+        "price": "11/4",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T13:41:19.420Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1476,
+    "recorded": 1477,
     "pick": {
-      "settled": 1465,
+      "settled": 1467,
       "won": 298,
-      "pl": -258.53,
-      "roi": -17.6
+      "pl": -260.53,
+      "roi": -17.8
     },
     "favourite": {
-      "settled": 1464,
+      "settled": 1465,
       "won": 506,
-      "pl": -72.05,
-      "roi": -4.9
+      "pl": -73.05,
+      "roi": -5
     },
     "agree": {
       "settled": 437,
@@ -40615,10 +40648,10 @@
       "roi": -2.4
     },
     "disagree": {
-      "settled": 1028,
+      "settled": 1030,
       "won": 126,
-      "pl": -248.07,
-      "roi": -24.1
+      "pl": -250.07,
+      "roi": -24.3
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
