@@ -40836,10 +40836,18 @@
       "fav": {
         "horse": "LESTER MAIL",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/2",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-01T14:31:07.338Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Exeter|14:40",
@@ -40882,10 +40890,14 @@
       "fav": {
         "horse": "COURTBRACK BOY",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "10/3"
       },
       "recordedAt": "2027-01-01T14:41:23.275Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "10/3"
     },
     {
       "id": "2027-01-01|Newcastle|14:53",
@@ -40901,10 +40913,14 @@
       "fav": {
         "horse": "GOLDTRADER",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "6/5"
       },
       "recordedAt": "2027-01-01T14:41:23.300Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "6/5"
     },
     {
       "id": "2027-01-01|Windsor|14:48",
@@ -40962,27 +40978,65 @@
       },
       "recordedAt": "2027-01-01T15:01:10.644Z",
       "stake": 1
+    },
+    {
+      "id": "2027-01-01|Musselburgh|15:20",
+      "date": "2027-01-01",
+      "course": "Musselburgh",
+      "time": "15:20",
+      "horse": "COURAGEOUS STRIKE",
+      "price": "7/2",
+      "runners": 10,
+      "liveHorse": "STAR OF GUITING",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "STAR OF GUITING",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T15:11:17.252Z",
+      "stake": 1
+    },
+    {
+      "id": "2027-01-01|Windsor|15:23",
+      "date": "2027-01-01",
+      "course": "Windsor",
+      "time": "15:23",
+      "horse": "THREE ZAMBEZI'S",
+      "price": "13/8",
+      "runners": 7,
+      "liveHorse": "THREE ZAMBEZI'S",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "THREE ZAMBEZI'S",
+        "price": "13/8",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T15:11:17.284Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1490,
+    "recorded": 1492,
     "pick": {
-      "settled": 1477,
+      "settled": 1478,
       "won": 298,
-      "pl": -270.53,
-      "roi": -18.3
+      "pl": -271.53,
+      "roi": -18.4
     },
     "favourite": {
-      "settled": 1474,
+      "settled": 1475,
       "won": 506,
-      "pl": -82.05,
+      "pl": -83.05,
       "roi": -5.6
     },
     "agree": {
-      "settled": 438,
+      "settled": 439,
       "won": 172,
-      "pl": -11.45,
-      "roi": -2.6
+      "pl": -12.45,
+      "roi": -2.8
     },
     "disagree": {
       "settled": 1039,
