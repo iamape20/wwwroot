@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:11:30.154Z",
+  "generatedAt": "2027-01-01T12:21:32.587Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2027-01-01",
       "course": "Tramore",
       "off": "12:02",
-      "horse": "BROADWAY TED"
-    }
-  ],
-  "recent": [
+      "horse": "BROADWAY TED",
+      "phase": "STOPPED",
+      "result": "lost",
+      "bsp": null,
+      "pl": 0,
+      "settledAt": "lost"
+    },
     {
       "date": "2026-12-31",
       "course": "Punchestown",
@@ -174,21 +179,10 @@
       "bsp": null,
       "pl": 0,
       "settledAt": "lost"
-    },
-    {
-      "date": "2026-12-29",
-      "course": "Limerick",
-      "off": "11:40",
-      "horse": "HUNT AWAY",
-      "phase": "STOPPED",
-      "result": "lost",
-      "bsp": null,
-      "pl": 0,
-      "settledAt": "lost"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2027-01-01T12:11:30.016Z",
+    "updatedAt": "2027-01-01T12:21:32.449Z",
     "claude": {
       "races": 38,
       "won": 7,
