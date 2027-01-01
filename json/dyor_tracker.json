@@ -40485,10 +40485,18 @@
       "fav": {
         "horse": "LORD D'OR",
         "price": "2/7",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "1/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-01T13:01:27.025Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "1/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Musselburgh|13:35",
@@ -40527,27 +40535,84 @@
       },
       "recordedAt": "2027-01-01T13:21:27.807Z",
       "stake": 1
+    },
+    {
+      "id": "2027-01-01|Tramore|13:45",
+      "date": "2027-01-01",
+      "course": "Tramore",
+      "time": "13:45",
+      "horse": "JOHNNY CAKES",
+      "price": "7/1",
+      "runners": 15,
+      "liveHorse": "THE COBBLERS WIFE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "THE COBBLERS WIFE",
+        "price": "7/2",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T13:31:41.108Z",
+      "stake": 1
+    },
+    {
+      "id": "2027-01-01|Newcastle|13:44",
+      "date": "2027-01-01",
+      "course": "Newcastle",
+      "time": "13:44",
+      "horse": "GOLSPIE",
+      "price": "9/2",
+      "runners": 7,
+      "liveHorse": "GEO",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "GEO",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T13:31:41.137Z",
+      "stake": 1
+    },
+    {
+      "id": "2027-01-01|Windsor|13:38",
+      "date": "2027-01-01",
+      "course": "Windsor",
+      "time": "13:38",
+      "horse": "SACCARY",
+      "price": "1/1",
+      "runners": 10,
+      "liveHorse": "SACCARY",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "SACCARY",
+        "price": "1/1",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T13:31:41.148Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1473,
+    "recorded": 1476,
     "pick": {
-      "settled": 1464,
+      "settled": 1465,
       "won": 298,
-      "pl": -257.53,
+      "pl": -258.53,
       "roi": -17.6
     },
     "favourite": {
-      "settled": 1463,
+      "settled": 1464,
       "won": 506,
-      "pl": -71.05,
+      "pl": -72.05,
       "roi": -4.9
     },
     "agree": {
-      "settled": 436,
+      "settled": 437,
       "won": 172,
-      "pl": -9.45,
-      "roi": -2.2
+      "pl": -10.45,
+      "roi": -2.4
     },
     "disagree": {
       "settled": 1028,
