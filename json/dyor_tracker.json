@@ -40339,10 +40339,18 @@
       "fav": {
         "horse": "JAMADA",
         "price": "5/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/2",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-01T12:21:38.900Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "13/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Tramore|12:37",
@@ -40427,20 +40435,58 @@
       },
       "recordedAt": "2027-01-01T12:51:44.855Z",
       "stake": 1
+    },
+    {
+      "id": "2027-01-01|Tramore|13:10",
+      "date": "2027-01-01",
+      "course": "Tramore",
+      "time": "13:10",
+      "horse": "CAPTAINS SPEECH",
+      "price": "5/2",
+      "runners": 8,
+      "liveHorse": "MANUSCRIT",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "MANUSCRIT",
+        "price": "1/2",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T13:01:27.005Z",
+      "stake": 1
+    },
+    {
+      "id": "2027-01-01|Southwell|13:15",
+      "date": "2027-01-01",
+      "course": "Southwell",
+      "time": "13:15",
+      "horse": "LORD D'OR",
+      "price": "2/7",
+      "runners": 8,
+      "liveHorse": "LORD D'OR",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "LORD D'OR",
+        "price": "2/7",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T13:01:27.025Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1469,
+    "recorded": 1471,
     "pick": {
-      "settled": 1461,
+      "settled": 1462,
       "won": 298,
-      "pl": -254.53,
-      "roi": -17.4
+      "pl": -255.53,
+      "roi": -17.5
     },
     "favourite": {
-      "settled": 1460,
+      "settled": 1461,
       "won": 506,
-      "pl": -68.05,
+      "pl": -69.05,
       "roi": -4.7
     },
     "agree": {
@@ -40450,10 +40496,10 @@
       "roi": -1.9
     },
     "disagree": {
-      "settled": 1026,
+      "settled": 1027,
       "won": 126,
-      "pl": -246.07,
-      "roi": -24
+      "pl": -247.07,
+      "roi": -24.1
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
