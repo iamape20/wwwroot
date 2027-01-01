@@ -40711,10 +40711,14 @@
       "fav": {
         "horse": "GO WEST",
         "price": "11/10",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "6/5"
       },
       "recordedAt": "2027-01-01T14:03:05.139Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "6/5"
     },
     {
       "id": "2027-01-01|Windsor|14:13",
@@ -40791,10 +40795,48 @@
       },
       "recordedAt": "2027-01-01T14:11:42.718Z",
       "stake": 1
+    },
+    {
+      "id": "2027-01-01|Musselburgh|14:46",
+      "date": "2027-01-01",
+      "course": "Musselburgh",
+      "time": "14:46",
+      "horse": "LESTER MAIL",
+      "price": "5/2",
+      "runners": 8,
+      "liveHorse": "LESTER MAIL",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "LESTER MAIL",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T14:31:07.338Z",
+      "stake": 1
+    },
+    {
+      "id": "2027-01-01|Exeter|14:40",
+      "date": "2027-01-01",
+      "course": "Exeter",
+      "time": "14:40",
+      "horse": "BERKENSHTAAAP",
+      "price": "16/1",
+      "runners": 10,
+      "liveHorse": "IN LIMBO",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "IN LIMBO",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T14:31:07.595Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1483,
+    "recorded": 1485,
     "pick": {
       "settled": 1473,
       "won": 298,
