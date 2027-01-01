@@ -13825,7 +13825,11 @@
       "rating": 81.9,
       "runners": 7,
       "recordedAt": "2027-01-01T12:11:34.510Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "2/5",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Exeter|12:20",
@@ -13837,15 +13841,31 @@
       "rating": 68.4,
       "runners": 12,
       "recordedAt": "2027-01-01T12:11:34.558Z",
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/4",
+      "pl": -1,
+      "settledAt": "lost"
+    },
+    {
+      "id": "2027-01-01|Exeter|12:55",
+      "date": "2027-01-01",
+      "course": "Exeter",
+      "time": "12:55",
+      "horse": "QUICKKICK",
+      "price": "2/7",
+      "rating": 93.3,
+      "runners": 13,
+      "recordedAt": "2027-01-01T12:41:40.969Z",
       "stake": 1
     }
   ],
   "stats": {
-    "recorded": 840,
-    "settled": 832,
+    "recorded": 841,
+    "settled": 834,
     "won": 411,
-    "pl": -35.5,
-    "roi": -4.3
+    "pl": -37.5,
+    "roi": -4.5
   },
   "lastBackfill": 1798786944010
 }

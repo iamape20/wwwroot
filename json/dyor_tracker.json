@@ -40285,10 +40285,18 @@
       "fav": {
         "horse": "GUEVARA",
         "price": "4/7",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "2/5",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-01T12:11:35.912Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "2/5",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Exeter|12:20",
@@ -40304,10 +40312,18 @@
       "fav": {
         "horse": "ROSIE'S HONOUR",
         "price": "11/10",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "5/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-01T12:11:35.933Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Windsor|12:30",
@@ -40346,27 +40362,46 @@
       },
       "recordedAt": "2027-01-01T12:31:27.160Z",
       "stake": 1
+    },
+    {
+      "id": "2027-01-01|Exeter|12:55",
+      "date": "2027-01-01",
+      "course": "Exeter",
+      "time": "12:55",
+      "horse": "QUICKKICK",
+      "price": "2/7",
+      "runners": 13,
+      "liveHorse": "QUICKKICK",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "QUICKKICK",
+        "price": "2/7",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T12:41:42.577Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1466,
+    "recorded": 1467,
     "pick": {
-      "settled": 1458,
+      "settled": 1460,
       "won": 298,
-      "pl": -251.53,
-      "roi": -17.3
+      "pl": -253.53,
+      "roi": -17.4
     },
     "favourite": {
-      "settled": 1457,
+      "settled": 1459,
       "won": 506,
-      "pl": -65.05,
-      "roi": -4.5
+      "pl": -67.05,
+      "roi": -4.6
     },
     "agree": {
-      "settled": 432,
+      "settled": 434,
       "won": 172,
-      "pl": -5.45,
-      "roi": -1.3
+      "pl": -7.45,
+      "roi": -1.7
     },
     "disagree": {
       "settled": 1026,
