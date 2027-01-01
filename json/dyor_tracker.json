@@ -40526,10 +40526,16 @@
       "fav": {
         "horse": "WISE EAGLE",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "9/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-01T13:21:27.779Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "11/4"
     },
     {
       "id": "2027-01-01|Exeter|13:30",
@@ -40545,10 +40551,18 @@
       "fav": {
         "horse": "SNAPDANCE",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "2/1",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-01T13:21:27.807Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "6/4",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-01|Tramore|13:45",
@@ -40625,21 +40639,40 @@
       },
       "recordedAt": "2027-01-01T13:41:19.420Z",
       "stake": 1
+    },
+    {
+      "id": "2027-01-01|Exeter|14:05",
+      "date": "2027-01-01",
+      "course": "Exeter",
+      "time": "14:05",
+      "horse": "BLUE IN THE WEST",
+      "price": "12/1",
+      "runners": 16,
+      "liveHorse": "CRYSTAL ORCHARD",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "CRYSTAL ORCHARD",
+        "price": "3/1",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-01T13:51:31.056Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1477,
+    "recorded": 1478,
     "pick": {
-      "settled": 1467,
+      "settled": 1468,
       "won": 298,
-      "pl": -260.53,
+      "pl": -261.53,
       "roi": -17.8
     },
     "favourite": {
-      "settled": 1465,
+      "settled": 1467,
       "won": 506,
-      "pl": -73.05,
-      "roi": -5
+      "pl": -75.05,
+      "roi": -5.1
     },
     "agree": {
       "settled": 437,
@@ -40648,10 +40681,10 @@
       "roi": -2.4
     },
     "disagree": {
-      "settled": 1030,
+      "settled": 1031,
       "won": 126,
-      "pl": -250.07,
-      "roi": -24.3
+      "pl": -251.07,
+      "roi": -24.4
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
