@@ -386,6 +386,21 @@ async function renderPlaceValue() {
     el.innerHTML = html;
     el.style.display = "";
     showPlaceNap(v.placeNap, res);
+    // The win NAP's line: filled here because its price comes with this file. Left empty if the NAP has changed since.
+    const priceEl = document.querySelector("#napCallout .nap-price-now[data-horse]");
+    if (priceEl) priceEl.innerHTML = v.napPrice && String(v.napPrice.name).toUpperCase() === priceEl.dataset.horse ? priceNowHtml(v.napPrice) : "";
+}
+
+// "Price now" in the NAP box (user 2 Jan 2027), each price with the time it was taken. Gone at the off.
+function priceNowHtml(p) {
+    if (!p || !(Number(p.offMs) > Date.now())) return "";
+    const bits = [];
+    if (p.place) bits.push(`<b>${Number(p.place.price).toFixed(2)}</b> to place on Matchbook (${escapeHtml(p.place.at)})`);
+    if (p.win) {
+        const dec = parseFractionalOddsLocal(p.win.odds);
+        bits.push(`<b>${escapeHtml(p.win.odds)}</b>${Number.isFinite(dec) ? ` (${(dec + 1).toFixed(2)})` : ""} to win with bookmakers (${escapeHtml(p.win.at)})`);
+    }
+    return bits.length ? `<strong>Price now:</strong> ${bits.join(" \u2022 ")}` : "";
 }
 
 // Place NAP (user 2026-11-22 "yes make the Place NAP the NAP when one qualifies"): on a day with a place-value
@@ -409,6 +424,7 @@ function showPlaceNap(p, res) {
         <div class="nap-label">Today's NAP • Place NAP</div>
         <div class="nap-name">${escapeHtml(String(p.name || "").toUpperCase())}</div>
         <div class="nap-meta">To place (${p.places} places) at ${p.price} • ${escapeHtml(p.course || "")} ${escapeHtml(p.time || "")} • worth ${Number(p.value).toFixed(2)}x${res(p.position != null ? { ...p, pos: p.position } : p)}</div>
+        <div class="nap-meta nap-price-now">${priceNowHtml(p.now)}</div>
         <div class="nap-meta nap-why"><strong>Why:</strong> on a day when a horse's place price beats what the win market implies by 30% or more, that horse is the NAP. One-a-day picks like this made +16.6% at Betfair's place SP in 2021-26, in profit in 5 of 6 years. About half place.</div>
     </div>`);
 }
@@ -484,6 +500,7 @@ async function renderNapCallout(nap) {
                 ${flagWhy ? `<div class="nap-flag-why">${flagWhy}</div>` : ""}
                 ${resultHtml}
                 <div class="nap-meta">${escapeHtml(nap.meeting ?? "-")} ${escapeHtml(timeText)}${countdownHtml} \u2022 Rating ${nap.rating ?? "-"}${gapText}</div>
+                ${!res && !now.nonRunner && !now.abandoned ? `<div class="nap-meta nap-price-now" data-horse="${escapeHtml(String(nap.name || "").toUpperCase())}"></div>` : ""}
                 ${napWhyHtml(nap)}
                 <div class="nap-meta nap-banker-note">The NAP is the day's likeliest winner, usually a short-priced favourite: it wins often, but so far it has not beaten the price. The place-value bets above are the selections that have.</div>
             </div>
