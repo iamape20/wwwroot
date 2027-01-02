@@ -41797,10 +41797,14 @@
       "fav": {
         "horse": "PLATIN MOON",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "11/4"
       },
       "recordedAt": "2027-01-02T14:21:14.649Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "11/4"
     },
     {
       "id": "2027-01-02|Lingfield|14:45",
@@ -41839,10 +41843,29 @@
       },
       "recordedAt": "2027-01-02T14:31:17.512Z",
       "stake": 1
+    },
+    {
+      "id": "2027-01-02|Wolverhampton|15:05",
+      "date": "2027-01-02",
+      "course": "Wolverhampton",
+      "time": "15:05",
+      "horse": "ESTELLA HAVISHAM",
+      "price": "4/1",
+      "runners": 11,
+      "liveHorse": "ALMANUEVA",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "ALMANUEVA",
+        "price": "13/8",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-02T14:51:11.850Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1521,
+    "recorded": 1522,
     "pick": {
       "settled": 1509,
       "won": 306,
