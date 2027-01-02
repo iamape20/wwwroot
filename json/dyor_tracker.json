@@ -41720,10 +41720,14 @@
       "fav": {
         "horse": "ELAN D'OR",
         "price": "7/2",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "11/4"
       },
       "recordedAt": "2027-01-02T14:01:57.137Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "11/4"
     },
     {
       "id": "2027-01-02|Cork|14:10",
@@ -41739,10 +41743,18 @@
       "fav": {
         "horse": "HE'S ON FIRE",
         "price": "2/5",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "1/3",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-02T14:01:57.569Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "1/3",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-02|Wolverhampton|14:27",
@@ -41781,27 +41793,65 @@
       },
       "recordedAt": "2027-01-02T14:21:14.649Z",
       "stake": 1
+    },
+    {
+      "id": "2027-01-02|Lingfield|14:45",
+      "date": "2027-01-02",
+      "course": "Lingfield",
+      "time": "14:45",
+      "horse": "HANDLE WITH CARE",
+      "price": "12/1",
+      "runners": 8,
+      "liveHorse": "UM WADI",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "UM WADI",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-02T14:31:17.316Z",
+      "stake": 1
+    },
+    {
+      "id": "2027-01-02|Cork|14:40",
+      "date": "2027-01-02",
+      "course": "Cork",
+      "time": "14:40",
+      "horse": "AL KALILA",
+      "price": "8/1",
+      "runners": 14,
+      "liveHorse": "PARK THAT",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "PARK THAT",
+        "price": "11/4",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-02T14:31:17.512Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1519,
+    "recorded": 1521,
     "pick": {
-      "settled": 1507,
+      "settled": 1508,
       "won": 306,
-      "pl": -269.01,
+      "pl": -270.01,
       "roi": -17.9
     },
     "favourite": {
-      "settled": 1506,
+      "settled": 1507,
       "won": 518,
-      "pl": -77.02,
-      "roi": -5.1
+      "pl": -78.02,
+      "roi": -5.2
     },
     "agree": {
-      "settled": 450,
+      "settled": 451,
       "won": 177,
-      "pl": -9.75,
-      "roi": -2.2
+      "pl": -10.75,
+      "roi": -2.4
     },
     "disagree": {
       "settled": 1057,
