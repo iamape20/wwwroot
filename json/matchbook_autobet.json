@@ -6336,8 +6336,26 @@
       ],
       "status": "skipped",
       "reason": "Claude decided not to bet: False match: the drop in trip was last time, and today's race is over the same course and distance."
+    },
+    {
+      "id": "2027-01-02|Lingfield|11:35|TRIP|CHAMPAGNEBEAU",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2027-01-02",
+      "course": "Lingfield",
+      "time": "11:35",
+      "horse": "CHAMPAGNE BEAU",
+      "decidedAt": "2027-01-02T11:21:24.685Z",
+      "minutesBeforeOff": 14,
+      "potBefore": 93.81,
+      "claude": {
+        "action": "half",
+        "reason": "Genuine small drop in trip after a good third, but that best run came over the longest trip tried, the comment is not certain the drop will suit, and this is a first run for a new yard."
+      },
+      "status": "skipped",
+      "reason": "race not found on Matchbook"
     }
   ],
-  "updatedAt": "2027-01-02T11:11:21.919Z",
+  "updatedAt": "2027-01-02T11:21:24.685Z",
   "bankPeak": 109.65222
 }
