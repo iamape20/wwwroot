@@ -41477,10 +41477,18 @@
       "fav": {
         "horse": "BOMBAY PAT",
         "price": "2/1",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "15/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-02T12:21:36.139Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "3/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-02|Ayr|12:55",
@@ -41500,20 +41508,58 @@
       },
       "recordedAt": "2027-01-02T12:41:19.813Z",
       "stake": 1
+    },
+    {
+      "id": "2027-01-02|Lingfield|13:05",
+      "date": "2027-01-02",
+      "course": "Lingfield",
+      "time": "13:05",
+      "horse": "ARTHUR CARROT",
+      "price": "8/1",
+      "runners": 5,
+      "liveHorse": "HAYATE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "HAYATE",
+        "price": "7/4",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-02T12:51:22.630Z",
+      "stake": 1
+    },
+    {
+      "id": "2027-01-02|Cork|13:00",
+      "date": "2027-01-02",
+      "course": "Cork",
+      "time": "13:00",
+      "horse": "HOWYASOX",
+      "price": "8/1",
+      "runners": 8,
+      "liveHorse": "NORTHERN SILENCE",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "NORTHERN SILENCE",
+        "price": "15/8",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-02T12:51:22.817Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1508,
+    "recorded": 1510,
     "pick": {
-      "settled": 1498,
+      "settled": 1499,
       "won": 306,
-      "pl": -260.01,
+      "pl": -261.01,
       "roi": -17.4
     },
     "favourite": {
-      "settled": 1499,
+      "settled": 1500,
       "won": 518,
-      "pl": -70.02,
+      "pl": -71.02,
       "roi": -4.7
     },
     "agree": {
@@ -41523,9 +41569,9 @@
       "roi": -1.3
     },
     "disagree": {
-      "settled": 1052,
+      "settled": 1053,
       "won": 129,
-      "pl": -254.25,
+      "pl": -255.25,
       "roi": -24.2
     }
   },
