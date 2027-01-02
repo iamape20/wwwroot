@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T12:11:20.736Z",
+  "generatedAt": "2027-01-02T12:21:30.778Z",
   "phase": "STOPPED",
   "phaseMessage": "STOPPED - the forward test lost money (-14.4% over 121 bets). Do not bet this strategy.",
   "rules": [
@@ -13,14 +13,19 @@
   ],
   "morningMissing": false,
   "today": [],
-  "awaitingResult": [
+  "awaitingResult": [],
+  "recent": [
     {
+      "date": "2027-01-02",
       "course": "Cork",
       "off": "12:00",
-      "horse": "MAESTRO DES PINS"
-    }
-  ],
-  "recent": [
+      "horse": "MAESTRO DES PINS",
+      "phase": "STOPPED",
+      "result": "won",
+      "bsp": null,
+      "pl": null,
+      "settledAt": null
+    },
     {
       "date": "2027-01-01",
       "course": "Tramore",
@@ -174,21 +179,10 @@
       "bsp": 1.86,
       "pl": 0,
       "settledAt": "betfair_sp"
-    },
-    {
-      "date": "2026-12-29",
-      "course": "Leopardstown",
-      "off": "15:44",
-      "horse": "CEASAR'S BALL",
-      "phase": "STOPPED",
-      "result": "won",
-      "bsp": 1.96,
-      "pl": 0,
-      "settledAt": "betfair_sp"
     }
   ],
   "claudeRecord": {
-    "updatedAt": "2027-01-02T12:11:20.589Z",
+    "updatedAt": "2027-01-02T12:21:30.618Z",
     "claude": {
       "races": 38,
       "won": 7,

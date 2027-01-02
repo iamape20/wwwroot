@@ -6354,8 +6354,46 @@
       },
       "status": "skipped",
       "reason": "race not found on Matchbook"
+    },
+    {
+      "id": "2027-01-02|Cork|12:30|TRIP|THISAINTTHAT",
+      "kind": "TRIP",
+      "mode": "DRY RUN",
+      "date": "2027-01-02",
+      "course": "Cork",
+      "time": "12:30",
+      "horse": "THISAIN'TTHAT",
+      "decidedAt": "2027-01-02T12:21:33.975Z",
+      "minutesBeforeOff": 8,
+      "potBefore": 93.81,
+      "claude": {
+        "action": "skip",
+        "reason": "The comment says the drop back in trip is unlikely to suit, and the horse was well beaten in both recorded tries at about two miles."
+      },
+      "eventId": "35276081383801002",
+      "marketId": "35276081473300002",
+      "runnerId": "35276081474603002",
+      "price": 3.7,
+      "available": 1.91,
+      "lay": 3.75,
+      "depth": [
+        [
+          3.7,
+          1.91
+        ],
+        [
+          3.65,
+          370.94
+        ],
+        [
+          3.6,
+          124.67
+        ]
+      ],
+      "status": "skipped",
+      "reason": "Claude decided not to bet: The comment says the drop back in trip is unlikely to suit, and the horse was well beaten in both recorded tries at about two miles."
     }
   ],
-  "updatedAt": "2027-01-02T12:11:23.687Z",
+  "updatedAt": "2027-01-02T12:21:33.975Z",
   "bankPeak": 109.65222
 }
