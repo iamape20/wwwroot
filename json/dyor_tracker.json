@@ -41693,10 +41693,18 @@
       "fav": {
         "horse": "HANDBALL MARADONA",
         "price": "5/4",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/8",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-02T13:51:26.100Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "5/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-02|Lingfield|14:15",
@@ -41735,20 +41743,58 @@
       },
       "recordedAt": "2027-01-02T14:01:57.569Z",
       "stake": 1
+    },
+    {
+      "id": "2027-01-02|Wolverhampton|14:27",
+      "date": "2027-01-02",
+      "course": "Wolverhampton",
+      "time": "14:27",
+      "horse": "MOONLIT SURF",
+      "price": "9/4",
+      "runners": 10,
+      "liveHorse": "MOONLIT SURF",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "MOONLIT SURF",
+        "price": "9/4",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-02T14:21:14.433Z",
+      "stake": 1
+    },
+    {
+      "id": "2027-01-02|Ayr|14:33",
+      "date": "2027-01-02",
+      "course": "Ayr",
+      "time": "14:33",
+      "horse": "PLATIN MOON",
+      "price": "2/1",
+      "runners": 6,
+      "liveHorse": "PLATIN MOON",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "PLATIN MOON",
+        "price": "2/1",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-02T14:21:14.649Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1517,
+    "recorded": 1519,
     "pick": {
-      "settled": 1506,
+      "settled": 1507,
       "won": 306,
-      "pl": -268.01,
-      "roi": -17.8
+      "pl": -269.01,
+      "roi": -17.9
     },
     "favourite": {
-      "settled": 1505,
+      "settled": 1506,
       "won": 518,
-      "pl": -76.02,
+      "pl": -77.02,
       "roi": -5.1
     },
     "agree": {
@@ -41758,9 +41804,9 @@
       "roi": -2.2
     },
     "disagree": {
-      "settled": 1056,
+      "settled": 1057,
       "won": 129,
-      "pl": -258.25,
+      "pl": -259.25,
       "roi": -24.5
     }
   },
