@@ -41641,10 +41641,18 @@
       "fav": {
         "horse": "COOL HOOF LUKE",
         "price": "10/3",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "7/2",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-02T13:31:31.766Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "7/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-02|Wolverhampton|13:55",
@@ -41683,27 +41691,65 @@
       },
       "recordedAt": "2027-01-02T13:51:26.100Z",
       "stake": 1
+    },
+    {
+      "id": "2027-01-02|Lingfield|14:15",
+      "date": "2027-01-02",
+      "course": "Lingfield",
+      "time": "14:15",
+      "horse": "ELAN D'OR",
+      "price": "7/2",
+      "runners": 9,
+      "liveHorse": "ELAN D'OR",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "ELAN D'OR",
+        "price": "7/2",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-02T14:01:57.137Z",
+      "stake": 1
+    },
+    {
+      "id": "2027-01-02|Cork|14:10",
+      "date": "2027-01-02",
+      "course": "Cork",
+      "time": "14:10",
+      "horse": "HE'S ON FIRE",
+      "price": "2/5",
+      "runners": 9,
+      "liveHorse": "HE'S ON FIRE",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "HE'S ON FIRE",
+        "price": "2/5",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-02T14:01:57.569Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1515,
+    "recorded": 1517,
     "pick": {
-      "settled": 1504,
+      "settled": 1505,
       "won": 306,
-      "pl": -266.01,
+      "pl": -267.01,
       "roi": -17.7
     },
     "favourite": {
-      "settled": 1504,
+      "settled": 1505,
       "won": 518,
-      "pl": -75.02,
-      "roi": -5
+      "pl": -76.02,
+      "roi": -5.1
     },
     "agree": {
-      "settled": 449,
+      "settled": 450,
       "won": 177,
-      "pl": -8.75,
-      "roi": -1.9
+      "pl": -9.75,
+      "roi": -2.2
     },
     "disagree": {
       "settled": 1055,
