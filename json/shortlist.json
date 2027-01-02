@@ -1,8 +1,65 @@
 {
   "date": "2027-01-02",
-  "builtAt": "2027-01-02T02:30:16.195Z",
+  "builtAt": "2027-01-02T09:00:58.376Z",
   "strong": [],
-  "moderate": [],
-  "dailyDouble": [],
-  "pickMode": "none"
+  "moderate": [
+    {
+      "horse": "BULGADEN CASTLE",
+      "course": "Cork",
+      "time": "12:30",
+      "rating": "88.9",
+      "margin": "16.4",
+      "marginValue": 16.400000000000006,
+      "confidence": 87,
+      "meetingId": "123461",
+      "raceIndex": 1,
+      "pickLead": 16.400000000000006,
+      "topRatedName": "BOMBAY PAT"
+    },
+    {
+      "horse": "MIGHT BE THE ONE",
+      "course": "Cork",
+      "time": "15:17",
+      "rating": "83.6",
+      "margin": "22.8",
+      "marginValue": 22.799999999999997,
+      "confidence": 80,
+      "meetingId": "123461",
+      "raceIndex": 6,
+      "pickLead": 22.799999999999997,
+      "topRatedName": "ASTHELIGHTDECLINES"
+    }
+  ],
+  "dailyDouble": [
+    {
+      "horse": "BULGADEN CASTLE",
+      "course": "Cork",
+      "time": "12:30",
+      "rating": "88.9",
+      "margin": "16.4",
+      "marginValue": 16.4,
+      "confidence": 87,
+      "meetingId": "123461",
+      "raceIndex": 1,
+      "tier": "Moderate",
+      "pickLead": 16.400000000000006,
+      "topRatedName": "BOMBAY PAT",
+      "nap": true
+    },
+    {
+      "horse": "MIGHT BE THE ONE",
+      "course": "Cork",
+      "time": "15:17",
+      "rating": "83.6",
+      "margin": "22.8",
+      "marginValue": 22.799999999999997,
+      "confidence": 80,
+      "meetingId": "123461",
+      "raceIndex": 6,
+      "pickLead": 22.799999999999997,
+      "topRatedName": "ASTHELIGHTDECLINES",
+      "tier": "Moderate"
+    }
+  ],
+  "pickMode": "double"
 }
