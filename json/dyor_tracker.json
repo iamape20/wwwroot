@@ -41433,10 +41433,16 @@
       "fav": {
         "horse": "THEY'RE CHANCERS",
         "price": "11/8",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "6/4",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-02T12:11:28.258Z",
-      "stake": 1
+      "stake": 1,
+      "result": "won",
+      "isp": "9/4"
     },
     {
       "id": "2027-01-02|Lingfield|12:35",
@@ -41475,10 +41481,29 @@
       },
       "recordedAt": "2027-01-02T12:21:36.139Z",
       "stake": 1
+    },
+    {
+      "id": "2027-01-02|Ayr|12:55",
+      "date": "2027-01-02",
+      "course": "Ayr",
+      "time": "12:55",
+      "horse": "LANCE LES DES",
+      "price": "5/2",
+      "runners": 5,
+      "liveHorse": "LANCE LES DES",
+      "agreesWithLive": true,
+      "isFavourite": true,
+      "fav": {
+        "horse": "LANCE LES DES",
+        "price": "5/2",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-02T12:41:19.813Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1507,
+    "recorded": 1508,
     "pick": {
       "settled": 1498,
       "won": 306,
@@ -41486,10 +41511,10 @@
       "roi": -17.4
     },
     "favourite": {
-      "settled": 1498,
+      "settled": 1499,
       "won": 518,
-      "pl": -69.02,
-      "roi": -4.6
+      "pl": -70.02,
+      "roi": -4.7
     },
     "agree": {
       "settled": 446,
