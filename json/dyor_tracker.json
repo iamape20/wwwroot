@@ -41589,10 +41589,18 @@
       "fav": {
         "horse": "LIBRE DE CHOEUR",
         "price": "9/2",
-        "stake": 1
+        "stake": 1,
+        "result": "lost",
+        "isp": "11/2",
+        "pl": -1,
+        "settledAt": "lost"
       },
       "recordedAt": "2027-01-02T13:21:26.947Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "11/2",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-02|Cork|13:35",
@@ -41608,10 +41616,16 @@
       "fav": {
         "horse": "CRECORA HILLS",
         "price": "15/8",
-        "stake": 1
+        "stake": 1,
+        "result": "won",
+        "isp": "5/2"
       },
       "recordedAt": "2027-01-02T13:21:26.967Z",
-      "stake": 1
+      "stake": 1,
+      "result": "lost",
+      "isp": "3/1",
+      "pl": -1,
+      "settledAt": "lost"
     },
     {
       "id": "2027-01-02|Lingfield|13:40",
@@ -41650,33 +41664,52 @@
       },
       "recordedAt": "2027-01-02T13:41:14.808Z",
       "stake": 1
+    },
+    {
+      "id": "2027-01-02|Ayr|14:00",
+      "date": "2027-01-02",
+      "course": "Ayr",
+      "time": "14:00",
+      "horse": "KERSHAW",
+      "price": "5/1",
+      "runners": 12,
+      "liveHorse": "HANDBALL MARADONA",
+      "agreesWithLive": false,
+      "isFavourite": false,
+      "fav": {
+        "horse": "HANDBALL MARADONA",
+        "price": "5/4",
+        "stake": 1
+      },
+      "recordedAt": "2027-01-02T13:51:26.100Z",
+      "stake": 1
     }
   ],
   "stats": {
-    "recorded": 1514,
+    "recorded": 1515,
     "pick": {
-      "settled": 1502,
+      "settled": 1504,
       "won": 306,
-      "pl": -264.01,
-      "roi": -17.6
+      "pl": -266.01,
+      "roi": -17.7
     },
     "favourite": {
-      "settled": 1503,
+      "settled": 1504,
       "won": 518,
-      "pl": -74.02,
-      "roi": -4.9
+      "pl": -75.02,
+      "roi": -5
     },
     "agree": {
-      "settled": 448,
+      "settled": 449,
       "won": 177,
-      "pl": -7.75,
-      "roi": -1.7
+      "pl": -8.75,
+      "roi": -1.9
     },
     "disagree": {
-      "settled": 1054,
+      "settled": 1055,
       "won": 129,
-      "pl": -256.25,
-      "roi": -24.3
+      "pl": -257.25,
+      "roi": -24.4
     }
   },
   "note": "Restarted 2026-11-16 (user: yes go ahead with the fix): Recent Form is now measured in lengths behind the WINNER (js/beatenToWinner.js); before, beaten_lengths was the gap to the horse in front and winning runs were skipped. Old record: json/dyor_tracker_before_20261116.json Also 2026-11-16 (before any bet was recorded): all 11 categories checked against the document - placed = each-way places, similar-course tier restored (user track matrix), split going strings, blinkers/visor only, jockey any time, draw by stall spread, no race-day leak.",
